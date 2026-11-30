@@ -236,11 +236,9 @@ footer .logo-mark{width:22px;height:22px}
 
 /* general page */
 .nav-links a{white-space:nowrap}
-.nav-links .nav-trades{color:var(--blue);font-weight:500}
 @media(max-width:1180px){.nav-links-wide{display:none}}
 .fit-line{margin-top:44px}
-.trades-band h2{max-width:760px;margin:0 auto 28px}
-.trades-band .btn,.book-card .btn{white-space:normal;text-align:center}
+.book-card .btn{white-space:normal;text-align:center}
 .pillars{margin-top:72px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--band);border-radius:28px;padding:36px 32px;text-align:left}
 .pillars > div{padding:0 28px;border-left:1px solid #d9d9de}
 .pillars > div:first-child{border-left:0;padding-left:8px}
@@ -283,14 +281,19 @@ footer .logo-mark{width:22px;height:22px}
 .audit b{color:var(--blue);font-size:17px}
 .audit p{color:var(--muted);font-size:15px;margin-top:4px}
 @media(max-width:760px){.audit{grid-template-columns:1fr}}
-/* case study card (VISION DANCE) */
-.vcase{display:grid;grid-template-columns:1fr 1fr;margin-top:28px;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--band);text-align:left}
-.vcase-vis{position:relative;min-height:320px;background:radial-gradient(120% 90% at 85% 10%,rgba(31,94,255,.55) 0%,rgba(31,94,255,0) 60%),linear-gradient(160deg,#1d1d1f 0%,#0b1640 100%);display:flex;align-items:center;justify-content:center;padding:48px 40px}
-.vcase-wordmark{width:78%;max-width:380px;height:auto;filter:brightness(0) invert(1);opacity:.95}
-.vcase-body{display:flex;flex-direction:column;justify-content:center;gap:18px;padding:48px}
-.vcase-logo{width:48px;height:48px;border-radius:12px;background:var(--dark);display:grid;place-items:center;padding:8px}
+/* case study card (VISION Dance) */
+.vcase{display:grid;grid-template-columns:1fr 1fr;margin-top:28px;border-radius:28px;overflow:hidden;background:#141416;color:#fff;text-align:left}
+.vcase-vis{position:relative;min-height:420px;background:radial-gradient(120% 90% at 85% 10%,rgba(31,94,255,.55) 0%,rgba(31,94,255,0) 60%),linear-gradient(160deg,#1d1d1f 0%,#0b1640 100%);display:flex;align-items:center;justify-content:center;padding:56px 40px 88px}
+.vcase-wordmark{width:82%;max-width:420px;height:auto;filter:brightness(0) invert(1);opacity:.95}
+.vcase-metric{position:absolute;left:24px;bottom:24px;min-width:210px;max-width:260px;background:rgba(10,10,12,.55);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:20px;padding:20px 24px 16px;color:#fff}
+.vcase-metric b{display:block;font-size:56px;font-weight:700;line-height:1;letter-spacing:-.04em}
+.vcase-metric span{display:block;margin-top:8px;font-size:13px;font-weight:500;color:rgba(255,255,255,.78);line-height:1.35}
+.vcase-body{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:48px 44px;background:#141416}
+.vcase-logo{width:44px;height:44px;border-radius:10px;background:#0e0e10;border:1px solid rgba(255,255,255,.14);display:grid;place-items:center;padding:7px}
 .vcase-logo img{width:100%;height:auto;filter:brightness(0) invert(1)}
-.vcase-title{font-size:clamp(26px,3vw,34px);letter-spacing:-.025em;line-height:1.1;margin:0}
-.vcase-note{color:var(--ink-2);font-size:16px;line-height:1.5;margin:0}
-@media(max-width:760px){.vcase{grid-template-columns:1fr;border-radius:22px}.vcase-vis{min-height:240px;padding:36px 28px}.vcase-body{padding:28px 24px 32px}}
-
+.vcase-title{font-size:clamp(26px,3vw,34px);letter-spacing:-.025em;line-height:1.15;margin:0;color:#fff;font-weight:700}
+.vcase-quote{font-style:italic;font-size:16px;line-height:1.5;margin:0 0 4px;color:rgba(255,255,255,.7)}
+.vcase-list{list-style:none;display:grid;gap:11px;margin:4px 0 0;padding:0}
+.vcase-list li{display:flex;align-items:flex-start;gap:10px;color:rgba(255,255,255,.9);font-size:15.5px;line-height:1.45}
+.vcase-list svg{width:18px;height:18px;flex:none;margin-top:3px;fill:none;stroke:#3DDC84;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.vcase{grid-template-columns:1fr;border-radius:22px}.vcase-vis{min-height:280px;padding:48px 28px 110px}.vcase-metric{left:16px;bottom:16px;padding:16px 18px 14px}.vcase-metric b{font-size:44px}.vcase-body{padding:28px 24px 32px}}
