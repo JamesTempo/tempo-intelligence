@@ -1,211 +1,158 @@
 <!doctype html>
-<html lang="en" data-title-fr="Tempo Labs — Arrêtez de perdre des jobs à cause des appels manqués">
+<html lang="en" data-title-fr="Tempo Labs - Automatisation IA : gagnez du temps sans embaucher">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tempo Labs — Stop losing jobs to missed calls</title>
-<meta name="description" content="For Quebec plumbing, heating and electrical contractors. We help you win back jobs lost to missed calls and forgotten quotes, without adding office work. Free 30-minute opportunity assessment.">
+<title>Tempo Labs - AI automation that saves time, without hiring</title>
+<meta name="description" content="AI automation for Quebec businesses. We build systems that answer leads, follow up on quotes and handle busywork in the tools you already use, so you save time and make more money without hiring. Free 30-minute call.">
+<link rel="canonical" href="https://tempolabs.ca/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <a href="index.html" class="logo">
+    <a href="/" class="logo">
       <svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>
       Tempo <span class="logo-sub">Labs</span>
     </a>
     <div class="nav-r">
-      <div class="nav-links">
-        <a href="#dcc" data-i18n="nav.dcc">The system</a>
-        <a href="#calc" data-i18n="nav.calc">Calculator</a>
-        <a href="#audit" data-i18n="nav.audit">Guarantees</a>
+      <div class="nav-links nav-links-wide">
+        <a href="#uses" data-i18n="nav.uses">Use cases</a>
+        <a href="#how" data-i18n="nav.how">How it works</a>
         <a href="#faq">FAQ</a>
+        <a href="/trades/" class="nav-trades" data-i18n="nav.trades">Plumbers, heating and electrical</a>
       </div>
       <div class="lang" role="group" aria-label="Language"><button data-lang="en" class="on">EN</button><i></i><button data-lang="fr">FR</button></div>
-      <a href="#book" class="btn btn-sm" data-i18n="nav.cta">Free assessment</a>
+      <a href="#book" class="btn btn-sm" data-i18n="nav.cta">Book a free call</a>
     </div>
   </div>
 </nav>
 
 <header class="hero center">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="hero.eyebrow">For Quebec plumbing, heating &amp; electrical contractors</span>
-    <h1 data-i18n-html="hero.h1">Stop losing jobs to missed calls <span class="dim">and forgotten quotes.</span></h1>
-    <p class="sub" data-i18n="hero.sub">We help plumbing, heating and electrical companies catch missed calls, follow up on quotes, and book more jobs on their own. No extra work for your office.</p>
-    <a href="#book" class="btn" data-i18n="hero.cta">Find out how much you're missing</a>
+    <span class="eyebrow" data-i18n="hero.eyebrow">AI automation for Quebec businesses</span>
+    <h1 data-i18n-html="hero.h1">Save time and make more money, <span class="dim">without hiring.</span></h1>
+    <p class="sub" data-i18n="hero.sub">We build AI automations that answer your leads, follow up on your quotes and handle the busywork, inside the tools you already use.</p>
+    <a href="#book" class="btn" data-i18n="hero.cta">Book a free 30-minute call</a>
     <p class="fine" data-i18n="hero.fine">Free 30-minute opportunity assessment</p>
-    <div class="tools hero-tags">
-      <span data-i18n="tag.1">Missed-call text back</span>
-      <span data-i18n="tag.2">Quote follow-up</span>
-      <span data-i18n="tag.3">Booking</span>
-      <span data-i18n="tag.4">Weekly job report</span>
+    <div class="pillars reveal">
+      <div><h3 data-i18n="p1h">More time</h3><p data-i18n="p1">The repetitive work runs on its own.</p></div>
+      <div><h3 data-i18n="p2h">More jobs</h3><p data-i18n="p2">Every lead gets a fast reply and a follow-up.</p></div>
+      <div><h3 data-i18n="p3h">Same team</h3><p data-i18n="p3">No new hires to keep up with demand.</p></div>
     </div>
-
-    <div class="stats reveal">
-      <div><b>40<small data-i18n="st.1u">calls/week</small></b><p data-i18n="st.1">Calls coming into an example shop</p></div>
-      <div><b>27%</b><p data-i18n="st.2">Of calls go unanswered (an industry number, not yours)</p></div>
-      <div><b><span data-i18n="st.3n">$45K</span><small data-i18n="st.3u">/year</small></b><p data-i18n="st.3">In jobs those missed calls could have been</p></div>
-    </div>
-    <p class="stats-cap" data-i18n="st.cap">Example only. We find your real number in the audit.</p>
   </div>
 </header>
 
-<section class="band center">
+<section class="band center" id="compare">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="leak.eyebrow">Where the jobs go</span>
-    <h2 data-i18n-html="leak.h2">The lead is trying to reach you. <span class="dim">But you let them slip away.</span></h2>
-    <p class="sub" data-i18n="leak.sub">Your next job shouldn't depend on whether someone picks up the phone.</p>
-    <div class="cards">
-      <div class="card reveal"><div class="num">1</div><h3 data-i18n="leak.1h">Missed calls</h3><p data-i18n="leak.1">Your team is on a job or on the other line. The caller hangs up and calls the next business.</p></div>
-      <div class="card reveal"><div class="num">2</div><h3 data-i18n="leak.2h">Slow replies</h3><p data-i18n="leak.2">You call back at the end of the day. By then, someone else got the job.</p></div>
-      <div class="card reveal"><div class="num">3</div><h3 data-i18n="leak.3h">Quotes that go quiet</h3><p data-i18n="leak.3">You send a quote. Nobody follows up. The customer forgets.</p></div>
+    <span class="eyebrow" data-i18n="cmp.eyebrow">Before and after</span>
+    <h2 data-i18n="cmp.h2">Where time and customers slip away.</h2>
+    <div class="cmp">
+      <div class="cmp-row cmp-head"><div data-i18n="cmp.col0">The moment</div><div data-i18n="cmp.col1">Today</div><div data-i18n="cmp.col2">With Tempo</div></div>
+      <div class="cmp-row reveal"><div class="cmp-m" data-i18n="c1m">A lead fills out your form at 9 p.m.</div><div class="cmp-t" data-i18n="c1t">They hear back tomorrow, if at all.</div><div class="cmp-w" data-i18n="c1w">They get a reply right away, and a time to talk.</div></div>
+      <div class="cmp-row reveal"><div class="cmp-m" data-i18n="c2m">A call goes to voicemail.</div><div class="cmp-t" data-i18n="c2t">They call the next company on Google.</div><div class="cmp-w" data-i18n="c2w">They get a text in seconds asking what they need.</div></div>
+      <div class="cmp-row reveal"><div class="cmp-m" data-i18n="c3m">You send a quote.</div><div class="cmp-t" data-i18n="c3t">Nobody follows up. It goes quiet.</div><div class="cmp-w" data-i18n="c3w">Follow-ups go out on a schedule until yes or no.</div></div>
+      <div class="cmp-row reveal"><div class="cmp-m" data-i18n="c4m">A job is finished.</div><div class="cmp-t" data-i18n="c4t">Nobody asks for a review.</div><div class="cmp-w" data-i18n="c4w">The customer gets a review link the same day.</div></div>
+      <div class="cmp-row reveal"><div class="cmp-m" data-i18n="c5m">It’s the end of the day.</div><div class="cmp-t" data-i18n="c5t">Someone copies data from one app to another.</div><div class="cmp-w" data-i18n="c5w">Your apps update each other on their own.</div></div>
     </div>
   </div>
 </section>
 
-<section class="center" id="dcc">
+<section class="center" id="uses">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="dcc.eyebrow">How we fix it</span>
-    <h2 data-i18n="dcc.h2">The Dispatch Command Center.</h2>
-    <p class="sub" data-i18n="dcc.sub">One place where every call, quote and booking is tracked until it's done. It works with the phone, calendar and apps you already use.</p>
-
-    <div class="flowline reveal">
-      <div class="node"><span class="n">1</span><span data-i18n="fl.1">A call is missed</span></div>
-      <div class="node"><span class="n">2</span><span data-i18n="fl.2">A text goes out in seconds, in French</span></div>
-      <div class="node"><span class="n">3</span><span data-i18n="fl.3">We get what they need</span></div>
-      <div class="node"><span class="n">4</span><span data-i18n="fl.4">Booked, or sent to your team</span></div>
-      <div class="node"><span class="n">5</span><span data-i18n="fl.5">Counted in your weekly report</span></div>
-    </div>
-
-    <div class="dcc-grid">
-      <div class="wf-list">
-        <div class="wf reveal">
-          <h3 data-i18n="wf.1h">Missed-call recovery</h3>
-          <p data-i18n="wf.1">When you miss a call, the caller gets a text right away. We ask what they need. Emergencies and unclear cases go straight to a real person on your team.</p>
-        </div>
-        <div class="wf reveal">
-          <h3 data-i18n="wf.2h">Quote follow-up</h3>
-          <p data-i18n="wf.2">Every open quote gets friendly follow-ups on a set schedule, with messages you approve. When a customer writes back, your team gets told right away.</p>
-        </div>
-        <div class="wf reveal">
-          <h3 data-i18n="wf.3h">Booking and tracking</h3>
-          <p data-i18n="wf.3">Ready customers go into the way you already book jobs. Each week you see which calls and quotes became real jobs.</p>
-        </div>
-        <p class="fine wf-note" data-i18n="wf.note">Every text says who it's from and how to stop getting messages, as Canada's anti-spam law requires.</p>
-      </div>
-
-      <div class="report reveal" aria-label="Example weekly report">
-        <div class="report-h"><b data-i18n="rp.h">Weekly report</b><span class="pill grey" data-i18n="rp.tag">Example only</span></div>
-        <div class="rrow"><span data-i18n="rp.1">Missed calls</span><b>11</b></div>
-        <div class="rrow"><span data-i18n="rp.2">Texted back</span><b>11</b></div>
-        <div class="rrow"><span data-i18n="rp.3">Wrote back</span><b>7</b></div>
-        <div class="rrow"><span data-i18n="rp.4">Sent to your team (urgent)</span><b>2</b></div>
-        <div class="rrow"><span data-i18n="rp.5">Quotes followed up</span><b>14</b></div>
-        <div class="rrow hl"><span data-i18n="rp.6">New jobs booked</span><b>4</b></div>
-        <p class="fine" data-i18n="rp.cap">This is what you'd see every Monday. Not a real client.</p>
-      </div>
+    <span class="eyebrow" data-i18n="use.eyebrow">Use cases</span>
+    <h2 data-i18n="use.h2">What we automate.</h2>
+    <p class="sub" data-i18n="use.sub">We start with what costs you the most. Most businesses begin with one or two of these.</p>
+    <div class="uses">
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg><h3 data-i18n="u1h">Speed-to-lead agent</h3><p data-i18n="u1">New leads from your website, Google or Facebook get a reply right away, a few quick questions, and a booked call.</p></div>
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><h3 data-i18n="u2h">Missed-call text back</h3><p data-i18n="u2">When you miss a call, the person gets a text right away. Anything urgent goes to a real person on your team.</p></div>
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg><h3 data-i18n="u3h">AI receptionist</h3><p data-i18n="u3">Answers common questions and takes requests by chat or phone, day and night. What it can’t handle goes to your team.</p></div>
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><h3 data-i18n="u4h">Quote follow-up</h3><p data-i18n="u4">Every open quote gets friendly follow-ups on a schedule, with messages you approve, until you get a yes or a no.</p></div>
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><h3 data-i18n="u5h">Booking and reminders</h3><p data-i18n="u5">Customers pick a time on their own and get reminders, so fewer people forget their appointment.</p></div>
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><h3 data-i18n="u6h">Google review requests</h3><p data-i18n="u6">After each job, customers get a simple link to leave you a review.</p></div>
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 5V5L7 10z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg><h3 data-i18n="u7h">Lead generation</h3><p data-i18n="u7">We reach out to past customers and old leads with offers you approve, to fill the quiet weeks.</p></div>
+      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><h3 data-i18n="u8h">Back-office busywork</h3><p data-i18n="u8">Data entry, invoice reminders and reports that update themselves between your tools, so your team stops copying and pasting.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band center" id="calc">
+<section class="band center" id="dashboard">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="calc.eyebrow">Your numbers</span>
-    <h2 data-i18n="calc.h2">What are missed calls costing you?</h2>
-    <p class="sub" data-i18n="calc.sub">Move the sliders to match your shop. We show two things: what's at stake, and what you could really win back.</p>
-
-    <div class="calc">
-      <div class="calc-in">
-        <h4 data-i18n="calc.g1">Calls</h4>
-        <div class="sl"><label for="c-calls"><span data-i18n="calc.calls">Calls you get each week</span><output id="o-calls"></output></label><input type="range" id="c-calls" min="10" max="150" step="5" value="40"></div>
-        <div class="sl"><label for="c-miss"><span data-i18n="calc.miss">Calls nobody answers</span><output id="o-miss"></output></label><input type="range" id="c-miss" min="5" max="60" value="27"></div>
-        <div class="sl"><label for="c-job"><span data-i18n="calc.job">Average job value</span><output id="o-job"></output></label><input type="range" id="c-job" min="150" max="2000" step="25" value="400"></div>
-        <h4 data-i18n="calc.g2">Quotes</h4>
-        <div class="sl"><label for="c-q"><span data-i18n="calc.q">Open quotes each month</span><output id="o-q"></output></label><input type="range" id="c-q" min="0" max="60" value="10"></div>
-        <div class="sl"><label for="c-qv"><span data-i18n="calc.qv">Average quote value</span><output id="o-qv"></output></label><input type="range" id="c-qv" min="500" max="15000" step="250" value="1500"></div>
-        <div class="sl"><label for="c-qw"><span data-i18n="calc.qw">Extra quotes won with follow-up</span><output id="o-qw"></output></label><input type="range" id="c-qw" min="0" max="20" value="5"></div>
+    <span class="eyebrow" data-i18n="db.eyebrow">Custom build</span>
+    <h2 data-i18n="db.h2">Five apps? One dashboard.</h2>
+    <p class="sub" data-i18n="db.sub">Most businesses juggle an inbox, a calendar, payments, a booking tool and a few spreadsheets. We connect them into one private dashboard your team actually uses.</p>
+    <div class="dash reveal">
+      <div class="dash-col">
+        <h4 data-i18n="db.c1">Your tools</h4>
+        <div class="chips"><span data-i18n="db.t1">Email</span><span data-i18n="db.t2">Calendar</span><span data-i18n="db.t3">Payments</span><span data-i18n="db.t4">Booking</span><span data-i18n="db.t5">Spreadsheets</span><span data-i18n="db.t6">Calls and texts</span></div>
       </div>
-
-      <div class="calc-out" aria-live="polite">
-        <div class="row-out muted"><span data-i18n="calc.r1">Missed-call jobs at stake each year</span><b id="r-stake"></b><small data-i18n="calc.r1s">Not money you get back. Just what's on the table.</small></div>
-        <div class="row-out"><span data-i18n="calc.r2">Jobs you could win back from calls</span><b id="r-calls"></b></div>
-        <div class="row-out"><span data-i18n="calc.r3">Extra quotes won with follow-up</span><b id="r-quotes"></b></div>
-        <div class="row-out big"><span data-i18n="calc.r4">Realistic win-back each year</span><b id="r-total"></b></div>
-        <p class="calc-note" data-i18n="calc.asm">We assume 1 in 5 missed callers needed a job, we reach 6 in 10 of them in time, and half of those still book.</p>
-        <p class="calc-note" data-i18n="calc.note">This is an estimate, not a promise. In the audit, we check it against your real calls and quotes.</p>
-        <a href="#book" class="btn" data-i18n="calc.cta">Check my real number</a>
+      <div class="dash-arrow" aria-hidden="true">→</div>
+      <div class="dash-card">
+        <h4 data-i18n="db.c2">Your dashboard</h4>
+        <div class="dash-row"><i></i><span data-i18n="db.r1">Today’s tasks</span></div>
+        <div class="dash-row"><i></i><span data-i18n="db.r2">New leads and replies</span></div>
+        <div class="dash-row"><i></i><span data-i18n="db.r3">Open quotes</span></div>
+        <div class="dash-row"><i></i><span data-i18n="db.r4">Unpaid invoices</span></div>
+        <div class="dash-row"><i></i><span data-i18n="db.r5">Morning report</span></div>
       </div>
+      <div class="dash-arrow" aria-hidden="true">→</div>
+      <div class="dash-col">
+        <h4 data-i18n="db.c3">Your team</h4>
+        <ul class="team"><li data-i18n="db.m1">One place to look</li><li data-i18n="db.m2">Knows what to do next</li><li data-i18n="db.m3">No copying between apps</li></ul>
+      </div>
+    </div>
+    <div class="audit">
+      <div class="reveal"><b data-i18n="db.k1h">Keep</b><p data-i18n="db.k1">The tools that already work for you stay.</p></div>
+      <div class="reveal"><b data-i18n="db.k2h">Connect</b><p data-i18n="db.k2">The ones that don’t talk to each other get linked.</p></div>
+      <div class="reveal"><b data-i18n="db.k3h">Cut</b><p data-i18n="db.k3">The ones you pay for twice can go.</p></div>
     </div>
   </div>
 </section>
 
-<section class="center" id="how">
+<section class="center" id="vision">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="how.eyebrow">The Tempo Method</span>
-    <h2 data-i18n="how.h2">Four steps. One clear next move each time.</h2>
-    <div class="steps">
-      <svg class="pulse-line" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
-        <path class="ecg-base" pathLength="1000" vector-effect="non-scaling-stroke" d="M0 20 H70 L78 16 L84 20 L90 20 L96 3 L104 37 L111 12 L116 20 H270 L278 16 L284 20 L290 20 L296 3 L304 37 L311 12 L316 20 H470 L478 16 L484 20 L490 20 L496 3 L504 37 L511 12 L516 20 H600"/>
-        <path class="ecg-beat" pathLength="1000" vector-effect="non-scaling-stroke" d="M0 20 H70 L78 16 L84 20 L90 20 L96 3 L104 37 L111 12 L116 20 H270 L278 16 L284 20 L290 20 L296 3 L304 37 L311 12 L316 20 H470 L478 16 L484 20 L490 20 L496 3 L504 37 L511 12 L516 20 H600"/>
+    <span class="eyebrow" data-i18n="vs.eyebrow">Case study</span>
+    <article class="vcase reveal">
+      <div class="vcase-vis">
+        <img class="vcase-wordmark" src="/assets/vision-logo.png" alt="VISION">
+      </div>
+      <div class="vcase-body">
+        <div class="vcase-logo"><img src="/assets/vision-logo.png" alt="VISION logo"></div>
+        <h2 class="vcase-title">VISION DANCE</h2>
+        <p class="vcase-note" data-i18n="vs.note">Jamie’s own company, not a Tempo client.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band center" id="how">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="how.eyebrow">How it works</span>
+    <h2 data-i18n="how.h2">Three steps. No pressure.</h2>
+    <div class="steps steps-3">
+      <svg class="pulse-line" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">
+        <path class="ecg-base" pathLength="1000" vector-effect="non-scaling-stroke" d="M0 20 H70 L78 16 L84 20 L90 20 L96 3 L104 37 L111 12 L116 20 H270 L278 16 L284 20 L290 20 L296 3 L304 37 L311 12 L316 20 H400"/>
+        <path class="ecg-beat" pathLength="1000" vector-effect="non-scaling-stroke" d="M0 20 H70 L78 16 L84 20 L90 20 L96 3 L104 37 L111 12 L116 20 H270 L278 16 L284 20 L290 20 L296 3 L304 37 L311 12 L316 20 H400"/>
       </svg>
-      <div class="step"><div class="dot">1</div><span class="k" data-i18n="how.1k">30 minutes · Free</span><h3 data-i18n="how.1h">Free assessment</h3><p data-i18n="how.1">We look at your calls and quotes together. You learn if it's worth fixing. If it's not, we tell you.</p></div>
-      <div class="step"><div class="dot">2</div><span class="k" data-i18n="how.2k">About 1 week</span><h3 data-i18n="how.2h">Job Leak Audit</h3><p data-i18n="how.2">We use your real data to find the jobs you're losing. You keep the plan, even if you stop here.</p></div>
-      <div class="step"><div class="dot">3</div><span class="k" data-i18n="how.3k">Live in 21 days</span><h3 data-i18n="how.3h">We install it</h3><p data-i18n="how.3">We set up your Dispatch Command Center.</p></div>
-      <div class="step"><div class="dot">4</div><span class="k" data-i18n="how.4k">Every month</span><h3 data-i18n="how.4h">We watch and improve</h3><p data-i18n="how.4">We check it every week, fix what breaks, and send you a report on jobs booked.</p></div>
+      <div class="step"><div class="dot">1</div><h3 data-i18n="how.1h">Free call</h3><p data-i18n="how.1">30 minutes, free. We find the tasks eating your team’s time and the leads slipping away. If it isn’t worth it, we tell you.</p></div>
+      <div class="step"><div class="dot">2</div><h3 data-i18n="how.2h">We show you</h3><p data-i18n="how.2">We show you what to automate first, using your real calls, leads and quotes, not guesses.</p></div>
+      <div class="step"><div class="dot">3</div><h3 data-i18n="how.3h">We build it</h3><p data-i18n="how.3">We build it around the phone line, calendar and tools you already use, test it, and train your team.</p></div>
     </div>
+    <p class="sub fit-line" data-i18n="how.fit">If it will not pay off for you, we will tell you on the first call.</p>
   </div>
 </section>
 
-<section class="band center" id="audit">
+<section class="center trades-band" id="trades">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="g.eyebrow">No-risk start</span>
-    <h2 data-i18n-html="g.h2">One promise. <span class="dim">In writing.</span></h2>
-
-    <div class="guarantee reveal">
-      <div class="seal"><span data-i18n="g.sealn">$10K</span><small data-i18n="g.seal">or it's free</small></div>
-      <div>
-        <h3 data-i18n="g.1h">If we don't find $10,000, your audit is free.</h3>
-        <p data-i18n="g.1">If we can't find at least $10,000 a year in documented job opportunities, you don't pay for the audit.</p>
-        <ul class="terms">
-          <li data-i18n-html="g.t1"><b>Documented.</b> We use your real missed calls and open quotes, not guesses.</li>
-          <li data-i18n-html="g.t2"><b>Shown to you.</b> You see every number and how we got it. We agree on the math before we start.</li>
-          <li data-i18n-html="g.t3"><b>Clear limit.</b> It covers the audit fee.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="center" id="fit">
-  <div class="wrap">
-    <span class="eyebrow" data-i18n="fit.eyebrow">Is this for you?</span>
-    <h2 data-i18n="fit.h2">Built for busy shops.</h2>
-    <p class="sub" data-i18n="fit.sub">If it won't pay off for you, we'll tell you on the first call.</p>
-    <div class="fit">
-      <div class="card fit-yes reveal">
-        <h3 data-i18n="fit.yh">A good fit</h3>
-        <ul>
-          <li data-i18n="fit.y1">Plumbing, heating or electrical company</li>
-          <li data-i18n="fit.y2">About 5 to 30 people</li>
-          <li data-i18n="fit.y3">30 or more calls coming in each week</li>
-          <li data-i18n="fit.y4">Calls get missed and quotes go quiet</li>
-        </ul>
-      </div>
-      <div class="card fit-no reveal">
-        <h3 data-i18n="fit.nh">Not a fit (yet)</h3>
-        <ul>
-          <li data-i18n="fit.n1">You get only a few calls a week</li>
-          <li data-i18n="fit.n2">Someone already answers every call fast</li>
-        </ul>
-      </div>
-    </div>
+    <h2 data-i18n="tr.h2">Plumbers, heating and electrical? There is a page just for you.</h2>
+    <a href="/trades/" class="btn btn-line" data-i18n="tr.btn">See the trades page</a>
   </div>
 </section>
 
@@ -214,15 +161,11 @@
     <span class="eyebrow">FAQ</span>
     <h2 data-i18n="faq.h2">Good questions.</h2>
     <div class="faq">
-      <details><summary data-i18n="q2">What happens with emergencies?</summary><p data-i18n="a2">Urgent calls, like a burst pipe or no heat, go straight to a real person on your team. The system never handles an emergency on its own.</p></details>
-      <details><summary data-i18n="q3">What if a customer writes back?</summary><p data-i18n="a3">Your team gets told right away, with the full message. You decide how to answer.</p></details>
-      <details><summary data-i18n="q5">Does it work with my software?</summary><p data-i18n="a5">We work with the phone line, calendar and booking tool you already use. We check this on the free call before you pay anything. We also offer custom builds.</p></details>
-      <details><summary data-i18n="q6">Is it legal to text my customers?</summary><p data-i18n="a6">Yes, when it's done right. Every message follows Canada's anti-spam law: it says who it's from and how to stop.</p></details>
-    </div>
-    <div class="checks">
-      <span data-i18n="ck.1">Free 30-minute assessment</span>
-      <span data-i18n="ck.2">Not worth it? We'll tell you</span>
-      <span data-i18n="ck.3">French first, English too</span>
+      <details><summary data-i18n="q0">What is an AI automation?</summary><p data-i18n="a0">A small system that does a task for you, like replying to a new lead or following up on a quote. It runs on its own, around the clock, inside the tools you already have.</p></details>
+      <details><summary data-i18n="q4">Will a robot talk to my customers?</summary><p data-i18n="a4">Only with messages you approve. Anything urgent, sensitive or unclear goes to a real person on your team.</p></details>
+      <details><summary data-i18n="q1">What if a customer writes back?</summary><p data-i18n="a1">Your team gets told right away, with the full message. You decide how to answer.</p></details>
+      <details><summary data-i18n="q2">Does it work with my software?</summary><p data-i18n="a2">We work with the phone line, calendar and booking tool you already use. We check this on the free call before you pay anything. We also offer custom builds.</p></details>
+      <details><summary data-i18n="q3">Is it legal to text my customers?</summary><p data-i18n="a3">Yes, when it is done right. Every message follows Canada's anti-spam law: it says who it is from and how to stop.</p></details>
     </div>
   </div>
 </section>
@@ -232,19 +175,12 @@
     <div>
       <span class="eyebrow" data-i18n="bk.eyebrow">Next step</span>
       <h2 data-i18n="bk.h2">Book your free opportunity assessment.</h2>
-      <p class="sub" data-i18n="bk.sub">30 minutes, by phone or video. No pressure.</p>
-      <h4 class="learn-h" data-i18n="bk.lh">What you'll walk away with:</h4>
-      <ul class="facts">
-        <li><b>1</b><span data-i18n="bk.1">About how many jobs you lose each month to missed calls and quiet quotes</span></li>
-        <li><b>2</b><span data-i18n="bk.2">Whether you qualify for the $10K audit guarantee</span></li>
-        <li><b>3</b><span data-i18n="bk.3">A straight answer: worth fixing, or not</span></li>
-      </ul>
+      <p class="sub" data-i18n="bk.sub">Pick a time that works for you.</p>
     </div>
     <div class="book-card">
       <svg class="book-ic" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15.5" r="1.6" fill="currentColor"/></svg>
-      <h3 data-i18n="bk.ch">Pick a time that works for you</h3>
-      <p data-i18n="bk.cp">Choose a 30-minute slot on our calendar. You'll get a confirmation by email right away.</p>
-      <a class="btn" data-calendly target="_blank" rel="noopener" href="#" data-i18n="bk.cb">Choose a time</a>
+      <h3 data-i18n="bk.ch">30 minutes, phone or video</h3>
+      <a class="btn" data-calendly target="_blank" rel="noopener" href="https://cal.com/james-elalouf-jhoqaf/discovery" data-i18n="bk.cb">Choose a time</a>
       <p class="fine" data-i18n="bk.cf">Opens our booking calendar in a new tab.</p>
     </div>
   </div>
@@ -252,8 +188,8 @@
 
 <footer>
   <div class="wrap">
-    <a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span class="logo-sub">Labs</span></a>
-    <span data-i18n="ft.1">Job recovery for Quebec plumbing, heating &amp; electrical contractors</span>
+    <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span class="logo-sub">Labs</span></a>
+    <span data-i18n="ft.1">AI automation for Quebec businesses</span>
     <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>
     <span>© <span class="yr"></span> Tempo Labs</span>
   </div>
@@ -261,86 +197,120 @@
 
 <script>
 window.FR = {
-  "nav.dcc":"Le système","nav.calc":"Calculateur","nav.audit":"Garanties","nav.cta":"Évaluation gratuite",
-  "hero.eyebrow":"Pour les entrepreneurs en plomberie, chauffage et électricité du Québec",
-  "hero.h1":"Arrêtez de perdre des jobs à cause des appels manqués <span class=\"dim\">et des soumissions oubliées.</span>",
-  "hero.sub":"On aide les entreprises de plomberie, de chauffage et d'électricité à rattraper les appels manqués, à relancer les soumissions et à remplir leur horaire tout seul. Sans travail de plus pour votre bureau.",
-  "hero.cta":"Voir combien vous perdez","hero.fine":"Évaluation gratuite de 30 minutes",
-  "tag.1":"Texto après un appel manqué","tag.2":"Relance des soumissions","tag.3":"Prise de rendez-vous","tag.4":"Rapport de jobs chaque semaine",
-  "st.1u":"appels/sem.","st.1":"Appels qui entrent dans une entreprise exemple",
-  "st.2":"Des appels restent sans réponse (chiffre de l'industrie, pas le vôtre)",
-  "st.3n":"45 k$","st.3u":"/an","st.3":"En jobs que ces appels manqués auraient pu donner",
-  "st.cap":"Exemple seulement. On trouve votre vrai chiffre pendant l'audit.",
-  "leak.eyebrow":"Où les jobs s'en vont","leak.h2":"Le client essaie de vous joindre. <span class=\"dim\">Mais vous le laissez filer.</span>",
-  "leak.sub":"Votre prochaine job ne devrait pas dépendre de quelqu'un qui répond au téléphone.",
-  "leak.1h":"Appels manqués","leak.1":"Votre équipe est sur un chantier ou sur l'autre ligne. Le client raccroche et appelle l'entreprise suivante.",
-  "leak.2h":"Réponses trop lentes","leak.2":"Vous rappelez en fin de journée. Rendu là, quelqu'un d'autre a eu la job.",
-  "leak.3h":"Soumissions sans suivi","leak.3":"Vous envoyez une soumission. Personne ne fait de suivi. Le client oublie.",
-  "dcc.eyebrow":"Comment on règle ça","dcc.h2":"Le Centre de répartition.",
-  "dcc.sub":"Un seul endroit où chaque appel, soumission et rendez-vous est suivi jusqu'au bout. Ça marche avec le téléphone, le calendrier et les applis que vous utilisez déjà.",
-  "fl.1":"Un appel est manqué","fl.2":"Un texto part en quelques secondes, en français","fl.3":"On note ce dont le client a besoin","fl.4":"Rendez-vous pris, ou envoyé à votre équipe","fl.5":"Compté dans votre rapport de la semaine",
-  "wf.1h":"Récupérer les appels manqués","wf.1":"Quand vous manquez un appel, le client reçoit tout de suite un texto. On lui demande ce dont il a besoin. Les urgences et les cas pas clairs vont direct à une vraie personne de votre équipe.",
-  "wf.2h":"Relancer les soumissions","wf.2":"Chaque soumission ouverte reçoit des relances polies, selon un horaire fixe, avec des messages que vous approuvez. Quand un client répond, votre équipe est avertie tout de suite.",
-  "wf.3h":"Rendez-vous et suivi","wf.3":"Les clients prêts entrent dans votre façon habituelle de prendre les rendez-vous. Chaque semaine, vous voyez quels appels et quelles soumissions sont devenus de vraies jobs.",
-  "wf.note":"Chaque texto dit de qui il vient et comment arrêter de recevoir des messages, comme l'exige la loi canadienne anti-pourriel.",
-  "rp.h":"Rapport de la semaine","rp.tag":"Exemple seulement","rp.1":"Appels manqués","rp.2":"Textos envoyés","rp.3":"Ont répondu","rp.4":"Envoyés à votre équipe (urgent)","rp.5":"Soumissions relancées","rp.6":"Nouvelles jobs au calendrier","rp.cap":"Voici ce que vous verriez chaque lundi. Pas un vrai client.",
-  "calc.eyebrow":"Vos chiffres","calc.h2":"Combien vous coûtent les appels manqués?",
-  "calc.sub":"Bougez les curseurs selon votre entreprise. On vous montre deux choses : ce qui est en jeu, et ce que vous pourriez vraiment récupérer.",
-  "calc.g1":"Appels","calc.calls":"Appels reçus par semaine","calc.miss":"Appels sans réponse","calc.job":"Valeur moyenne d'une job",
-  "calc.g2":"Soumissions","calc.q":"Soumissions ouvertes par mois","calc.qv":"Valeur moyenne d'une soumission","calc.qw":"Soumissions de plus gagnées avec le suivi",
-  "calc.r1":"Jobs en jeu à cause des appels manqués, par an","calc.r1s":"Pas de l'argent récupéré. Juste ce qui est sur la table.",
-  "calc.r2":"Jobs récupérables grâce aux appels","calc.r3":"Soumissions de plus gagnées avec le suivi","calc.r4":"Récupération réaliste par année",
-  "calc.asm":"On suppose que 1 client manqué sur 5 avait besoin d'une job, qu'on en rejoint 6 sur 10 à temps, et que la moitié réserve quand même.",
-  "calc.note":"C'est une estimation, pas une promesse. Pendant l'audit, on la vérifie avec vos vrais appels et vos vraies soumissions.","calc.cta":"Vérifier mon vrai chiffre",
-  "how.eyebrow":"La méthode Tempo","how.h2":"Quatre étapes. Une prochaine étape claire à chaque fois.",
-  "how.1k":"30 minutes · Gratuit","how.1h":"Évaluation gratuite","how.1":"On regarde vos appels et vos soumissions ensemble. Vous savez si ça vaut la peine. Si ce n'est pas le cas, on vous le dit.",
-  "how.2k":"Environ 1 semaine","how.2h":"Audit des jobs perdues","how.2":"On utilise vos vraies données pour trouver les jobs que vous perdez. Le plan est à vous, même si vous arrêtez là.",
-  "how.3k":"En marche en 21 jours","how.3h":"On l'installe","how.3":"On met en place votre Centre de répartition.",
-  "how.4k":"Chaque mois","how.4h":"On surveille et on améliore","how.4":"On le vérifie chaque semaine, on répare ce qui brise et on vous envoie un rapport des jobs réservées.",
-  "g.eyebrow":"Commencer sans risque","g.h2":"Une promesse. <span class=\"dim\">Par écrit.</span>","g.sealn":"10 k$","g.seal":"ou c'est gratuit",
-  "g.1h":"Si on ne trouve pas 10 000 $, votre audit est gratuit.","g.1":"Si on ne trouve pas au moins 10 000 $ par année en occasions de jobs documentées, vous ne payez pas l'audit.",
-  "g.t1":"<b>Documenté.</b> On utilise vos vrais appels manqués et vos vraies soumissions ouvertes, pas des suppositions.",
-  "g.t2":"<b>Montré à vous.</b> Vous voyez chaque chiffre et comment on l'a trouvé. On s'entend sur le calcul avant de commencer.",
-  "g.t3":"<b>Limite claire.</b> Ça couvre le prix de l'audit.",
-  "g.t4":"<b>Le temps sauvé est à part.</b> Les heures de bureau sauvées sont montrées à part et ne comptent pas dans les 10 000 $.",
-  "fit.eyebrow":"Est-ce pour vous?","fit.h2":"Fait pour les entreprises occupées.","fit.sub":"Si ça ne sera pas payant pour vous, on vous le dit dès le premier appel.",
-  "fit.yh":"Un bon fit","fit.y1":"Entreprise de plomberie, de chauffage ou d'électricité","fit.y2":"Environ 5 à 30 personnes","fit.y3":"30 appels ou plus par semaine","fit.y4":"Des appels sont manqués et des soumissions restent sans réponse","fit.y5":"Le propriétaire ou le directeur est à l'appel",
-  "fit.nh":"Pas un fit (pour l'instant)","fit.n1":"Vous recevez seulement quelques appels par semaine","fit.n2":"Quelqu'un répond déjà vite à chaque appel",
+  "nav.uses":"Cas d’utilisation",
+  "nav.how":"Comment ça marche",
+  "nav.trades":"Plomberie, chauffage et électricité",
+  "nav.cta":"Réserver un appel gratuit",
+  "hero.eyebrow":"Automatisation IA pour les entreprises du Québec",
+  "hero.h1":"Gagnez du temps et faites plus d’argent, <span class=\"dim\">sans embaucher.</span>",
+  "hero.sub":"On bâtit des automatisations IA qui répondent à vos clients, relancent vos soumissions et s’occupent des tâches répétitives, dans les outils que vous utilisez déjà.",
+  "hero.cta":"Réserver un appel gratuit de 30 minutes",
+  "hero.fine":"Évaluation offerte de 30 minutes",
+  "p1h":"Plus de temps",
+  "p1":"Les tâches répétitives se font toutes seules.",
+  "p2h":"Plus de jobs",
+  "p2":"Chaque demande reçoit une réponse rapide et un suivi.",
+  "p3h":"La même équipe",
+  "p3":"Pas besoin d’embaucher pour suivre la demande.",
+  "cmp.eyebrow":"Avant et après",
+  "cmp.h2":"Où le temps et les clients vous échappent.",
+  "cmp.col0":"Le moment",
+  "cmp.col1":"Aujourd’hui",
+  "cmp.col2":"Avec Tempo",
+  "use.eyebrow":"Cas d’utilisation",
+  "use.h2":"Ce qu’on automatise.",
+  "use.sub":"On commence par ce qui vous coûte le plus cher. La plupart des entreprises commencent avec une ou deux de ces automatisations.",
+  "how.eyebrow":"Comment ça marche",
+  "how.h2":"Trois étapes. Aucune pression.",
+  "how.1h":"Appel gratuit",
+  "how.1":"30 minutes, gratuit. On trouve les tâches qui prennent le temps de votre équipe et les clients qui vous échappent. Si ça n’en vaut pas la peine, on vous le dit.",
+  "how.2h":"On vous montre",
+  "how.2":"On vous montre quoi automatiser en premier, à partir de vos vrais appels, demandes et soumissions, pas de suppositions.",
+  "how.3h":"On le bâtit",
+  "how.3":"On le bâtit autour de votre ligne téléphonique, votre calendrier et vos outils, on le teste, et on forme votre équipe.",
+  "how.fit":"Si ça n’en vaut pas la peine pour vous, on vous le dit dès le premier appel.",
+  "tr.h2":"Plomberie, chauffage et électricité? Il y a une page juste pour vous.",
+  "tr.btn":"Voir la page plomberie, chauffage et électricité",
   "faq.h2":"Bonnes questions.",
-  "q2":"Qu'est-ce qui arrive avec les urgences?","a2":"Les appels urgents, comme un tuyau qui a éclaté ou une panne de chauffage, vont direct à une vraie personne de votre équipe. Le système ne gère jamais une urgence tout seul.",
-  "q3":"Et si un client répond au texto?","a3":"Votre équipe est avertie tout de suite, avec le message au complet. C'est vous qui décidez quoi répondre.",
-  "q5":"Est-ce que ça marche avec mon logiciel?","a5":"On travaille avec la ligne téléphonique, le calendrier et l'outil de rendez-vous que vous avez déjà. On le vérifie pendant l'appel gratuit, avant que vous payiez quoi que ce soit. On offre aussi des solutions sur mesure.",
-  "q6":"Est-ce légal d'envoyer des textos à mes clients?","a6":"Oui, quand c'est bien fait. Chaque message respecte la loi canadienne anti-pourriel : il dit de qui il vient et comment arrêter.",
-  "ck.1":"Évaluation gratuite de 30 minutes","ck.2":"Pas rentable? On vous le dit","ck.3":"En français d'abord, en anglais aussi",
-  "bk.eyebrow":"Prochaine étape","bk.h2":"Réservez votre évaluation gratuite.","bk.sub":"30 minutes, au téléphone ou en vidéo. Aucune pression.",
-  "bk.lh":"Ce que vous allez savoir :","bk.1":"Environ combien de jobs vous perdez chaque mois à cause des appels manqués et des soumissions sans suivi","bk.2":"Si vous êtes admissible à la garantie d'audit de 10 000 $","bk.3":"Une réponse franche : ça vaut la peine, ou non",
-  "bk.ch":"Choisissez le moment qui vous convient","bk.cp":"Réservez une plage de 30 minutes dans notre calendrier. Vous recevez une confirmation par courriel tout de suite.","bk.cb":"Choisir un moment","bk.cf":"Ouvre notre calendrier de réservation dans un nouvel onglet.",
-  "ft.1":"Récupération de jobs pour les entrepreneurs en plomberie, chauffage et électricité du Québec"
+  "q0":"C’est quoi, une automatisation IA?",
+  "a0":"C’est un petit système qui fait une tâche à votre place, comme répondre à un nouveau client ou relancer une soumission. Il roule tout seul, 24 heures sur 24, dans les outils que vous avez déjà.",
+  "q4":"Est-ce qu’un robot va parler à mes clients?",
+  "a4":"Seulement avec des messages que vous approuvez. Tout ce qui est urgent, délicat ou pas clair va à une vraie personne de votre équipe.",
+  "q1":"Et si un client répond?",
+  "a1":"Votre équipe est avisée tout de suite, avec le message complet. C’est vous qui décidez comment répondre.",
+  "q2":"Est-ce que ça marche avec mon logiciel?",
+  "a2":"On travaille avec la ligne téléphonique, le calendrier et l’outil de rendez-vous que vous avez déjà. On le vérifie pendant l’appel gratuit, avant que vous payiez quoi que ce soit. On offre aussi des solutions sur mesure.",
+  "q3":"Est-ce légal d’envoyer des textos à mes clients?",
+  "a3":"Oui, quand c’est bien fait. Chaque message respecte la loi canadienne anti-pourriel : il dit de qui il vient et comment arrêter.",
+  "bk.eyebrow":"Prochaine étape",
+  "bk.h2":"Réservez votre évaluation offerte.",
+  "bk.sub":"Choisissez le moment qui vous convient.",
+  "bk.ch":"30 minutes, au téléphone ou en vidéo",
+  "bk.cb":"Choisir un moment",
+  "bk.cf":"Ouvre notre calendrier de réservation dans un nouvel onglet.",
+  "ft.1":"Automatisation IA pour les entreprises du Québec",
+  "u1h":"Agent de réponse instantanée",
+  "u1":"Les nouveaux clients qui arrivent par votre site, Google ou Facebook reçoivent une réponse tout de suite, quelques questions rapides, et un rendez-vous.",
+  "u2h":"Texto après un appel manqué",
+  "u2":"Quand vous manquez un appel, la personne reçoit un texto tout de suite. Tout ce qui est urgent va à une vraie personne de votre équipe.",
+  "u3h":"Réceptionniste IA",
+  "u3":"Répond aux questions courantes et prend les demandes par clavardage ou au téléphone, jour et nuit. Ce qu’elle ne peut pas régler va à votre équipe.",
+  "u4h":"Relance des soumissions",
+  "u4":"Chaque soumission ouverte reçoit des relances courtoises selon un calendrier, avec des messages que vous approuvez, jusqu’à un oui ou un non.",
+  "u5h":"Rendez-vous et rappels",
+  "u5":"Vos clients choisissent eux-mêmes un moment et reçoivent des rappels, pour que moins de gens oublient leur rendez-vous.",
+  "u6h":"Demandes d’avis Google",
+  "u6":"Après chaque job, vos clients reçoivent un lien simple pour vous laisser un avis.",
+  "u7h":"Génération de clients",
+  "u7":"On recontacte vos anciens clients et vos vieilles demandes avec des offres que vous approuvez, pour remplir les semaines tranquilles.",
+  "u8h":"Tâches de bureau",
+  "u8":"La saisie de données, les rappels de factures et les rapports se mettent à jour tout seuls entre vos outils. Votre équipe arrête de copier-coller.",
+  "c1m":"Un client remplit votre formulaire à 21 h.",
+  "c1t":"Il a une réponse le lendemain, si jamais.",
+  "c1w":"Il reçoit une réponse tout de suite, et un moment pour vous parler.",
+  "c2m":"Un appel tombe dans la boîte vocale.",
+  "c2t":"Il appelle la prochaine entreprise sur Google.",
+  "c2w":"Il reçoit un texto en quelques secondes qui lui demande ce dont il a besoin.",
+  "c3m":"Vous envoyez une soumission.",
+  "c3t":"Personne ne fait de suivi. Ça reste sans réponse.",
+  "c3w":"Les relances partent selon un calendrier jusqu’à un oui ou un non.",
+  "c4m":"Une job est terminée.",
+  "c4t":"Personne ne demande d’avis.",
+  "c4w":"Le client reçoit un lien pour laisser un avis la journée même.",
+  "c5m":"C’est la fin de la journée.",
+  "c5t":"Quelqu’un copie des données d’une appli à l’autre.",
+  "c5w":"Vos applis se mettent à jour entre elles, toutes seules.",
+  "db.eyebrow":"Sur mesure",
+  "db.h2":"Cinq applis? Un seul tableau de bord.",
+  "db.sub":"La plupart des entreprises jonglent avec une boîte courriel, un calendrier, les paiements, un outil de réservation et quelques chiffriers. On les relie dans un seul tableau de bord privé que votre équipe utilise vraiment.",
+  "db.c1":"Vos outils",
+  "db.t1":"Courriel",
+  "db.t2":"Calendrier",
+  "db.t3":"Paiements",
+  "db.t4":"Réservations",
+  "db.t5":"Chiffriers",
+  "db.t6":"Appels et textos",
+  "db.c2":"Votre tableau de bord",
+  "db.r1":"Les tâches du jour",
+  "db.r2":"Nouveaux clients et réponses",
+  "db.r3":"Soumissions ouvertes",
+  "db.r4":"Factures impayées",
+  "db.r5":"Rapport du matin",
+  "db.c3":"Votre équipe",
+  "db.m1":"Un seul endroit où regarder",
+  "db.m2":"Sait quoi faire ensuite",
+  "db.m3":"Plus de copier-coller entre les applis",
+  "db.k1h":"Garder",
+  "db.k1":"Les outils qui marchent déjà pour vous restent.",
+  "db.k2h":"Relier",
+  "db.k2":"Ceux qui ne se parlent pas sont connectés.",
+  "db.k3h":"Couper",
+  "db.k3":"Ceux que vous payez en double peuvent partir.",
+  "vs.eyebrow":"Étude de cas",
+  "vs.note":"L’entreprise de Jamie, pas un client de Tempo."
 };
 </script>
-<script src="site.js"></script>
-<script>
-(() => {
-  const $ = id => document.getElementById(id);
-  const ids = ["calls","miss","job","q","qv","qw"];
-  const pct = ["miss","qw"], money = ["job","qv"];
-  const NEED = 0.2, REACH = 0.6, BOOK = 0.5;
-  function render(){
-    const v = {}; ids.forEach(k => v[k] = +$("c-" + k).value);
-    ids.forEach(k => $("o-" + k).textContent = pct.includes(k) ? v[k] + (Site.lang === "fr" ? " %" : "%") :money.includes(k) ? Site.money(v[k]) : Site.num(v[k]));
-    const missedYear = v.calls * 52 * v.miss / 100;
-    const stake = missedYear * NEED * v.job;
-    const fromCalls = stake * REACH * BOOK;
-    const fromQuotes = v.q * 12 * v.qv * v.qw / 100;
-    $("r-stake").textContent = Site.money(stake);
-    $("r-calls").textContent = Site.money(fromCalls);
-    $("r-quotes").textContent = Site.money(fromQuotes);
-    $("r-total").textContent = Site.money(fromCalls + fromQuotes);
-  }
-  ids.forEach(k => $("c-" + k).addEventListener("input", render));
-  Site.update = render;
-})();
-Site.init();
-</script>
+<script src="/site.js"></script>
+<script>Site.init();</script>
 </body>
 </html>
