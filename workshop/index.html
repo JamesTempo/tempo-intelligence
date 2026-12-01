@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ====== EDIT THESE BEFORE LAUNCH ====== */
-/* 1. Stripe Payment Link: search for STRIPE_PAYMENT_LINK below (2 places) */
+/* 1. Stripe Payment Link: search for https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00 below (2 places) */
 /* 2. Venue: search for VENUE (en + fr) once the room is booked */
 :root{--bg:#fff;--band:#f5f5f7;--ink:#1d1d1f;--ink2:#424245;--muted:#6e6e73;--line:#e5e5ea;--blue:#1f5eff;--blue2:#1449d6;--soft:#e8efff}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -74,24 +74,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 [data-lang="en"] .fr{display:none}
 @media(max-width:720px){.ticket{grid-template-columns:1fr;padding:32px}.row{grid-template-columns:1fr;gap:4px}.host{grid-template-columns:1fr}.hero{padding:56px 0 48px}section{padding:60px 0}.navr .btn{display:none}}
 </style>
-<!-- Facebook Pixel Code -->
-<script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1092600837131064');
-  fbq('track', 'PageView');
-</script>
-<noscript>
-  <img height="1" width="1" style="display:none"
-       src="https://www.facebook.com/tr?id=1092600837131064&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Facebook Pixel Code -->
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1092600837131064');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1092600837131064&ev=PageView&noscript=1"/></noscript>
 </head>
 <body data-lang="en">
 
@@ -116,10 +101,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="facts">
     <div><b><span class="en">Wed, Dec 16</span><span class="fr">Mer. 16 déc.</span></b></div>
     <div><b>6:00–8:00 PM</b></div>
-    <div><b><span class="en">Montréal (venue announced soon)</span><span class="fr">Montréal (lieu annoncé bientôt)</span></b><!-- VENUE --></div>
+    <div><b><span class="en">Montréal (venue shared 48 h before)</span><span class="fr">Montréal (lieu dévoilé 48 h avant)</span></b><!-- VENUE --></div>
     <div><b><span class="en">20 seats only</span><span class="fr">20 places seulement</span></b></div>
   </div>
 </div></section>
+
+
+<!-- AD IMAGE -->
+<section style="padding:0 0 64px"><div class="wrap" style="max-width:560px"><img src="ad-en.jpg" alt="This is not an event. It’s a workshop. Beginner in-person AI workshop, Dec 16, 6–8 PM, Montréal" style="width:100%;border-radius:20px;display:block;box-shadow:0 20px 50px rgba(0,0,0,.15)"></div></section>
 
 <!-- WHAT YOU'LL BUILD -->
 <section class="band"><div class="wrap">
@@ -158,10 +147,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <!-- HOST -->
 <section><div class="wrap host">
-  <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1f5eff"/><g fill="#fff"><rect x="14" y="14" width="10" height="10" rx="1.5"/><path d="M27 14 H50 V24 H37 V36 A4 4 0 0 0 41 40 H50 V50 H41 A14 14 0 0 1 27 36 Z"/></g></svg>
+  <img src="jamie.jpg" alt="Jamie Elalouf" style="width:120px;height:120px;border-radius:999px;object-fit:cover">
   <div>
     <h2><span class="en">Your host: Jamie Elalouf</span><span class="fr">Votre hôte : Jamie Elalouf</span></h2>
-    <p class="lead" style="margin-bottom:0"><span class="en">Jamie is the founder of Tempo Labs, a Montréal company that builds AI systems for local businesses. He also runs VISION Dance Convention and the 1UP Dance Competition, and uses these same AI tools to run his own businesses. Tonight he'll show you how, in plain language.</span><span class="fr">Jamie est le fondateur de Tempo Labs, une entreprise montréalaise qui crée des systèmes IA pour les entreprises locales. Il dirige aussi VISION Dance Convention et la compétition 1UP, et utilise ces mêmes outils IA pour gérer ses propres entreprises. Ce soir, il vous montre comment, en mots simples.</span></p>
+    <p class="lead" style="margin-bottom:0"><span class="en">Jamie is the founder of Tempo Labs, a Montréal company that builds AI systems for local businesses. He also runs VISION Dance Convention, a 3-day dance convention, and uses these same AI tools to run it.</span><span class="fr">Jamie est le fondateur de Tempo Labs, une entreprise montréalaise qui crée des systèmes IA pour les entreprises locales. Il dirige aussi VISION Dance Convention, une convention de danse de 3 jours, et utilise ces mêmes outils IA pour la gérer.</span></p>
+    <div class="grid" style="margin-top:28px">
+      <div class="card"><div class="num" style="width:auto;height:auto;background:none;font-size:40px;font-weight:800;letter-spacing:-.03em;margin-bottom:8px">105%</div><h3><span class="en">More event attendance</span><span class="fr">Plus de participants</span></h3><p><span class="en">VISION Dance Convention, with our AI systems</span><span class="fr">VISION Dance Convention, avec nos systèmes IA</span></p></div>
+      <div class="card"><div class="num" style="width:auto;height:auto;background:none;font-size:40px;font-weight:800;letter-spacing:-.03em;margin-bottom:8px">30 h</div><h3><span class="en">Saved every week</span><span class="fr">Économisées chaque semaine</span></h3><p><span class="en">Admin work the AI now handles</span><span class="fr">Tâches administratives faites par l’IA</span></p></div>
+      <div class="card"><div class="num" style="width:auto;height:auto;background:none;font-size:40px;font-weight:800;letter-spacing:-.03em;margin-bottom:8px">3</div><h3><span class="en">Days of convention</span><span class="fr">Jours de convention</span></h3><p><span class="en">Run with the same tools you’ll learn tonight</span><span class="fr">Gérée avec les outils que vous apprenez ce soir</span></p></div>
+    </div>
   </div>
 </div></section>
 
@@ -194,7 +188,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <details><summary><span class="en">What do I need to bring?</span><span class="fr">Qu'est-ce que je dois apporter?</span></summary><p><span class="en">A laptop (Mac or Windows) and its charger. You'll also need a paid Claude plan (Pro, about $20 USD/month — you can cancel any time). We'll email you a short setup guide after you register so you're ready on the night.</span><span class="fr">Un portable (Mac ou Windows) et son chargeur. Vous aurez aussi besoin d'un forfait Claude payant (Pro, environ 20 $ US/mois — annulable en tout temps). On vous envoie un court guide de préparation après votre inscription.</span></p></details>
   <details><summary><span class="en">Is it in English or French?</span><span class="fr">C'est en anglais ou en français?</span></summary><p><span class="en">Both. Slides are bilingual and you can ask questions in either language.</span><span class="fr">Les deux. Les diapositives sont bilingues et vous pouvez poser vos questions dans la langue de votre choix.</span></p></details>
   <details><summary><span class="en">Who is this for?</span><span class="fr">C'est pour qui?</span></summary><p><span class="en">Local business owners and managers in any industry who spend too much time on repetitive work.</span><span class="fr">Les propriétaires et gestionnaires d'entreprises locales, de tous les secteurs, qui passent trop de temps sur des tâches répétitives.</span></p></details>
-  <details><summary><span class="en">Where exactly is it?</span><span class="fr">C'est où exactement?</span></summary><p><span class="en">In Montréal. We'll announce the exact venue soon and email it to everyone who registers.</span><span class="fr">À Montréal. Le lieu exact sera annoncé bientôt et envoyé par courriel à toutes les personnes inscrites.</span><!-- VENUE --></p></details>
+  <details><summary><span class="en">Where exactly is it?</span><span class="fr">C'est où exactement?</span></summary><p><span class="en">In Montréal. We'll email the exact venue to everyone who registered 48 hours before the workshop.</span><span class="fr">À Montréal. On envoie le lieu exact par courriel à toutes les personnes inscrites 48 heures avant l’atelier.</span><!-- VENUE --></p></details>
   <details><summary><span class="en">Questions before buying?</span><span class="fr">Des questions avant d'acheter?</span></summary><p><span class="en">Email <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.</span><span class="fr">Écrivez à <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.</span></p></details>
 </div></section>
 </main>
