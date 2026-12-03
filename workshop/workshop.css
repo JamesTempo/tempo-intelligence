@@ -99,3 +99,11 @@ footer a:hover{color:#fff}
 [data-lang="en"] .fr{display:none}
 @media(max-width:720px){.ticket{grid-template-columns:1fr;padding:28px 22px;gap:28px}.ticket > div:last-child{padding:24px}.row{grid-template-columns:1fr;gap:4px}.host{grid-template-columns:1fr}section{padding:64px 0}.navr .btn{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card:hover{transform:none}}
+
+/* ad flyer, host headshot and stat cards */
+.ad{padding:8px 0 72px}
+.ad .wrap{max-width:560px}
+.ad img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line2);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.headshot{width:120px;height:120px;border-radius:50%;object-fit:cover;border:1px solid var(--line2);box-shadow:0 0 0 6px rgba(79,134,255,.12)}
+.stats{margin-top:32px}
+.stats .big{font-size:44px;font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--blue);margin-bottom:12px}
