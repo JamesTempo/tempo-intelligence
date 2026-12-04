@@ -30,12 +30,14 @@ nav{position:relative;z-index:3;display:flex;align-items:center;height:84px;gap:
 .logo-mark{width:28px;height:28px;flex:none}
 .logo span{color:var(--mute);font-weight:400;margin-left:-5px}
 .nav-links{display:flex;gap:30px;font-size:14px;color:#c9cdd4;margin-left:32px;margin-right:auto}
+.nav-links a{white-space:nowrap}
 .nav-links a:hover{color:#fff}
 .lang{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
 .lang button{background:none;border:0;cursor:pointer;padding:4px 0}
 .lang button.on{color:var(--ink);font-weight:600}
 .lang i{width:1px;height:13px;background:var(--line2)}
-@media(max-width:900px){.nav-links{display:none}.lang{margin-left:auto}}
+@media(max-width:1180px){.nav-links{gap:22px;margin-left:24px}}
+@media(max-width:1100px){.nav-links{display:none}.lang{margin-left:auto}}
 @media(max-width:420px){nav .btn-sm{display:none}}
 
 /* hero */
