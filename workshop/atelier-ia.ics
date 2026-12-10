@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tempo Labs//Workshop//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-ia-20261216@tempolabs.ca
+DTSTAMP:20261210T000000Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Atelier IA Tempo Labs / AI Workshop
+LOCATION:Maison du développement durable\, salle Ville-Marie\, 50 rue Sainte-Catherine Ouest\, Montréal
+DESCRIPTION:Apportez votre portable et son chargeur. Bring your laptop and charger. https://tempolabs.ca/workshop/
+URL:https://tempolabs.ca/workshop/
+END:VEVENT
+END:VCALENDAR

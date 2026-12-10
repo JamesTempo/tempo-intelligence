@@ -1,14 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Workshop Montréal — Dec 16 | Tempo Labs</title>
-<meta name="description" content="Build your first AI employee with Claude. A hands-on, in-person workshop for Montréal business owners. Dec 16, 6–8 PM. $47.">
+<title>Atelier IA Montréal, 16 décembre | Tempo Labs</title>
+<meta name="description" content="Créez votre premier employé IA avec Claude. Atelier pratique en personne pour les propriétaires d'entreprise de Montréal. Mercredi 16 décembre, 18 h à 20 h, Maison du développement durable.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<!-- EDIT BEFORE LAUNCH: Stripe Payment Link (search buy.stripe.com, 2 places) Styles: /workshop/workshop.css -->
-<link rel="stylesheet" href="/workshop/workshop.css?v=3">
+<!--
+  EDIT IN ONE PLACE: price, seats left, email form endpoint and video are set in the WORKSHOP block
+  in the <script> at the bottom of this page. Styles: /workshop/workshop.css
+  Stripe Payment Link: search buy.stripe.com (3 places, same link).
+-->
+<link rel="stylesheet" href="/workshop/workshop.css?v=4">
 <meta name="theme-color" content="#0a0b0f">
 <!-- Facebook Pixel Code -->
 <script>
@@ -29,7 +33,7 @@
 </noscript>
 <!-- End Facebook Pixel Code -->
 </head>
-<body data-lang="en">
+<body data-lang="fr">
 
 <header><div class="wrap nav">
   <a class="brand" href="https://tempolabs.ca">
@@ -37,8 +41,11 @@
     Tempo <span>Labs</span>
   </a>
   <div class="navr">
-    <button class="lang" onclick="setLang()" aria-label="Switch language"><span class="en">Français</span><span class="fr">English</span></button>
-    <a class="btn sm" href="#tickets"><span class="en">Reserve my seat</span><span class="fr">Réserver ma place</span></a>
+    <div class="langsw" role="group" aria-label="Langue / Language">
+      <button type="button" data-setlang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn sm" href="#tickets"><span class="fr">Réserver ma place</span><span class="en">Reserve my seat</span></a>
   </div>
 </div></header>
 
@@ -52,41 +59,84 @@
     <path d="M0 420 C160 350 300 370 420 340 S650 420 800 370 S1050 300 1200 350 S1360 380 1440 360 V640 H0Z" fill="url(#m2)"/>
   </svg>
   <div class="wrap">
-  <div class="pill"><span class="en">Hands-on · In person · Bilingual</span><span class="fr">Pratique · En personne · Bilingue</span></div>
-  <h1><span class="en">Build your first <em>AI employee</em>. Get time back in your business.</span><span class="fr">Créez votre premier <em>employé IA</em>. Récupérez du temps dans votre entreprise.</span></h1>
-  <p class="sub"><span class="en">A beginner workshop for Montréal business owners. Bring your laptop. Leave with a working AI assistant built in Claude.</span><span class="fr">Un atelier pour débutants, pour les entrepreneurs de Montréal. Apportez votre portable. Repartez avec un assistant IA fonctionnel, créé dans Claude.</span></p>
-  <a class="btn" href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="en">Reserve my seat — $47</span><span class="fr">Réserver ma place — 47 $</span></a>
+  <div class="pill"><span class="fr">Pratique · En personne · Bilingue</span><span class="en">Hands-on · In person · Bilingual</span></div>
+  <h1><span class="fr">Créez votre premier <em>employé IA</em> en 2 heures.</span><span class="en">Build your first <em>AI employee</em> in 2 hours.</span></h1>
+  <p class="sub"><span class="fr">Un atelier pour débutants, fait pour les propriétaires d'entreprise de Montréal. Apportez votre portable. Repartez avec un assistant IA qui relance vos soumissions, répond à vos avis ou résume vos réunions.</span><span class="en">A beginner workshop for Montréal business owners. Bring your laptop. Leave with an AI assistant that follows up on your quotes, replies to your reviews or recaps your meetings.</span></p>
+
+  <!-- VIDEO SLOT: 30-second face-to-camera video from James. Set WORKSHOP.videoUrl at the bottom of the page
+       (an .mp4 file path or a YouTube/Vimeo embed URL). Stays hidden until then; the flyer below is the fallback. -->
+  <div class="video-slot" id="video-slot" hidden></div>
+
+  <a class="btn" data-buy href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="fr">Réserver ma place (<span data-price>47</span>&nbsp;$ + taxes)</span><span class="en">Reserve my seat ($<span data-price>47</span> + tax)</span></a>
+  <p class="priceline"><span class="fr"><b><span data-price>47</span>&nbsp;$ CAD + taxes.</b> Vous aurez aussi besoin de votre propre forfait Claude (environ 20&nbsp;$&nbsp;US/mois, annulable en tout temps). On vous aide à le configurer sur place.</span><span class="en"><b>$<span data-price>47</span> CAD + taxes.</b> You will also need your own Claude plan (about $20 USD/month, cancel anytime). We help you set it up in the room.</span></p>
+  <div class="guarantee"><span class="fr">Vous repartez sans assistant IA fonctionnel? On vous rembourse votre billet.</span><span class="en">Leave without a working AI assistant and we refund your ticket.</span></div>
+  <div class="seatsleft" data-seats-line><span class="fr">19 places sur 20 encore disponibles</span><span class="en">19 of 20 seats left</span></div>
   <div class="facts">
-    <div><b><span class="en">Wed, Dec 16</span><span class="fr">Mer. 16 déc.</span></b></div>
-    <div><b>6:00–8:00 PM</b></div>
-    <div><b>50 rue Sainte-Catherine Ouest, Montréal</b></div>
-    <div><b><span class="en">20 seats only</span><span class="fr">20 places seulement</span></b></div>
+    <div><b><span class="fr">Mer. 16 déc. 2026</span><span class="en">Wed, Dec 16, 2026</span></b></div>
+    <div><b><span class="fr">18 h à 20 h</span><span class="en">6:00 to 8:00 PM</span></b></div>
+    <div><b><a href="#infos">Maison du développement durable</a></b></div>
+    <div><b><span class="fr">Métro Place-des-Arts</span><span class="en">Place-des-Arts metro</span></b></div>
+  </div>
+
+  <div class="capture" id="notify">
+    <h3><span class="fr">Pas disponible le 16 décembre?</span><span class="en">Can't make Dec 16?</span></h3>
+    <p><span class="fr">Recevez le guide de configuration gratuit et soyez les premiers avisés du prochain atelier.</span><span class="en">Get the free setup guide and first dibs on the next workshop.</span></p>
+    <form class="signup" method="post" action="https://formsubmit.co/james@tempolabs.ca">
+      <label class="hp">Leave empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+      <input type="hidden" name="source" value="workshop-hero">
+      <input type="email" name="email" required autocomplete="email" placeholder="votre@courriel.com" aria-label="Courriel / Email">
+      <button type="submit"><span class="fr">M'envoyer le guide</span><span class="en">Send me the guide</span></button>
+    </form>
+    <p class="msg" role="status" aria-live="polite"></p>
+    <p class="fine"><span class="fr">On vous écrit seulement au sujet des ateliers Tempo Labs.</span><span class="en">We only email you about Tempo Labs workshops.</span></p>
   </div>
 </div></section>
 
-<!-- AD -->
-<section class="ad"><div class="wrap"><img src="/workshop/ad-en.jpg" width="512" height="640" style="max-width:100%;height:auto" alt="This is not an event. It’s a workshop. Beginner in-person AI workshop, Dec 16, 6–8 PM, Montréal"></div></section>
+<!-- AD (also the fallback image for the video slot) -->
+<section class="ad"><div class="wrap"><img src="/workshop/ad-en.jpg" width="512" height="640" style="max-width:100%;height:auto" alt="This is not an event. It's a workshop. Beginner in-person AI workshop, Dec 16, 6 to 8 PM, Montréal"></div></section>
 
 <!-- WHAT YOU'LL BUILD -->
 <section class="band"><div class="wrap">
-  <h2><span class="en">What you'll walk out with</span><span class="fr">Ce que vous aurez en partant</span></h2>
-  <p class="lead"><span class="en">This isn't a talk. It's a workshop. You build it yourself, step by step, with help in the room.</span><span class="fr">Ce n'est pas une conférence. C'est un atelier. Vous le construisez vous-même, étape par étape, avec de l'aide sur place.</span></p>
+  <h2><span class="fr">Ce que vous aurez en partant</span><span class="en">What you'll walk out with</span></h2>
+  <p class="lead"><span class="fr">Ce n'est pas une conférence. C'est un atelier. Vous le construisez vous-même, étape par étape, avec de l'aide sur place.</span><span class="en">This isn't a talk. It's a workshop. You build it yourself, step by step, with help in the room.</span></p>
   <div class="grid">
-    <div class="card"><div class="num">1</div><h3><span class="en">Your AI assistant, set up</span><span class="fr">Votre assistant IA, configuré</span></h3><p><span class="en">Set up Claude on your own laptop and connect it to the tools you already use.</span><span class="fr">Configurez Claude sur votre propre portable et branchez-le aux outils que vous utilisez déjà.</span></p></div>
-    <div class="card"><div class="num">2</div><h3><span class="en">One real skill, tested</span><span class="fr">Une vraie compétence, testée</span></h3><p><span class="en">Build and test one job your assistant does for you — like follow-ups, reports or meeting recaps.</span><span class="fr">Créez et testez une tâche que votre assistant fait pour vous — suivis, rapports ou résumés de réunion.</span></p></div>
-    <div class="card"><div class="num">3</div><h3><span class="en">Your next job to hand off</span><span class="fr">La prochaine tâche à déléguer</span></h3><p><span class="en">Find one more task in your business where AI could save you hours every week.</span><span class="fr">Trouvez une autre tâche dans votre entreprise où l'IA pourrait vous sauver des heures chaque semaine.</span></p></div>
+    <div class="card"><div class="num">1</div><h3><span class="fr">Claude configuré sur votre portable</span><span class="en">Claude set up on your laptop</span></h3><p><span class="fr">Votre compte, votre espace de travail, branchés aux outils que vous utilisez déjà.</span><span class="en">Your account and workspace, connected to the tools you already use.</span></p></div>
+    <div class="card"><div class="num">2</div><h3><span class="fr">Une tâche qui roule toute seule</span><span class="en">One task that runs on its own</span></h3><p><span class="fr">Vous choisissez une tâche dans la liste plus bas, on la monte ensemble et vous la testez avec vos vrais exemples.</span><span class="en">Pick one task from the list below, build it with us and test it on your own real examples.</span></p></div>
+    <div class="card"><div class="num">3</div><h3><span class="fr">Votre prochaine tâche à déléguer</span><span class="en">Your next task to hand off</span></h3><p><span class="fr">Vous repartez en sachant laquelle vous montez ensuite, et comment.</span><span class="en">You leave knowing which one you'll set up next, and how.</span></p></div>
   </div>
+
+  <h3 class="h3sub"><span class="fr">Les propriétaires s'en servent pour</span><span class="en">Owners use this for</span></h3>
+  <ul class="uses">
+    <li><b><span class="fr">Relancer les soumissions</span><span class="en">Quote follow-ups</span></b><span class="fr">Un courriel de relance prêt à envoyer quand un client ne répond pas.</span><span class="en">A ready-to-send follow-up when a customer goes quiet.</span></li>
+    <li><b><span class="fr">Répondre aux avis</span><span class="en">Review replies</span></b><span class="fr">Une réponse sur mesure à chaque avis Google, dans votre ton.</span><span class="en">A tailored reply to each Google review, in your voice.</span></li>
+    <li><b><span class="fr">Résumer les réunions</span><span class="en">Meeting recaps</span></b><span class="fr">Les notes, les décisions et les tâches, envoyées après la rencontre.</span><span class="en">Notes, decisions and to-dos, sent after the meeting.</span></li>
+    <li><b><span class="fr">Rapports de la semaine</span><span class="en">Weekly reports</span></b><span class="fr">Vos chiffres résumés en un court rapport pour votre équipe.</span><span class="en">Your numbers summed up in a short report for your team.</span></li>
+    <li><b><span class="fr">Trier la boîte de réception</span><span class="en">Inbox triage</span></b><span class="fr">Ce qui est urgent, ce qui peut attendre, et des brouillons de réponse.</span><span class="en">What's urgent, what can wait, and draft replies.</span></li>
+  </ul>
 </div></section>
 
 <!-- AGENDA -->
 <section><div class="wrap">
-  <h2><span class="en">How the 2 hours go</span><span class="fr">Le déroulement des 2 heures</span></h2>
-  <p class="lead"><span class="en">Taught in English and French.</span><span class="fr">Donné en anglais et en français.</span></p>
+  <h2><span class="fr">Le déroulement des 2 heures</span><span class="en">How the 2 hours go</span></h2>
+  <p class="lead"><span class="fr">Donné en français et en anglais.</span><span class="en">Taught in French and English.</span></p>
   <div class="agenda">
-    <div class="row"><div class="t">6:00</div><div><h3><span class="en">See what's possible</span><span class="fr">Voir ce qui est possible</span></h3><p><span class="en">A live demo of a working AI assistant, so you know what you're building toward.</span><span class="fr">Une démo en direct d'un assistant IA fonctionnel, pour voir ce que vous allez construire.</span></p></div></div>
-    <div class="row"><div class="t">6:15</div><div><h3><span class="en">Build it together</span><span class="fr">On le construit ensemble</span></h3><p><span class="en">Set up your workspace, connect your tools, build one skill and test it. We go step by step.</span><span class="fr">Configurez votre espace, branchez vos outils, créez une compétence et testez-la. Étape par étape.</span></p></div></div>
-    <div class="row"><div class="t">7:15</div><div><h3><span class="en">Apply it to your business</span><span class="fr">L'appliquer à votre entreprise</span></h3><p><span class="en">Pick the next job you'd hand to your AI employee, and hear what other owners chose.</span><span class="fr">Choisissez la prochaine tâche à confier à votre employé IA, et écoutez ce que les autres ont choisi.</span></p></div></div>
-    <div class="row"><div class="t">7:45</div><div><h3><span class="en">Questions &amp; next steps</span><span class="fr">Questions et prochaines étapes</span></h3><p><span class="en">Open Q&amp;A and what to do after tonight.</span><span class="fr">Période de questions et quoi faire après ce soir.</span></p></div></div>
+    <div class="row"><div class="t"><span class="fr">18 h</span><span class="en">6:00</span></div><div><h3><span class="fr">Voir ce qui est possible</span><span class="en">See what's possible</span></h3><p><span class="fr">Une démo en direct d'un assistant IA fonctionnel, pour voir ce que vous allez construire.</span><span class="en">A live demo of a working AI assistant, so you know what you're building toward.</span></p></div></div>
+    <div class="row"><div class="t"><span class="fr">18 h 15</span><span class="en">6:15</span></div><div><h3><span class="fr">On le construit ensemble</span><span class="en">Build it together</span></h3><p><span class="fr">Configurez votre espace, branchez vos outils, créez une tâche et testez-la. Étape par étape.</span><span class="en">Set up your workspace, connect your tools, build one task and test it. We go step by step.</span></p></div></div>
+    <div class="row"><div class="t"><span class="fr">19 h 15</span><span class="en">7:15</span></div><div><h3><span class="fr">L'appliquer à votre entreprise</span><span class="en">Apply it to your business</span></h3><p><span class="fr">Choisissez la prochaine tâche à confier à votre employé IA, et écoutez ce que les autres ont choisi.</span><span class="en">Pick the next job you'd hand to your AI employee, and hear what other owners chose.</span></p></div></div>
+    <div class="row"><div class="t"><span class="fr">19 h 45</span><span class="en">7:45</span></div><div><h3><span class="fr">Questions et prochaines étapes</span><span class="en">Questions and next steps</span></h3><p><span class="fr">Période de questions et quoi faire après ce soir.</span><span class="en">Open Q&amp;A and what to do after tonight.</span></p></div></div>
+  </div>
+</div></section>
+
+<!-- LOGISTICS -->
+<section id="infos" class="band"><div class="wrap">
+  <h2><span class="fr">Infos pratiques</span><span class="en">Getting there</span></h2>
+  <div class="info">
+    <div class="card"><h3><span class="fr">Lieu</span><span class="en">Venue</span></h3><p>Maison du développement durable<br><span class="fr">Salle Ville-Marie</span><span class="en">Ville-Marie room</span><br>50 rue Sainte-Catherine Ouest, Montréal<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+du+d%C3%A9veloppement+durable+50+rue+Sainte-Catherine+Ouest+Montr%C3%A9al" target="_blank" rel="noopener"><span class="fr">Voir la carte</span><span class="en">Open the map</span></a></p></div>
+    <div class="card"><h3><span class="fr">Métro et autobus</span><span class="en">Metro and bus</span></h3><p><span class="fr">Métro Place-des-Arts (ligne verte), le plus proche. Saint-Laurent est aussi tout près. Autobus 55.</span><span class="en">Place-des-Arts metro (green line) is the closest. Saint-Laurent is also nearby. Bus 55.</span></p></div>
+    <!-- VERIFY BEFORE PUBLISHING: parking. Sources disagree on whether the building has its own paid lot. -->
+    <div class="card"><h3><span class="fr">Stationnement</span><span class="en">Parking</span></h3><p><span class="fr">Stationnements payants à proximité, dont celui du Complexe Desjardins, et stationnement sur rue avec parcomètres. Le métro reste le plus simple.</span><span class="en">Paid parking nearby, including Complexe Desjardins, plus metered street parking. The metro is the easiest option.</span></p></div>
+    <div class="card"><h3><span class="fr">Date et heure</span><span class="en">Date and time</span></h3><p><span class="fr">Mercredi 16 décembre 2026, 18 h à 20 h</span><span class="en">Wednesday, December 16, 2026, 6:00 to 8:00 PM</span></p>
+      <div class="cal"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Atelier+IA+Tempo+Labs+%3A+votre+premier+employ%C3%A9+IA&amp;dates=20261216T230000Z%2F20261217T010000Z&amp;location=Maison+du+d%C3%A9veloppement+durable%2C+salle+Ville-Marie%2C+50+rue+Sainte-Catherine+Ouest%2C+Montr%C3%A9al&amp;details=Apportez+votre+portable+et+son+chargeur.+Infos+%3A+https%3A%2F%2Ftempolabs.ca%2Fworkshop%2F" class="fr" target="_blank" rel="noopener">+ Google Agenda</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Tempo+Labs+AI+Workshop%3A+your+first+AI+employee&amp;dates=20261216T230000Z%2F20261217T010000Z&amp;location=Maison+du+d%C3%A9veloppement+durable%2C+salle+Ville-Marie%2C+50+rue+Sainte-Catherine+Ouest%2C+Montr%C3%A9al&amp;details=Bring+your+laptop+and+charger.+Details%3A+https%3A%2F%2Ftempolabs.ca%2Fworkshop%2F" class="en" target="_blank" rel="noopener">+ Google Calendar</a><a href="/workshop/atelier-ia.ics" download><span class="fr">+ Apple / Outlook (.ics)</span><span class="en">+ Apple / Outlook (.ics)</span></a></div></div>
   </div>
 </div></section>
 
@@ -94,49 +144,79 @@
 <section><div class="wrap host">
   <img class="headshot" src="/workshop/jamie.jpg" width="120" height="120" style="width:120px;height:120px" alt="James Elalouf">
   <div>
-    <h2><span class="en">Your host: James Elalouf</span><span class="fr">Votre hôte : James Elalouf</span></h2>
-    <p class="lead" style="margin-bottom:0"><span class="en">James is the founder of Tempo Labs, a Montréal company that builds AI systems for local businesses. He also runs VISION Dance Convention, a 3-day dance convention, and uses these same AI tools to run it.</span><span class="fr">James est le fondateur de Tempo Labs, une entreprise montréalaise qui crée des systèmes IA pour les entreprises locales. Il dirige aussi VISION Dance Convention, une convention de danse de 3 jours, et utilise ces mêmes outils IA pour la gérer.</span></p>
-    <div class="grid stats">
-      <div class="card"><div class="big">105%</div><h3><span class="en">More event attendance</span><span class="fr">Plus de participants</span></h3><p><span class="en">Since we brought in AI tools, VISION went from 1,000 people (2026) to 2,000+ and counting (January 2027).</span><span class="fr">Depuis nos outils IA, VISION est passée de 1 000 personnes (2026) à plus de 2 000, et ça continue (janvier 2027).</span></p></div>
-      <div class="card"><div class="big">30 h</div><h3><span class="en">Saved every week</span><span class="fr">Économisées chaque semaine</span></h3><p><span class="en">Admin work the AI now handles</span><span class="fr">Tâches administratives faites par l’IA</span></p></div>
-      <div class="card"><div class="big">3</div><h3><span class="en">Days of convention</span><span class="fr">Jours de convention</span></h3><p><span class="en">Run with the same tools you’ll learn tonight</span><span class="fr">Gérée avec les outils que vous apprenez ce soir</span></p></div>
+    <h2><span class="fr">Votre hôte : James Elalouf</span><span class="en">Your host: James Elalouf</span></h2>
+    <p class="lead" style="margin-bottom:0"><span class="fr">James est le fondateur de Tempo Labs, une entreprise montréalaise qui crée des systèmes IA pour les entreprises d'ici. Il dirige aussi VISION Dance Convention, une convention de danse de 3 jours, et utilise les outils de cet atelier tous les jours pour la gérer.</span><span class="en">James is the founder of Tempo Labs, a Montréal company that builds AI systems for local businesses. He also runs VISION Dance Convention, a 3-day dance convention, and uses the tools from this workshop every day to run it.</span></p>
+    <!-- VERIFY: the old "30 h saved every week" and "105% more attendance (Jan 2027)" stats were removed.
+         Only add a number back here once James confirms it. -->
+    <div class="grid stats facts-host">
+      <div class="card"><div class="big"><span class="fr">1 000</span><span class="en">1,000</span></div><h3><span class="fr">Participants à VISION en 2026</span><span class="en">VISION attendees in 2026</span></h3><p><span class="fr">Environ, sur 3 jours de convention.</span><span class="en">About, over 3 days of convention.</span></p></div>
+      <div class="card"><div class="big"><span class="fr">Chaque jour</span><span class="en">Daily</span></div><h3><span class="fr">Les mêmes outils</span><span class="en">The same tools</span></h3><p><span class="fr">Ceux que vous apprenez ce soir, utilisés pour gérer Tempo Labs et VISION.</span><span class="en">The ones you learn tonight, used to run Tempo Labs and VISION.</span></p></div>
     </div>
   </div>
+</div></section>
+
+<!-- PLACEHOLDER: TESTIMONIAL. Paste a real quote from a real person (with their OK), then delete the hidden attribute.
+     Never invent one. -->
+<section id="testimonial" hidden><div class="wrap" style="max-width:760px">
+  <div class="card"><p style="font-size:18px;color:var(--ink)">[TESTIMONIAL QUOTE HERE]</p><p>[Name, business]</p></div>
 </div></section>
 
 <!-- TICKET -->
 <section id="tickets" class="band"><div class="wrap">
   <div class="ticket">
     <div>
-      <h2><span class="en">Reserve your seat</span><span class="fr">Réservez votre place</span></h2>
+      <h2><span class="fr">Réservez votre place</span><span class="en">Reserve your seat</span></h2>
       <ul>
-        <li><span class="en">2-hour hands-on workshop</span><span class="fr">Atelier pratique de 2 heures</span></li>
-        <li><span class="en">Build your own AI assistant in Claude</span><span class="fr">Créez votre propre assistant IA dans Claude</span></li>
-        <li><span class="en">Small group: 20 seats</span><span class="fr">Petit groupe : 20 places</span></li>
-        <li><span class="en">Setup guide emailed before the event</span><span class="fr">Guide de préparation envoyé par courriel avant l'atelier</span></li>
-        <li><span class="en">Bring: laptop, charger, and a paid Claude plan (we'll show you how)</span><span class="fr">Apportez : portable, chargeur et un forfait Claude payant (on vous montre comment)</span></li>
+        <li><span class="fr">Atelier pratique de 2 heures, en personne</span><span class="en">2-hour hands-on workshop, in person</span></li>
+        <li><span class="fr">Votre propre assistant IA, créé dans Claude</span><span class="en">Your own AI assistant, built in Claude</span></li>
+        <li><span class="fr">Petit groupe : 20 places</span><span class="en">Small group: 20 seats</span></li>
+        <li><span class="fr">Guide de préparation envoyé par courriel avant l'atelier</span><span class="en">Setup guide emailed before the workshop</span></li>
+        <li><span class="fr">Apportez : portable et chargeur</span><span class="en">Bring: laptop and charger</span></li>
       </ul>
+      <p class="priceline"><span class="fr">Pas inclus : votre forfait Claude (environ 20&nbsp;$&nbsp;US/mois, annulable en tout temps). On vous aide à le configurer sur place.</span><span class="en">Not included: your Claude plan (about $20 USD/month, cancel anytime). We help you set it up in the room.</span></p>
     </div>
     <div>
-      <div class="price">$47 <small>CAD</small></div>
-      <div class="seats"><span class="en">Wed, Dec 16 · 6–8 PM · 50 rue Sainte-Catherine O.</span><span class="fr">Mer. 16 déc. · 18 h – 20 h · 50 rue Sainte-Catherine O.</span></div>
-      <a class="btn" href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="en">Reserve my seat</span><span class="fr">Réserver ma place</span></a>
-      <p class="small" ><span class="en">Secure checkout with Stripe. Plus applicable taxes.</span><span class="fr">Paiement sécurisé par Stripe. Taxes applicables en sus.</span></p>
+      <div class="price"><span class="fr"><span data-price>47</span>&nbsp;$ <small>CAD</small> <span class="tax">+ taxes</span></span><span class="en">$<span data-price>47</span> <small>CAD</small> <span class="tax">+ tax</span></span></div>
+      <div class="seats"><span class="fr">Mer. 16 déc. · 18 h à 20 h · Maison du développement durable</span><span class="en">Wed, Dec 16 · 6 to 8 PM · Maison du développement durable</span></div>
+      <a class="btn" data-buy href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="fr">Réserver ma place</span><span class="en">Reserve my seat</span></a>
+      <div class="seatsleft" data-seats-line><span class="fr">19 places sur 20 encore disponibles</span><span class="en">19 of 20 seats left</span></div>
+      <div class="guarantee"><span class="fr">Vous repartez sans assistant IA fonctionnel? On vous rembourse votre billet.</span><span class="en">Leave without a working AI assistant and we refund your ticket.</span></div>
+      <p class="small"><span class="fr">Paiement sécurisé par Stripe.</span><span class="en">Secure checkout with Stripe.</span></p>
     </div>
   </div>
 </div></section>
 
 <!-- FAQ -->
 <section><div class="wrap" style="max-width:760px">
-  <h2 style="margin-bottom:24px"><span class="en">Questions</span><span class="fr">Questions</span></h2>
-  <details><summary><span class="en">Do I need to know anything about AI?</span><span class="fr">Dois-je connaître l'IA?</span></summary><p><span class="en">No. This is made for beginners. If you can send an email, you can do this.</span><span class="fr">Non. C'est fait pour les débutants. Si vous savez envoyer un courriel, vous pouvez le faire.</span></p></details>
-  <details><summary><span class="en">What do I need to bring?</span><span class="fr">Qu'est-ce que je dois apporter?</span></summary><p><span class="en">A laptop (Mac or Windows) and its charger. You'll also need a paid Claude plan (Pro, about $20 USD/month — you can cancel any time). We'll email you a short setup guide after you register so you're ready on the night.</span><span class="fr">Un portable (Mac ou Windows) et son chargeur. Vous aurez aussi besoin d'un forfait Claude payant (Pro, environ 20 $ US/mois — annulable en tout temps). On vous envoie un court guide de préparation après votre inscription.</span></p></details>
-  <details><summary><span class="en">Is it in English or French?</span><span class="fr">C'est en anglais ou en français?</span></summary><p><span class="en">Both. Slides are bilingual and you can ask questions in either language.</span><span class="fr">Les deux. Les diapositives sont bilingues et vous pouvez poser vos questions dans la langue de votre choix.</span></p></details>
-  <details><summary><span class="en">Who is this for?</span><span class="fr">C'est pour qui?</span></summary><p><span class="en">Local business owners and managers in any industry who spend too much time on repetitive work.</span><span class="fr">Les propriétaires et gestionnaires d'entreprises locales, de tous les secteurs, qui passent trop de temps sur des tâches répétitives.</span></p></details>
-  <details><summary><span class="en">Where exactly is it?</span><span class="fr">C'est où exactement?</span></summary><p><span class="en">50 rue Sainte-Catherine Ouest, Montréal (<a href="https://www.google.com/maps/search/?api=1&amp;query=50+rue+Sainte-Catherine+Ouest+Montr%C3%A9al" target="_blank" rel="noopener">map</a>). We'll email everyone who registers a reminder with directions before the workshop.</span><span class="fr">50 rue Sainte-Catherine Ouest, Montréal (<a href="https://www.google.com/maps/search/?api=1&amp;query=50+rue+Sainte-Catherine+Ouest+Montr%C3%A9al" target="_blank" rel="noopener">carte</a>). On envoie un rappel avec l'itinéraire par courriel à toutes les personnes inscrites avant l'atelier.</span></p></details>
-  <details><summary><span class="en">Questions before buying?</span><span class="fr">Des questions avant d'acheter?</span></summary><p><span class="en">Email <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.</span><span class="fr">Écrivez à <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.</span></p></details>
+  <h2 style="margin-bottom:24px">Questions</h2>
+  <details><summary><span class="fr">Dois-je connaître l'IA?</span><span class="en">Do I need to know anything about AI?</span></summary><p><span class="fr">Non. C'est fait pour les débutants. Si vous savez envoyer un courriel, vous pouvez le faire.</span><span class="en">No. This is made for beginners. If you can send an email, you can do this.</span></p></details>
+  <details><summary><span class="fr">Ça coûte combien, au total?</span><span class="en">What does it cost in total?</span></summary><p><span class="fr">Le billet est de <span data-price>47</span>&nbsp;$ CAD + taxes. Vous aurez aussi besoin de votre propre forfait Claude Pro, environ 20&nbsp;$&nbsp;US par mois, annulable en tout temps. C'est tout. On vous aide à configurer le forfait sur place.</span><span class="en">The ticket is $<span data-price>47</span> CAD + taxes. You will also need your own Claude Pro plan, about $20 USD a month, cancel anytime. That's it. We help you set up the plan in the room.</span></p></details>
+  <details><summary><span class="fr">Qu'est-ce que je dois apporter?</span><span class="en">What do I need to bring?</span></summary><p><span class="fr">Un portable (Mac ou Windows) et son chargeur. On vous envoie un court guide de préparation après votre inscription.</span><span class="en">A laptop (Mac or Windows) and its charger. We email you a short setup guide after you register.</span></p></details>
+  <details><summary><span class="fr">Et si ça ne fonctionne pas pour moi?</span><span class="en">What if it doesn't work for me?</span></summary><p><span class="fr">Si vous repartez sans assistant IA fonctionnel, on vous rembourse votre billet. Écrivez-nous simplement après l'atelier.</span><span class="en">If you leave without a working AI assistant, we refund your ticket. Just email us after the workshop.</span></p></details>
+  <details><summary><span class="fr">C'est en français ou en anglais?</span><span class="en">Is it in English or French?</span></summary><p><span class="fr">Les deux. Les diapositives sont bilingues et vous pouvez poser vos questions dans la langue de votre choix.</span><span class="en">Both. Slides are bilingual and you can ask questions in either language.</span></p></details>
+  <details><summary><span class="fr">C'est pour qui?</span><span class="en">Who is this for?</span></summary><p><span class="fr">Les propriétaires et gestionnaires d'entreprises d'ici, de tous les secteurs, qui passent trop de temps sur des tâches répétitives.</span><span class="en">Local business owners and managers in any industry who spend too much time on repetitive work.</span></p></details>
+  <details><summary><span class="fr">C'est où exactement?</span><span class="en">Where exactly is it?</span></summary><p><span class="fr">À la Maison du développement durable, salle Ville-Marie, 50 rue Sainte-Catherine Ouest. Métro Place-des-Arts. <a href="#infos">Toutes les infos pratiques</a>.</span><span class="en">At the Maison du développement durable, Ville-Marie room, 50 rue Sainte-Catherine Ouest. Place-des-Arts metro. <a href="#infos">All the details</a>.</span></p></details>
+  <details><summary><span class="fr">Des questions avant d'acheter?</span><span class="en">Questions before buying?</span></summary><p><span class="fr">Écrivez à <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.</span><span class="en">Email <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.</span></p></details>
+
+  <div class="capture">
+    <h3><span class="fr">Pas disponible le 16 décembre?</span><span class="en">Can't make Dec 16?</span></h3>
+    <p><span class="fr">Recevez le guide de configuration gratuit et soyez les premiers avisés du prochain atelier.</span><span class="en">Get the free setup guide and first dibs on the next workshop.</span></p>
+    <form class="signup" method="post" action="https://formsubmit.co/james@tempolabs.ca">
+      <label class="hp">Leave empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+      <input type="hidden" name="source" value="workshop-bottom">
+      <input type="email" name="email" required autocomplete="email" placeholder="votre@courriel.com" aria-label="Courriel / Email">
+      <button type="submit"><span class="fr">M'envoyer le guide</span><span class="en">Send me the guide</span></button>
+    </form>
+    <p class="msg" role="status" aria-live="polite"></p>
+    <p class="fine"><span class="fr">On vous écrit seulement au sujet des ateliers Tempo Labs.</span><span class="en">We only email you about Tempo Labs workshops.</span></p>
+  </div>
 </div></section>
 </main>
+
+<div class="sticky-buy" data-hidden>
+  <div class="sp"><span class="fr"><b><span data-price>47</span>&nbsp;$</b> + taxes<br><span data-seats-short>19 places restantes</span></span><span class="en"><b>$<span data-price>47</span></b> + tax<br><span data-seats-short>19 seats left</span></span></div>
+  <a class="btn" data-buy href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="fr">Réserver</span><span class="en">Reserve</span></a>
+</div>
 
 <footer><div class="wrap">
   <div>© 2026 Tempo Labs · Montréal</div>
@@ -144,11 +224,97 @@
 </div></footer>
 
 <script>
-function apply(l){document.body.dataset.lang=l;document.documentElement.lang=l;try{localStorage.setItem('tl-lang',l)}catch(e){}}
-function setLang(){apply(document.body.dataset.lang==='en'?'fr':'en')}
-(function(){var l=null;try{l=localStorage.getItem('tl-lang')}catch(e){}
- if(!l){var q=new URLSearchParams(location.search).get('lang');l=q||((navigator.language||'').toLowerCase().startsWith('fr')?'fr':'en')}
- apply(l==='fr'?'fr':'en')})();
+/* ===== EDIT HERE: one place for price, seats, email form and video ===== */
+var WORKSHOP = {
+  price: 47,          // ticket price in CAD, before taxes. Must match the Stripe link.
+  seatsTotal: 20,
+  seatsLeft: 19,      // update after each sale. At 0 the buy buttons switch to "sold out".
+  // Email capture backend. FormSubmit.co emails each sign-up to this address (no account needed).
+  // The first sign-up sends an activation email to james@tempolabs.ca: click the link in it once.
+  signupEndpoint: 'https://formsubmit.co/ajax/james@tempolabs.ca',
+  videoUrl: ''        // e.g. '/workshop/james-30s.mp4' or 'https://www.youtube.com/embed/VIDEO_ID'
+};
+/* ===================================================================== */
+
+(function(){
+  var W = WORKSHOP, $$ = function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+
+  // language: ?lang= wins, then the visitor's last choice, then French
+  var TITLES = {fr:'Atelier IA Montréal, 16 décembre | Tempo Labs', en:'AI Workshop Montréal, Dec 16 | Tempo Labs'};
+  function apply(l){
+    document.body.dataset.lang = l; document.documentElement.lang = l; document.title = TITLES[l];
+    $$('[data-setlang]').forEach(function(b){b.setAttribute('aria-pressed', b.dataset.setlang === l ? 'true' : 'false')});
+    $$('.signup input[type=email]').forEach(function(i){i.placeholder = l === 'fr' ? 'votre@courriel.com' : 'you@email.com'});
+  }
+  $$('[data-setlang]').forEach(function(b){b.addEventListener('click', function(){
+    apply(b.dataset.setlang); try{localStorage.setItem('tl-lang', b.dataset.setlang)}catch(e){}
+  })});
+  var q = new URLSearchParams(location.search).get('lang'), saved = null;
+  try{saved = localStorage.getItem('tl-lang')}catch(e){}
+  apply(q === 'en' || q === 'fr' ? q : (saved === 'en' ? 'en' : 'fr'));
+
+  // price and seats
+  $$('[data-price]').forEach(function(e){e.textContent = W.price});
+  var n = W.seatsLeft, t = W.seatsTotal;
+  $$('[data-seats-line]').forEach(function(e){
+    e.innerHTML = n > 0
+      ? '<span class="fr">' + n + (n > 1 ? ' places' : ' place') + ' sur ' + t + ' encore disponible' + (n > 1 ? 's' : '') + '</span><span class="en">' + n + ' of ' + t + ' seat' + (n > 1 ? 's' : '') + ' left</span>'
+      : '<span class="fr">Complet</span><span class="en">Sold out</span>';
+    if (n > 0 && n <= 5) e.setAttribute('data-low', '');
+  });
+  $$('[data-seats-short]').forEach(function(e){
+    var fr = e.closest('.fr');
+    e.textContent = n > 0 ? (fr ? n + (n > 1 ? ' places restantes' : ' place restante') : n + (n > 1 ? ' seats left' : ' seat left')) : (fr ? 'Complet' : 'Sold out');
+  });
+  if (n <= 0) $$('[data-buy]').forEach(function(a){
+    a.href = '#notify'; a.innerHTML = '<span class="fr">Complet, être avisé du prochain</span><span class="en">Sold out, get notified</span>';
+  });
+
+  // checkout click (Meta Pixel)
+  $$('[data-buy]').forEach(function(a){a.addEventListener('click', function(){
+    if (n > 0 && window.fbq) fbq('track', 'InitiateCheckout', {value: W.price, currency: 'CAD'});
+  })});
+
+  // video slot
+  if (W.videoUrl) {
+    var slot = document.getElementById('video-slot');
+    slot.innerHTML = /\.(mp4|webm|mov)(\?|$)/i.test(W.videoUrl)
+      ? '<video src="' + W.videoUrl + '" controls playsinline preload="metadata"></video>'
+      : '<iframe src="' + W.videoUrl + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="James Elalouf"></iframe>';
+    slot.hidden = false;
+  }
+
+  // email capture
+  $$('.signup').forEach(function(f){f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var msg = f.parentNode.querySelector('.msg'), btn = f.querySelector('button'), fr = document.body.dataset.lang === 'fr';
+    if (f._honey.value) return;
+    btn.disabled = true; msg.className = 'msg'; msg.textContent = fr ? 'Envoi...' : 'Sending...';
+    fetch(W.signupEndpoint, {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify({email: f.email.value, langue: document.body.dataset.lang, source: f.source.value,
+        _subject: 'Atelier IA: nouvelle inscription au guide', _template: 'table'})})
+    .then(function(r){ if (!r.ok) throw 0; return r.json(); })
+    .then(function(d){ if (d && String(d.success) === 'false') throw 0;
+      f.hidden = true; msg.className = 'msg ok';
+      msg.textContent = fr ? 'Merci! Le guide s’en vient dans votre boîte de réception.' : 'Thanks! The guide is on its way to your inbox.';
+      if (window.fbq) fbq('track', 'Lead');
+    })
+    .catch(function(){ btn.disabled = false; msg.className = 'msg err';
+      msg.innerHTML = fr ? 'Oups, ça n’a pas fonctionné. Écrivez-nous à <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.' : 'Sorry, that didn’t work. Email us at <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.';
+    });
+  })});
+
+  // sticky mobile button: hidden while another buy button is on screen
+  var bar = document.querySelector('.sticky-buy');
+  if ('IntersectionObserver' in window) {
+    var visible = new Set();
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ e.isIntersecting ? visible.add(e.target) : visible.delete(e.target) });
+      visible.size ? bar.setAttribute('data-hidden', '') : bar.removeAttribute('data-hidden');
+    });
+    $$('main [data-buy]').forEach(function(a){io.observe(a)});
+  } else bar.removeAttribute('data-hidden');
+})();
 </script>
 </body>
 </html>
