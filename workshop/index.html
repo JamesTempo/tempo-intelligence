@@ -12,7 +12,7 @@
   in the <script> at the bottom of this page. Styles: /workshop/workshop.css
   Stripe Payment Link: search buy.stripe.com (3 places, same link).
 -->
-<link rel="stylesheet" href="/workshop/workshop.css?v=4">
+<link rel="stylesheet" href="/workshop/workshop.css?v=5">
 <meta name="theme-color" content="#0a0b0f">
 <!-- Facebook Pixel Code -->
 <script>
@@ -213,6 +213,25 @@
 </div></section>
 </main>
 
+<!-- EMAIL POP-UP: opens once per visitor, after WORKSHOP.popupDelay seconds or when a desktop visitor heads for the tab bar.
+     Never shown to someone who already signed up or clicked a buy button. Set popupDelay to 0 to turn it off. -->
+<dialog class="popup" id="popup" aria-labelledby="popup-title">
+  <button type="button" class="popup-x" data-close aria-label="Fermer / Close">×</button>
+  <div class="capture">
+    <h3 id="popup-title"><span class="fr">Pas disponible le 16 décembre?</span><span class="en">Can't make Dec 16?</span></h3>
+    <p><span class="fr">Recevez le guide de configuration gratuit et soyez les premiers avisés du prochain atelier.</span><span class="en">Get the free setup guide and first dibs on the next workshop.</span></p>
+    <form class="signup" method="post" action="https://formsubmit.co/james@tempolabs.ca">
+      <label class="hp">Leave empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+      <input type="hidden" name="source" value="workshop-popup">
+      <input type="email" name="email" required autocomplete="email" placeholder="votre@courriel.com" aria-label="Courriel / Email">
+      <button type="submit"><span class="fr">M'envoyer le guide</span><span class="en">Send me the guide</span></button>
+    </form>
+    <p class="msg" role="status" aria-live="polite"></p>
+    <p class="fine"><span class="fr">On vous écrit seulement au sujet des ateliers Tempo Labs.</span><span class="en">We only email you about Tempo Labs workshops.</span></p>
+    <p class="popup-alt"><a href="#tickets" data-close><span class="fr">Non merci, je veux réserver ma place</span><span class="en">No thanks, I want to reserve my seat</span></a></p>
+  </div>
+</dialog>
+
 <div class="sticky-buy" data-hidden>
   <div class="sp"><span class="fr"><b><span data-price>47</span>&nbsp;$</b> + taxes<br><span data-seats-short>19 places restantes</span></span><span class="en"><b>$<span data-price>47</span></b> + tax<br><span data-seats-short>19 seats left</span></span></div>
   <a class="btn" data-buy href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="fr">Réserver</span><span class="en">Reserve</span></a>
@@ -232,6 +251,7 @@ var WORKSHOP = {
   // Email capture backend. FormSubmit.co emails each sign-up to this address (no account needed).
   // The first sign-up sends an activation email to james@tempolabs.ca: click the link in it once.
   signupEndpoint: 'https://formsubmit.co/ajax/james@tempolabs.ca',
+  popupDelay: 20,     // seconds before the email pop-up opens (0 = never)
   videoUrl: ''        // e.g. '/workshop/james-30s.mp4' or 'https://www.youtube.com/embed/VIDEO_ID'
 };
 /* ===================================================================== */
@@ -273,6 +293,7 @@ var WORKSHOP = {
   // checkout click (Meta Pixel)
   $$('[data-buy]').forEach(function(a){a.addEventListener('click', function(){
     if (n > 0 && window.fbq) fbq('track', 'InitiateCheckout', {value: W.price, currency: 'CAD'});
+    try{localStorage.setItem('tl-popup-seen','1')}catch(e){}
   })});
 
   // video slot
@@ -298,11 +319,33 @@ var WORKSHOP = {
       f.hidden = true; msg.className = 'msg ok';
       msg.textContent = fr ? 'Merci! Le guide s’en vient dans votre boîte de réception.' : 'Thanks! The guide is on its way to your inbox.';
       if (window.fbq) fbq('track', 'Lead');
+      try{localStorage.setItem('tl-signedup','1')}catch(e){}
+      var pd = f.closest('dialog'); if (pd) setTimeout(function(){pd.close()}, 2500);
     })
     .catch(function(){ btn.disabled = false; msg.className = 'msg err';
       msg.innerHTML = fr ? 'Oups, ça n’a pas fonctionné. Écrivez-nous à <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.' : 'Sorry, that didn’t work. Email us at <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>.';
     });
   })});
+
+  // email pop-up: once per visitor, delayed or on exit intent (desktop)
+  var pop = document.getElementById('popup');
+  function seen(){ try{ return localStorage.getItem('tl-popup-seen') || localStorage.getItem('tl-signedup') }catch(e){ return true } }
+  function openPop(){
+    if (!pop || !pop.showModal || pop.open || seen()) return;
+    var a = document.activeElement; if (a && a.closest && a.closest('form')) return; // don't interrupt typing
+    try{localStorage.setItem('tl-popup-seen','1')}catch(e){}
+    pop.showModal();
+  }
+  if (pop && W.popupDelay > 0 && !seen()) {
+    setTimeout(openPop, W.popupDelay * 1000);
+    if (matchMedia('(pointer:fine)').matches) document.addEventListener('mouseout', function(e){
+      if (!e.relatedTarget && e.clientY <= 0) openPop();
+    });
+  }
+  if (pop) {
+    $$('#popup [data-close]').forEach(function(b){ b.addEventListener('click', function(){ pop.close() }) });
+    pop.addEventListener('click', function(e){ if (e.target === pop) pop.close() });
+  }
 
   // sticky mobile button: hidden while another buy button is on screen
   var bar = document.querySelector('.sticky-buy');

@@ -162,3 +162,17 @@ footer a:hover{color:#fff}
   .langsw button{padding:0 14px;min-height:42px;min-width:46px}
   .facts > div{font-size:14px}
 }
+
+/* email pop-up */
+.popup{border:0;padding:0;background:none;color:var(--ink);max-width:min(480px,calc(100vw - 32px));width:100%;margin:auto;overflow:visible}
+.popup::backdrop{background:rgba(5,6,9,.72);backdrop-filter:blur(4px)}
+.popup[open]{animation:popin .2s ease-out}
+@keyframes popin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.popup .capture{margin:0;background:var(--card);box-shadow:0 40px 120px rgba(0,0,0,.6);padding:28px}
+.popup h3{font-size:22px;letter-spacing:-.02em;padding-right:36px}
+.popup-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:999px;background:none;color:var(--muted);font-size:26px;line-height:1;cursor:pointer;z-index:1}
+.popup-x:hover{color:#fff;background:rgba(255,255,255,.06)}
+.popup-alt{margin:14px 0 0;font-size:14px}
+.popup-alt a{color:var(--muted);display:inline-block;padding:6px 0}
+.popup-alt a:hover{color:#fff}
+@media(prefers-reduced-motion:reduce){.popup[open]{animation:none}}
