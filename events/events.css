@@ -18,6 +18,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 /* hero */
 @media(max-width:600px){.hero-mtn{top:440px}.hero::after{top:660px}}
 .hero .sub{max-width:640px}
+.hero h1 .serif{white-space:nowrap}
 /* French headline is longer: keep it to 4 lines on phones */
 @media(max-width:480px){html[lang=fr] .hero h1{font-size:37px}}
 .hero .fine{color:var(--mute);max-width:520px;margin:0 auto}
@@ -31,15 +32,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .cmp-2 .cmp-row{grid-template-columns:1fr 1fr}
 @media(max-width:760px){.cmp-2 .cmp-row{grid-template-columns:1fr}.cmp-2 .cmp-w{padding-top:2px}}
 
-/* what we build: 6 cards, 3 across */
-.uses.six{grid-template-columns:repeat(3,1fr)}
-@media(max-width:1000px){.uses.six{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.uses.six{grid-template-columns:1fr}}
-.use{position:relative}
-.use-top{border-color:rgba(79,134,255,.45);background:radial-gradient(120% 100% at 100% 0%,rgba(31,94,255,.16),transparent 60%),var(--card)}
-.badge{position:absolute;top:20px;right:20px;font-size:11.5px;font-weight:600;color:#cfe0ff;background:rgba(79,134,255,.16);border:1px solid rgba(79,134,255,.4);border-radius:999px;padding:3px 10px}
+/* what we build: 7 lifecycle cards, 4 across */
+.uses.seven{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1000px){.uses.seven{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.uses.seven{grid-template-columns:1fr}}
 
-/* sponsor pipeline steps */
+/* lifecycle steps */
 .acc-h .num{color:var(--blue);font-weight:600;margin-right:2px}
 .acc-item.open .acc-b{max-width:520px}
 
