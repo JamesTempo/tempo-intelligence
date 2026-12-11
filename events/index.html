@@ -1,378 +1,90 @@
 <!doctype html>
-<html lang="en" data-title-fr="Tempo pour les événements | Plus d’inscriptions, sans courir après personne">
+<html lang="en" data-title-fr="Tempo pour les événements | Tempo Labs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tempo for Events | More registrations, without more chasing</title>
-<meta name="description" content="We help event companies that run several events a year turn more interest into finished registrations, starting with registration and payment follow-up built around the tools they already use.">
-<meta name="theme-color" content="#0a0b0f">
+<title>Tempo for Events | Tempo Labs</title>
+<meta name="description" content="We build AI systems around your event calendar, registration process and sponsorship packages. You own the system and decide who gets contacted, when and why.">
 <link rel="canonical" href="https://tempolabs.ca/events/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Tempo Labs">
-<meta property="og:url" content="https://tempolabs.ca/events/">
-<meta property="og:title" content="Tempo for Events | More registrations, without more chasing">
-<meta property="og:description" content="We help event companies that run several events a year turn more interest into finished registrations, starting with registration and payment follow-up built around the tools they already use.">
-<meta property="og:image" content="https://tempolabs.ca/events/og-events.png?v=3">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Tempo for Events: Grow your events and your profit. Without hiring.">
-<meta property="og:locale" content="en_CA">
-<meta property="og:locale:alternate" content="fr_CA">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<!-- Same stylesheet as the homepage (read only, not edited). Page-only styles live in events.css. -->
 <link rel="stylesheet" href="/home.css?v=2">
 <link rel="stylesheet" href="/events/events.css?v=4">
-<!-- Facebook Pixel Code -->
-<script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1092600837131064');
-  fbq('track', 'PageView');
-</script>
-<noscript>
-  <img height="1" width="1" style="display:none"
-       src="https://www.facebook.com/tr?id=1092600837131064&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Facebook Pixel Code -->
-<link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/events/organizers.css">
 </head>
 <body>
-
-<header class="hero" id="top">
+<header class="hero">
   <svg class="hero-mtn" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true">
     <defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d6679"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
     <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4756"/><stop offset="1" stop-color="#171a21"/></linearGradient></defs>
     <path d="M0 330 C120 280 210 240 330 270 S540 190 660 230 S880 310 1010 240 S1260 180 1440 260 V640 H0Z" fill="url(#m1)" opacity=".75"/>
     <path d="M0 420 C160 350 300 370 420 340 S650 420 800 370 S1050 300 1200 350 S1360 380 1440 360 V640 H0Z" fill="url(#m2)"/>
   </svg>
-  <nav class="wrap" aria-label="Main">
-    <a href="https://tempolabs.ca/" class="logo" aria-label="Tempo Labs home"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
-    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" class="on" lang="en">EN</button><i></i><button type="button" data-lang="fr" lang="fr">FR</button></div>
-    <a class="btn btn-sm" data-i18n="nav.cta" href="#book">Book a free call</a>
+  <nav class="wrap">
+    <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
+    <div class="lang" role="group" aria-label="EN / FR"><button type="button" data-lang="en" class="on" lang="en">EN</button><i></i><button type="button" data-lang="fr" lang="fr">FR</button></div>
   </nav>
   <div class="wrap hero-text">
-    <span class="pill" data-i18n="hero.pill">Tempo for Events</span>
-    <h1 data-i18n-html="hero.h1">Grow your events and your profit. <span class="serif">Without hiring.</span></h1>
-    <p class="sub" data-i18n="hero.sub">We help event companies that run several events a year turn more interest into finished registrations. It starts with registration and payment follow-up, built around the tools you already use, so your team isn’t the one chasing.</p>
-    <a class="btn btn-lg" data-calendly target="_blank" rel="noopener" href="https://cal.com/james-elalouf-jhoqaf/discovery" data-i18n="hero.cta">Book a free 30-minute fit call</a>
-    <p class="fine" data-i18n="hero.fine">For competitions, tours, trade shows, conferences and festivals.</p>
-  </div>
-  <div class="wrap">
-    <!-- Illustration only: labels, no numbers. -->
-    <div class="app reveal" aria-hidden="true">
-      <div class="app-top"><span data-i18n="app.title">Registration follow-up</span><span class="tag">● <span data-i18n="app.tag">Example</span></span></div>
-      <div class="cols">
-        <div class="panel"><div class="ph"><span data-i18n="app.p1">Morning report</span></div>
-          <div class="row"><span class="ic ic-b">✓</span><span data-i18n="app.r1">Who registered</span></div>
-          <div class="row"><span class="ic ic-g">$</span><span data-i18n="app.r2">Who paid</span></div>
-          <div class="row"><span class="ic ic-b">@</span><span data-i18n="app.r3">Who replied</span></div>
-          <div class="row"><span class="ic ic-o">!</span><span data-i18n="app.r4">Who needs a person today</span></div>
-        </div>
-        <div class="panel"><div class="ph"><span data-i18n="app.p2">Being followed up</span></div>
-          <div class="row"><span data-i18n="m.inc">Unfinished registrations</span><span class="r"><span class="bar"><b style="width:70%"></b></span></span></div>
-          <div class="row"><span data-i18n="m.miss">Missing info</span><span class="r"><span class="bar"><b style="width:45%"></b></span></span></div>
-          <div class="row"><span data-i18n="m.dead">Next deadline</span><span class="r"><span class="bar"><b style="width:60%"></b></span></span></div>
-          <div class="row"><span data-i18n="m.bal">Unpaid balances</span><span class="r"><span class="bar"><b style="width:35%"></b></span></span></div>
-          <div class="row"><span data-i18n="m.ex">Sent to your team</span><span class="r"><span class="bar"><b style="width:15%"></b></span></span></div>
-        </div>
-      </div>
-    </div>
-    <div class="pillars proof">
-      <div class="reveal"><p data-i18n="pr.1">Case study: VISION, a hip hop dance convention.</p></div>
-      <div class="reveal"><p data-i18n="pr.2">About 500 people in 2025. 2,000+ registered for January 2027.</p></div>
-      <div class="reveal"><p data-i18n="pr.3">Run with almost no team.</p></div>
-    </div>
+    <span class="pill"><span data-i18n="audience">Tempo for Events</span></span>
+    <h1><span data-i18n="headline">Fill your event.</span> <span class="serif"><span data-i18n="result">Bring partners back.</span></span></h1>
+    <p class="sub"><span data-i18n="intro">We build AI systems around your event calendar, registration process and sponsorship packages. You own the system and decide who gets contacted, when and why.</span></p>
+    
   </div>
 </header>
-
 <main>
-<section id="compare">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-i18n="cmp.h2">Where registrations slip away.</h2></div>
-    <div class="cmp cmp-2" role="table" aria-label="Before and after">
-      <div class="cmp-row cmp-head" role="row"><div role="columnheader" data-i18n="cmp.col1">Today</div><div role="columnheader" data-i18n="cmp.col2">With Tempo</div></div>
-      <div class="cmp-row reveal" role="row"><div role="cell" class="cmp-t" data-i18n="c1t">People start a registration and never finish it.</div><div role="cell" class="cmp-w" data-i18n="c1w">Each one gets a reminder from your address until they finish, reply or opt out.</div></div>
-      <div class="cmp-row reveal" role="row"><div role="cell" class="cmp-t" data-i18n="c2t">Deadlines pass and people say they didn’t know.</div><div role="cell" class="cmp-w" data-i18n="c2w">Reminders you approved go out before every deadline.</div></div>
-      <div class="cmp-row reveal" role="row"><div role="cell" class="cmp-t" data-i18n="c3t">Forms, documents and details go missing until event week.</div><div role="cell" class="cmp-w" data-i18n="c3w">Missing info gets asked for early, while there’s still time.</div></div>
-      <div class="cmp-row reveal" role="row"><div role="cell" class="cmp-t" data-i18n="c4t">You chase unpaid balances by hand.</div><div role="cell" class="cmp-w" data-i18n="c4w">Balance reminders stop the moment they pay.</div></div>
-      <div class="cmp-row reveal" role="row"><div role="cell" class="cmp-t" data-i18n="c5t">Your team spends the week chasing instead of running events.</div><div role="cell" class="cmp-w" data-i18n="c5w">Your team steps in only when a person is needed.</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="workflow">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 data-i18n="fl.h2">How we deliver it.</h2>
-      <div class="sec-r"><a class="btn btn-sm" data-i18n="nav.cta" href="#book">Book a free call</a></div>
-    </div>
-    <div class="flow">
-      <div class="scene reveal" aria-hidden="true">
-        <svg viewBox="0 0 700 260" preserveAspectRatio="none"><path d="M0 120 C90 80 160 60 250 90 S420 40 520 80 S640 110 700 90 V260 H0Z" fill="#7f9ab3" opacity=".7"/><path d="M0 170 C110 130 220 150 320 130 S520 180 700 150 V260 H0Z" fill="#5a7690"/></svg>
-        <div class="term">
-          <div class="term-h"><b>⟲ tempo</b><span data-i18n="fl.term">registration follow-up</span><span class="live"></span></div>
-          <div class="sc-step" data-step="1"><i></i><span data-i18n="sp.1t">Connect</span></div><div class="sc-step" data-step="2"><i></i><span data-i18n="sp.2t">Spot who’s stuck</span></div><div class="sc-step" data-step="3"><i></i><span data-i18n="sp.3t">Remind</span></div><div class="sc-step" data-step="4"><i></i><span data-i18n="sp.4t">Stop</span></div><div class="sc-step" data-step="5"><i></i><span data-i18n="sp.5t">Hand off</span></div>
-        </div>
-      </div>
-      <div class="acc">
-        <button class="acc-item open" data-step="1" type="button"><span class="acc-h"><span><span class="num">1.</span> <span data-i18n="fl.1h">Connect.</span></span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="fl.1">We work with the registration or invoice tool you already use. Nobody has to learn anything new.</span><span class="acc-prog"><b></b></span></button>
-        <button class="acc-item" data-step="2" type="button"><span class="acc-h"><span><span class="num">2.</span> <span data-i18n="fl.2h">Spot who’s stuck.</span></span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="fl.2">An unfinished registration, missing info, a deadline coming up or an unpaid balance.</span><span class="acc-prog"><b></b></span></button>
-        <button class="acc-item" data-step="3" type="button"><span class="acc-h"><span><span class="num">3.</span> <span data-i18n="fl.3h">Remind.</span></span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="fl.3">Messages you approved go out from your own address, at the right time before each deadline.</span><span class="acc-prog"><b></b></span></button>
-        <button class="acc-item" data-step="4" type="button"><span class="acc-h"><span><span class="num">4.</span> <span data-i18n="fl.4h">Stop.</span></span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="fl.4">Follow-up stops when someone registers, pays, replies or opts out, or after a set number of messages.</span><span class="acc-prog"><b></b></span></button>
-        <button class="acc-item" data-step="5" type="button"><span class="acc-h"><span><span class="num">5.</span> <span data-i18n="fl.5h">Hand off.</span></span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="fl.5">Anything unusual goes to a named person on your team. Every morning you see who registered, who paid and who needs a person.</span><span class="acc-prog"><b></b></span></button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="case">
-  <div class="wrap">
-    <article class="vcase reveal">
-      <div class="vcase-vis">
-        <img class="vcase-wordmark" src="/assets/vision-logo.png" width="1104" height="196" alt="VISION">
-      </div>
-      <div class="vcase-body">
-        <h2 class="vcase-title" data-i18n="fd.h2">Case study: VISION.</h2>
-        <p class="fd-p" data-i18n="fd.1">VISION is a hip hop dance convention that started in 2020 with a small budget and no team. Like most event companies, its registrations came in waves around deadlines, with lots of chasing in between.</p>
-        <p class="fd-p" data-i18n="fd.2">Registration follow-up was the job nobody had time for: reminders, missing forms and unpaid balances. AI-assisted follow-up took that work on, with exceptions going to a person.</p>
-        <p class="fd-p" data-i18n="fd.3">About 500 people came in 2025, and 2,000+ have registered for January 2027, with almost no team.</p>
-        <p class="fd-sig" data-i18n="fd.sig">Hip hop dance convention, since 2020</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="fit">
-  <div class="wrap">
-    <div class="center-head"><h2 data-i18n="fit.h2">Built for event companies that run several events a year.</h2></div>
-    <div class="fitgrid">
-      <div class="fitcard reveal">
-        <h3 data-i18n="fit.good">Good fit</h3>
-        <ul class="team"><li data-i18n="fit.1">You run several events a year: a tour, a series, regionals, or a yearly show.</li><li data-i18n="fit.2">People register, book a booth or buy a package before deadlines, and someone has to chase them.</li><li data-i18n="fit.3">You use a registration, ticketing or payment tool we can connect to.</li><li data-i18n="fit.4">Your team is stretched every event season.</li></ul>
-      </div>
-      <div class="fitcard reveal">
-        <h3 data-i18n="fit.ex">Examples</h3>
-        <div class="chips"><span data-i18n="fit.t1">Competitions and tours</span><span data-i18n="fit.t2">Trade shows and expos</span><span data-i18n="fit.t3">Conferences and conventions</span><span data-i18n="fit.t4">Festivals</span></div>
-      </div>
-    </div>
-    <p class="notfit" data-i18n="fit.no">Not a fit yet: if too few people know about your event, follow-up alone won’t fix that. That’s where outbound comes in, and we’ll tell you on the call.</p>
-  </div>
-</section>
-
-<section id="how">
-  <div class="wrap">
-    <div class="center-head"><h2 data-i18n="how.h2">How we work together.</h2></div>
-    <div class="steps four">
-      <svg class="pulse-line" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">
-        <path class="ecg-base" pathLength="1000" vector-effect="non-scaling-stroke" d="M0 20 H40 L46 16 L50 20 L54 20 L60 3 L68 37 L74 12 L78 20 H173 L179 16 L183 20 L187 20 L193 3 L201 37 L207 12 L211 20 H306 L312 16 L316 20 L320 20 L326 3 L334 37 L340 12 L344 20 H400"/>
-        <path class="ecg-beat" pathLength="1000" vector-effect="non-scaling-stroke" d="M0 20 H40 L46 16 L50 20 L54 20 L60 3 L68 37 L74 12 L78 20 H173 L179 16 L183 20 L187 20 L193 3 L201 37 L207 12 L211 20 H306 L312 16 L316 20 L320 20 L326 3 L334 37 L340 12 L344 20 H400"/>
-      </svg>
-      <div class="step"><div class="dot">1</div><h3 data-i18n="how.1h">Free fit call.</h3><p data-i18n="how.1">30 minutes. We find your real bottleneck and tell you honestly if we’re a fit.</p></div><div class="step"><div class="dot">2</div><h3 data-i18n="how.2h">Paid discovery.</h3><p data-i18n="how.2">We map your workflow, check your tools and give you a fixed quote for the build. Any value estimate uses your own numbers.</p></div><div class="step"><div class="dot">3</div><h3 data-i18n="how.3h">Scoped build.</h3><p data-i18n="how.3">We build, test and launch around the tools you already use, and train your team.</p></div><div class="step"><div class="dot">4</div><h3 data-i18n="how.4h">Yearly management.</h3><p data-i18n="how.4">Monitoring, fixes and message updates, scoped in writing, for 15 to 20% of the build value per year.</p></div>
-    </div>
-    <p class="fit-line" data-i18n="how.fit">No price list. Every build gets a fixed quote after discovery. If it’s not a fit, we’ll say so on the first call.</p>
-  </div>
-</section>
-
-<section id="later">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-i18n="lt.h2">More when you need it.</h2></div>
-    <p class="later-sub" data-i18n="lt.sub">Once follow-up is running, we can add more, including outbound done for you.</p>
-    <div class="uses later">
-      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/></svg><h3 data-i18n="u1h">Outbound for new registrants</h3><p data-i18n="u1">We find groups and companies likely to attend or register, reach out from your address and follow up.</p></div>
-      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg><h3 data-i18n="u2h">Sponsor and exhibitor outreach</h3><p data-i18n="u2">Research, outreach and follow-up with companies that fit your event. You close the deals. We never promise results.</p></div>
-      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg><h3 data-i18n="u3h">One inbox</h3><p data-i18n="u3">Email, Instagram, Facebook and texts in one place, so no message gets missed.</p></div>
-      <div class="use reveal"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg><h3 data-i18n="u4h">Recap and renewals</h3><p data-i18n="u4">A recap after each event, and an early start on next year.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap faq-wrap">
-    <div class="faq-head"><span class="cap">FAQ</span><h2 data-i18n="faq.h2">Good questions.</h2></div>
-    <div class="faq">
-      <details><summary><span data-i18n="q1">How much does it cost?</span></summary><p data-i18n="a1">There’s no price list. The first call is free. If there’s a fit, a paid discovery maps your workflow and ends with a fixed quote for the build. Yearly management is scoped separately, at 15 to 20% of the build value.</p></details>
-      <details><summary><span data-i18n="q2">Can you guarantee more registrations?</span></summary><p data-i18n="a2">No, and nobody honest can. More registrations is the goal. What we make sure of is that everyone who started, or owes something, gets followed up.</p></details>
-      <details><summary><span data-i18n="q3">Will people know it’s AI?</span></summary><p data-i18n="a3">Messages go out from your own address, in words you approve first. Follow-up stops when someone replies, pays, registers or opts out, and anything unusual goes to a person on your team.</p></details>
-      <details><summary><span data-i18n="q4">Does it work with my registration software?</span></summary><p data-i18n="a4">We build around the tools you already use, like your registration platform, invoicing or payment tool, and email. We’ll check yours on the first call.</p></details>
-      <details><summary><span data-i18n="q5">Can you get us sponsors or exhibitors?</span></summary><p data-i18n="a5">We don’t promise results. We can run outbound for you to sponsors, exhibitors or new registrants: research, outreach and follow-up. You close the deals.</p></details>
-      <details><summary><span data-i18n="q7">What kinds of events do you work with?</span></summary><p data-i18n="a7">Event companies that run several events a year: competitions and tours, trade shows and expos, conferences, conventions and festivals.</p></details>
-      <details><summary><span data-i18n="q6">How long does setup take?</span></summary><p data-i18n="a6">It depends on your tools and your deadlines. You’ll get a clear timeline at the end of discovery.</p></details>
-    </div>
-  </div>
-</section>
-
-<section id="book">
-  <div class="wrap">
-    <div class="book">
-      <div><h2 data-i18n="bk.h2">Let’s look at your next deadline.</h2><p class="sub" data-i18n="bk.sub">Book a free 30-minute fit call. Bring your event calendar and the tools you use. We’ll tell you honestly if it’s a fit.</p></div>
-      <div class="book-card">
-        <svg class="book-ic" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15.5" r="1.6" fill="currentColor"/></svg>
-        <a class="btn btn-lg" data-calendly target="_blank" rel="noopener" href="https://cal.com/james-elalouf-jhoqaf/discovery" data-i18n="hero.cta">Book a free 30-minute fit call</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="lane"><div class="wrap">
+<h2 data-i18n="section">Who We Work With</h2>
+<div class="uses">
+<a class="use" href="/dance/"><h3 data-i18n="dance">Dance and cheer competitions and conventions</h3><p data-i18n="danceGoal">Bring in more studios, dancers and sponsors.</p><b aria-hidden="true">↗</b></a>
+<a class="use" href="/sports/"><h3 data-i18n="sports">Youth sports tournament organizers</h3><p data-i18n="sportsGoal">Fill your brackets. Land more sponsors.</p><b aria-hidden="true">↗</b></a>
+<a class="use" href="/expos/"><h3 data-i18n="expos">Conferences, trade shows, home shows and regional cannabis expos</h3><p data-i18n="exposGoal">Book more booths. Renew more sponsors.</p><b aria-hidden="true">↗</b></a>
+</div></div></section>
+<aside class="record"><div class="wrap"><strong>VISION</strong><span lang="en">about 500 attendees in 2025, 2,000+ registered for January 2027, no team</span></div></aside>
+<section class="lane-end"><div class="wrap">
+<h2 data-i18n="question">What do you want to fill first?</h2>
+<p data-i18n="next">We’ll start with your next event and identify which registrations or sponsorships need attention.</p>
+<a class="btn btn-lg" data-calendly href="https://cal.com/james-elalouf-jhoqaf/discovery"><span data-i18n="cta">Book a 30-minute Discovery Call</span></a>
+<p data-i18n="strategy">If you’ve seen our custom video, bring your questions. On a second call, we’ll outline a strategy and the scope of your build.</p>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <a href="https://tempolabs.ca/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
-    <span data-i18n="ft.1">AI automation for businesses</span>
-    <a href="https://tempolabs.ca/" data-i18n="ft.home">Back to tempolabs.ca</a>
-    <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>
-    <span>© <span class="yr"></span> Tempo Labs</span>
-  </div>
-</footer>
-
+<footer><div class="wrap">
+  <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
+  <a href="/events/"><span data-i18n="events">Tempo for Events</span></a>
+  <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>
+  <a href="/privacy/"><span data-i18n="privacy">Privacy policy</span></a>
+</div></footer>
 <script>
-/* ===== All French text for this page, in one place ===== */
 window.FR = {
-  "nav.cta":"Réserver un appel gratuit",
-  "hero.pill":"Tempo pour les événements",
-  "hero.h1":"Faites grandir vos événements et vos profits. <span class=\"serif\">Sans embaucher.</span>",
-  "hero.sub":"On aide les entreprises qui organisent plusieurs événements par année à transformer plus d’intérêt en inscriptions complétées. On commence par le suivi des inscriptions et des paiements, autour de vos outils actuels, pour que votre équipe n’ait plus à courir après personne.",
-  "hero.cta":"Réserver un appel gratuit de 30 minutes",
-  "hero.fine":"Pour les compétitions, les tournées, les salons, les congrès et les festivals.",
-  "app.title":"Suivi des inscriptions",
-  "app.tag":"Exemple",
-  "app.p1":"Rapport du matin",
-  "app.r1":"Qui s’est inscrit",
-  "app.r2":"Qui a payé",
-  "app.r3":"Qui a répondu",
-  "app.r4":"Qui a besoin d’une personne aujourd’hui",
-  "app.p2":"En suivi",
-  "m.inc":"Inscriptions non terminées",
-  "m.miss":"Infos manquantes",
-  "m.dead":"Prochaine date limite",
-  "m.bal":"Soldes impayés",
-  "m.ex":"Transférés à votre équipe",
-  "pr.1":"Étude de cas : VISION, une convention de danse hip hop.",
-  "pr.2":"Environ 500 personnes en 2025. Plus de 2 000 inscrits pour janvier 2027.",
-  "pr.3":"Avec presque pas d’équipe.",
-  "cmp.h2":"Là où les inscriptions vous échappent.",
-  "cmp.col1":"Aujourd’hui",
-  "cmp.col2":"Avec Tempo",
-  "c1t":"Des gens commencent leur inscription et ne la terminent jamais.",
-  "c1w":"Chacun reçoit un rappel de votre adresse jusqu’à ce qu’il termine, réponde ou se désabonne.",
-  "c2t":"Les dates limites passent et les gens disent qu’ils ne savaient pas.",
-  "c2w":"Les rappels que vous avez approuvés partent avant chaque date limite.",
-  "c3t":"Les formulaires, les documents et les détails manquent jusqu’à la semaine de l’événement.",
-  "c3w":"Les infos manquantes sont demandées tôt, quand il est encore temps.",
-  "c4t":"Vous courez après les soldes impayés à la main.",
-  "c4w":"Les rappels de solde s’arrêtent dès que le paiement est fait.",
-  "c5t":"Votre équipe passe la semaine à relancer au lieu d’organiser vos événements.",
-  "c5w":"Votre équipe intervient seulement quand une personne est nécessaire.",
-  "fl.h2":"Comment on le livre.",
-  "fl.term":"suivi des inscriptions",
-  "sp.1t":"Connecter",
-  "sp.2t":"Repérer qui bloque",
-  "sp.3t":"Rappeler",
-  "sp.4t":"Arrêter",
-  "sp.5t":"Transférer",
-  "fl.1h":"Connecter.",
-  "fl.1":"On travaille avec l’outil d’inscription ou de facturation que vous utilisez déjà. Personne n’a rien de nouveau à apprendre.",
-  "fl.2h":"Repérer qui bloque.",
-  "fl.2":"Une inscription non terminée, des infos manquantes, une date limite qui approche ou un solde impayé.",
-  "fl.3h":"Rappeler.",
-  "fl.3":"Les messages que vous avez approuvés partent de votre propre adresse, au bon moment avant chaque date limite.",
-  "fl.4h":"Arrêter.",
-  "fl.4":"Le suivi s’arrête quand quelqu’un s’inscrit, paie, répond ou se désabonne, ou après un nombre fixe de messages.",
-  "fl.5h":"Transférer.",
-  "fl.5":"Tout ce qui sort de l’ordinaire va à une personne nommée dans votre équipe. Chaque matin, vous voyez qui s’est inscrit, qui a payé et qui a besoin d’une personne.",
-  "fd.h2":"Étude de cas : VISION.",
-  "fd.1":"VISION est une convention de danse hip hop lancée en 2020 avec un petit budget et sans équipe. Comme dans la plupart des entreprises d’événements, les inscriptions arrivaient par vagues autour des dates limites, avec beaucoup de relances entre les deux.",
-  "fd.2":"Le suivi des inscriptions, c’était le travail que personne n’avait le temps de faire : les rappels, les formulaires manquants et les soldes impayés. Un suivi assisté par l’IA s’en est chargé, et les cas particuliers allaient à une personne.",
-  "fd.3":"Environ 500 personnes sont venues en 2025, et plus de 2 000 sont inscrites pour janvier 2027, avec presque pas d’équipe.",
-  "fd.sig":"Convention de danse hip hop, depuis 2020",
-  "fit.h2":"Conçu pour les entreprises qui organisent plusieurs événements par année.",
-  "fit.good":"C’est pour vous si",
-  "fit.1":"Vous organisez plusieurs événements par année : une tournée, une série, des régionales ou un salon annuel.",
-  "fit.2":"Des gens s’inscrivent, réservent un kiosque ou achètent un forfait avant des dates limites, et quelqu’un doit les relancer.",
-  "fit.3":"Vous utilisez un outil d’inscription, de billetterie ou de paiement auquel on peut se connecter.",
-  "fit.4":"Votre équipe est débordée à chaque saison d’événements.",
-  "fit.ex":"Exemples",
-  "fit.t1":"Compétitions et tournées",
-  "fit.t2":"Salons et expositions",
-  "fit.t3":"Conférences et congrès",
-  "fit.t4":"Festivals",
-  "fit.no":"Pas encore pour vous : si trop peu de gens connaissent votre événement, le suivi seul ne réglera pas ça. C’est là que la prospection entre en jeu, et on vous le dira pendant l’appel.",
-  "how.h2":"Comment on travaille ensemble.",
-  "how.1h":"Appel gratuit.",
-  "how.1":"30 minutes. On trouve ce qui vous bloque vraiment et on vous dit honnêtement si on est faits pour travailler ensemble.",
-  "how.2h":"Découverte payante.",
-  "how.2":"On cartographie votre façon de faire, on vérifie vos outils et on vous donne un prix fixe pour la construction. Toute estimation de valeur utilise vos propres chiffres.",
-  "how.3h":"Construction sur mesure.",
-  "how.3":"On bâtit, on teste et on lance autour des outils que vous utilisez déjà, et on forme votre équipe.",
-  "how.4h":"Gestion annuelle.",
-  "how.4":"Surveillance, correctifs et mises à jour des messages, définis par écrit, pour 15 à 20 % de la valeur de la construction par année.",
-  "how.fit":"Pas de liste de prix. Chaque construction reçoit un prix fixe après la découverte. Si ce n’est pas pour vous, on vous le dit dès le premier appel.",
-  "lt.h2":"Plus, quand vous en avez besoin.",
-  "lt.sub":"Une fois le suivi en place, on peut ajouter d’autres choses, y compris la prospection faite pour vous.",
-  "u1h":"Prospection de nouveaux inscrits",
-  "u1":"On trouve les groupes et les entreprises susceptibles de participer ou de s’inscrire, on les contacte de votre adresse et on fait les relances.",
-  "u2h":"Prospection de commanditaires et d’exposants",
-  "u2":"Recherche, prise de contact et relances avec des entreprises qui conviennent à votre événement. C’est vous qui concluez. On ne promet jamais de résultats.",
-  "u3h":"Une seule boîte de réception",
-  "u3":"Courriels, Instagram, Facebook et textos au même endroit, pour qu’aucun message ne soit oublié.",
-  "u4h":"Bilan et renouvellements",
-  "u4":"Un bilan après chaque événement, et un départ hâtif pour l’an prochain.",
-  "faq.h2":"Bonnes questions.",
-  "q1":"Combien ça coûte?",
-  "a1":"Il n’y a pas de liste de prix. Le premier appel est gratuit. Si on est faits pour travailler ensemble, une découverte payante cartographie votre façon de faire et se termine par un prix fixe pour la construction. La gestion annuelle est définie à part, à 15 à 20 % de la valeur de la construction.",
-  "q2":"Pouvez-vous garantir plus d’inscriptions?",
-  "a2":"Non, et personne d’honnête ne le peut. Plus d’inscriptions, c’est l’objectif. Ce dont on s’assure, c’est que chaque personne qui a commencé, ou qui doit quelque chose, reçoit un suivi.",
-  "q3":"Est-ce que les gens vont savoir que c’est de l’IA?",
-  "a3":"Les messages partent de votre propre adresse, avec des mots que vous approuvez d’abord. Le suivi s’arrête quand quelqu’un répond, paie, s’inscrit ou se désabonne, et tout ce qui sort de l’ordinaire va à une personne de votre équipe.",
-  "q4":"Est-ce que ça fonctionne avec mon logiciel d’inscription?",
-  "a4":"On bâtit autour des outils que vous utilisez déjà, comme votre plateforme d’inscription, votre outil de facturation ou de paiement, et votre courriel. On vérifie les vôtres au premier appel.",
-  "q5":"Pouvez-vous nous trouver des commanditaires ou des exposants?",
-  "a5":"On ne promet pas de résultats. On peut faire de la prospection pour vous auprès de commanditaires, d’exposants ou de nouveaux inscrits : recherche, prise de contact et relances. C’est vous qui concluez.",
-  "q6":"Combien de temps prend la mise en place?",
-  "a6":"Ça dépend de vos outils et de vos dates limites. Vous aurez un échéancier clair à la fin de la découverte.",
-  "bk.h2":"Regardons votre prochaine date limite.",
-  "bk.sub":"Réservez un appel gratuit de 30 minutes. Apportez votre calendrier d’événements et la liste de vos outils. On vous dira honnêtement si on est faits pour travailler ensemble.",
-  "q7":"Avec quels genres d’événements travaillez-vous?",
-  "a7":"Les entreprises qui organisent plusieurs événements par année : compétitions et tournées, salons et expositions, conférences, congrès et festivals.",
-  "ft.1":"Automatisation IA pour les entreprises",
-  "ft.home":"Retour à tempolabs.ca"
+  "dance": "Compétitions et conventions de danse et de cheerleading",
+  "danceGoal": "Attirez plus de studios, de danseurs et de commanditaires.",
+  "sports": "Organisation de tournois de sport jeunesse",
+  "sportsGoal": "Remplissez vos divisions. Attirez plus de commanditaires.",
+  "expos": "Congrès, foires commerciales, salons de l’habitation et salons régionaux du cannabis",
+  "exposGoal": "Réservez plus de kiosques. Renouvelez plus de commandites.",
+  "audience": "Tempo pour les événements",
+  "headline": "Remplissez votre événement.",
+  "result": "Fidélisez vos partenaires.",
+  "intro": "Nous créons des systèmes d’IA adaptés à votre calendrier, à vos inscriptions et à vos forfaits de commandite. Le système vous appartient. Vous décidez qui contacter, quand et pourquoi.",
+  "section": "Avec qui nous travaillons",
+  "question": "Que voulez-vous remplir en premier?",
+  "next": "Nous partirons de votre prochain événement pour cibler les inscriptions ou les commandites à relancer.",
+  "cta": "Réserver un appel découverte de 30 minutes",
+  "strategy": "Si vous avez vu notre vidéo personnalisée, apportez vos questions. Lors d’un deuxième appel, nous définirons la stratégie et la portée du projet.",
+  "events": "Tempo pour les événements",
+  "privacy": "Politique de confidentialité"
 };
 </script>
 <script src="/site.js"></script>
 <script>
-// Follow-up steps: same behaviour as the homepage, plus auto-advance.
-(() => {
-  const items = [...document.querySelectorAll(".acc-item")];
-  const steps = [...document.querySelectorAll(".sc-step")];
-  let cur = 1;
-  function show(n){
-    cur = n;
-    items.forEach(b => { const on = +b.dataset.step === n; b.classList.toggle("open", on); b.setAttribute("aria-expanded", on); });
-    steps.forEach(s => { const k = +s.dataset.step; s.classList.toggle("done", k < n); s.classList.toggle("now", k === n); });
-  }
-  items.forEach(b => {
-    b.addEventListener("click", () => show(+b.dataset.step));
-    b.querySelector(".acc-prog b").addEventListener("animationend", () => show(cur % items.length + 1));
+// Keep the event funnel in English on first visit, then follow the site preference.
+Site.update = () => {
+  document.querySelectorAll('[data-lang]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.lang === Site.lang));
   });
-  show(1);
-})();
-// Meta Pixel: count clicks on "Book a free 30-minute fit call".
-document.querySelectorAll("[data-calendly]").forEach(a => a.addEventListener("click", () => { if (window.fbq) fbq("trackCustom", "BookCallClick"); }));
-// English by default. French only if the visitor already chose it on tempolabs.ca.
-(() => {
-  let saved = null; try { saved = localStorage.getItem("tempo-lang"); } catch(e){}
-  if (saved === "fr") document.querySelector('.lang button[data-lang="fr"]').click();
-})();
+  document.querySelector('meta[name="description"]').content = document.querySelector('[data-i18n="intro"]').textContent;
+};
+let language = 'en';
+try { if (localStorage.getItem('tempo-lang') === 'fr') language = 'fr'; } catch {}
+document.querySelector('[data-lang="' + language + '"]').click();
 </script>
 </body>
 </html>
