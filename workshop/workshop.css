@@ -109,7 +109,7 @@ footer a:hover{color:#fff}
 .stats{margin-top:32px}
 .stats .big{font-size:44px;font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--blue);margin-bottom:12px}
 
-/* conversion pass: language switch, price line, guarantee, seats, email capture, logistics, sticky mobile button */
+/* conversion pass: language switch, price line, guarantee, email capture, logistics, sticky mobile button */
 .langsw{display:inline-flex;border:1px solid var(--line2);border-radius:999px;padding:3px;background:rgba(255,255,255,.04)}
 .langsw button{border:0;background:none;color:var(--muted);font:600 13px Inter,sans-serif;padding:7px 12px;border-radius:999px;cursor:pointer;min-width:40px}
 .langsw button[aria-pressed="true"]{background:#fff;color:#0b0c10}
@@ -117,8 +117,6 @@ footer a:hover{color:#fff}
 .priceline b{color:#fff}
 .guarantee{display:inline-flex;gap:8px;align-items:flex-start;text-align:left;color:var(--ink2);font-size:15px;margin-top:14px;max-width:560px}
 .guarantee:before{content:"✓";color:var(--green);font-weight:700}
-.seatsleft{color:var(--green);font-weight:600;font-size:14.5px;margin-top:10px}
-.seatsleft[data-low]{color:#ffb547}
 .facts a{color:var(--ink);text-decoration:none;display:inline-block;padding:10px 0;margin:-10px 0}
 .video-slot{max-width:640px;margin:0 auto 28px;border-radius:20px;overflow:hidden;border:1px solid var(--line2);aspect-ratio:16/9;background:#000}
 .video-slot video,.video-slot iframe{display:block;width:100%;height:100%;border:0}

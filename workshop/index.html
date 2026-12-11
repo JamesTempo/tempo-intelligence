@@ -8,11 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <!--
-  EDIT IN ONE PLACE: price, seats left, email form endpoint and video are set in the WORKSHOP block
+  EDIT IN ONE PLACE: price, email form endpoint and video are set in the WORKSHOP block
   in the <script> at the bottom of this page. Styles: /workshop/workshop.css
   Stripe Payment Link: search buy.stripe.com (3 places, same link).
 -->
-<link rel="stylesheet" href="/workshop/workshop.css?v=5">
+<link rel="stylesheet" href="/workshop/workshop.css?v=6">
 <meta name="theme-color" content="#0a0b0f">
 <!-- Facebook Pixel Code -->
 <script>
@@ -70,7 +70,6 @@
   <a class="btn" data-buy href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="fr">Réserver ma place (<span data-price>47</span>&nbsp;$ + taxes)</span><span class="en">Reserve my seat ($<span data-price>47</span> + tax)</span></a>
   <p class="priceline"><span class="fr"><b><span data-price>47</span>&nbsp;$ CAD + taxes.</b> Vous aurez aussi besoin de votre propre forfait Claude (environ 20&nbsp;$&nbsp;US/mois, annulable en tout temps). On vous aide à le configurer sur place.</span><span class="en"><b>$<span data-price>47</span> CAD + taxes.</b> You will also need your own Claude plan (about $20 USD/month, cancel anytime). We help you set it up in the room.</span></p>
   <div class="guarantee"><span class="fr">Vous repartez sans assistant IA fonctionnel? On vous rembourse votre billet.</span><span class="en">Leave without a working AI assistant and we refund your ticket.</span></div>
-  <div class="seatsleft" data-seats-line><span class="fr">19 places sur 20 encore disponibles</span><span class="en">19 of 20 seats left</span></div>
   <div class="facts">
     <div><b><span class="fr">Mer. 16 déc. 2026</span><span class="en">Wed, Dec 16, 2026</span></b></div>
     <div><b><span class="fr">18 h à 20 h</span><span class="en">6:00 to 8:00 PM</span></b></div>
@@ -179,7 +178,6 @@
       <div class="price"><span class="fr"><span data-price>47</span>&nbsp;$ <small>CAD</small> <span class="tax">+ taxes</span></span><span class="en">$<span data-price>47</span> <small>CAD</small> <span class="tax">+ tax</span></span></div>
       <div class="seats"><span class="fr">Mer. 16 déc. · 18 h à 20 h · Maison du développement durable</span><span class="en">Wed, Dec 16 · 6 to 8 PM · Maison du développement durable</span></div>
       <a class="btn" data-buy href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="fr">Réserver ma place</span><span class="en">Reserve my seat</span></a>
-      <div class="seatsleft" data-seats-line><span class="fr">19 places sur 20 encore disponibles</span><span class="en">19 of 20 seats left</span></div>
       <div class="guarantee"><span class="fr">Vous repartez sans assistant IA fonctionnel? On vous rembourse votre billet.</span><span class="en">Leave without a working AI assistant and we refund your ticket.</span></div>
       <p class="small"><span class="fr">Paiement sécurisé par Stripe.</span><span class="en">Secure checkout with Stripe.</span></p>
     </div>
@@ -233,7 +231,7 @@
 </dialog>
 
 <div class="sticky-buy" data-hidden>
-  <div class="sp"><span class="fr"><b><span data-price>47</span>&nbsp;$</b> + taxes<br><span data-seats-short>19 places restantes</span></span><span class="en"><b>$<span data-price>47</span></b> + tax<br><span data-seats-short>19 seats left</span></span></div>
+  <div class="sp"><span class="fr"><b><span data-price>47</span>&nbsp;$</b> + taxes</span><span class="en"><b>$<span data-price>47</span></b> + tax</span></div>
   <a class="btn" data-buy href="https://buy.stripe.com/14A14o9Fx1Gfeq06FN3wQ00"><span class="fr">Réserver</span><span class="en">Reserve</span></a>
 </div>
 
@@ -243,11 +241,10 @@
 </div></footer>
 
 <script>
-/* ===== EDIT HERE: one place for price, seats, email form and video ===== */
+/* ===== EDIT HERE: one place for price, email form and video ===== */
 var WORKSHOP = {
   price: 47,          // ticket price in CAD, before taxes. Must match the Stripe link.
-  seatsTotal: 20,
-  seatsLeft: 19,      // update after each sale. At 0 the buy buttons switch to "sold out".
+  seatsLeft: 19,      // at 0 the buy buttons switch to "sold out". No public seat count is shown.
   // Email capture backend. FormSubmit.co emails each sign-up to this address (no account needed).
   // The first sign-up sends an activation email to james@tempolabs.ca: click the link in it once.
   signupEndpoint: 'https://formsubmit.co/ajax/james@tempolabs.ca',
@@ -273,19 +270,9 @@ var WORKSHOP = {
   try{saved = localStorage.getItem('tl-lang')}catch(e){}
   apply(q === 'en' || q === 'fr' ? q : (saved === 'en' ? 'en' : 'fr'));
 
-  // price and seats
+  // price. seatsLeft only flips the buy buttons when the workshop is sold out.
   $$('[data-price]').forEach(function(e){e.textContent = W.price});
-  var n = W.seatsLeft, t = W.seatsTotal;
-  $$('[data-seats-line]').forEach(function(e){
-    e.innerHTML = n > 0
-      ? '<span class="fr">' + n + (n > 1 ? ' places' : ' place') + ' sur ' + t + ' encore disponible' + (n > 1 ? 's' : '') + '</span><span class="en">' + n + ' of ' + t + ' seat' + (n > 1 ? 's' : '') + ' left</span>'
-      : '<span class="fr">Complet</span><span class="en">Sold out</span>';
-    if (n > 0 && n <= 5) e.setAttribute('data-low', '');
-  });
-  $$('[data-seats-short]').forEach(function(e){
-    var fr = e.closest('.fr');
-    e.textContent = n > 0 ? (fr ? n + (n > 1 ? ' places restantes' : ' place restante') : n + (n > 1 ? ' seats left' : ' seat left')) : (fr ? 'Complet' : 'Sold out');
-  });
+  var n = W.seatsLeft;
   if (n <= 0) $$('[data-buy]').forEach(function(a){
     a.href = '#notify'; a.innerHTML = '<span class="fr">Complet, être avisé du prochain</span><span class="en">Sold out, get notified</span>';
   });
