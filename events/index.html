@@ -46,6 +46,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/vision-case.css">
 </head>
 <body>
 
@@ -88,11 +89,7 @@
         </div>
       </div>
     </div>
-    <div class="pillars proof">
-      <div class="reveal"><p data-i18n="pr.1">Case study: VISION, a hip hop dance convention.</p></div>
-      <div class="reveal"><p data-i18n="pr.2">About 500 people in 2025. 2,000+ registered for January 2027.</p></div>
-      <div class="reveal"><p data-i18n="pr.3">Run with almost no team.</p></div>
-    </div>
+    <div class="pillars proof"><div><p>VISION Dance</p></div><div><p lang="en">about 500 attendees in 2025, 2,000+ registered for January 2027, no team</p></div><div><a href="#case" data-i18n="pr.case">View case study</a></div></div>
   </div>
 </header>
 
@@ -136,18 +133,23 @@
   </div>
 </section>
 
-<section id="case">
-  <div class="wrap">
-    <article class="vcase reveal">
-      <div class="vcase-vis">
-        <img class="vcase-wordmark" src="/assets/vision-logo.png" width="1104" height="196" alt="VISION">
+<section id="case" class="tempo-case">
+  <div class="vc-inner">
+    <div class="vc-label"><span class="vc-en">Case study</span><span class="vc-fr">Étude de cas</span></div>
+    <article class="vc-card">
+      <div class="vc-art">
+        <img class="vc-mark" src="/assets/vision-logo.png" width="1104" height="196" alt="">
+        <div class="vc-number"><b>2,000+</b><span class="vc-en">Registered for January 2027</span><span class="vc-fr">Inscriptions pour janvier 2027</span></div>
       </div>
-      <div class="vcase-body">
-        <h2 class="vcase-title" data-i18n="fd.h2">Case study: VISION.</h2>
-        <p class="fd-p" data-i18n="fd.1">VISION is a hip hop dance convention that started in 2020 with a small budget and no team. Like most event companies, its registrations came in waves around deadlines, with lots of chasing in between.</p>
-        <p class="fd-p" data-i18n="fd.2">Registration follow-up was the job nobody had time for: reminders, missing forms and unpaid balances. AI-assisted follow-up took that work on, with exceptions going to a person.</p>
-        <p class="fd-p" data-i18n="fd.3">About 500 people came in 2025, and 2,000+ have registered for January 2027, with almost no team.</p>
-        <p class="fd-sig" data-i18n="fd.sig">Hip hop dance convention, since 2020</p>
+      <div class="vc-copy">
+        <div class="vc-logo"><img src="/assets/vision-logo.png" alt=""></div>
+        <h2>VISION Dance</h2>
+        <p lang="en">about 500 attendees in 2025, 2,000+ registered for January 2027, no team</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="vc-en">Studio outreach</span><span class="vc-fr">Prise de contact avec les studios</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="vc-en">Group registration</span><span class="vc-fr">Inscriptions de groupe</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="vc-en">Follow-up with directors</span><span class="vc-fr">Suivi auprès des directions de studios</span></li>
+        </ul>
       </div>
     </article>
   </div>
@@ -243,9 +245,7 @@ window.FR = {
   "m.dead":"Prochaine date limite",
   "m.bal":"Soldes impayés",
   "m.ex":"Transférés à votre équipe",
-  "pr.1":"Étude de cas : VISION, une convention de danse hip hop.",
-  "pr.2":"Environ 500 personnes en 2025. Plus de 2 000 inscrits pour janvier 2027.",
-  "pr.3":"Avec presque pas d’équipe.",
+  "pr.case":"Voir l’étude de cas",
   "cmp.h2":"Là où les inscriptions vous échappent.",
   "cmp.col1":"Aujourd’hui",
   "cmp.col2":"Avec Tempo",
@@ -276,11 +276,6 @@ window.FR = {
   "fl.4":"Le suivi s’arrête quand quelqu’un s’inscrit, paie, répond ou se désabonne, ou après un nombre fixe de messages.",
   "fl.5h":"Transférer.",
   "fl.5":"Tout ce qui sort de l’ordinaire va à une personne nommée dans votre équipe. Chaque matin, vous voyez qui s’est inscrit, qui a payé et qui a besoin d’une personne.",
-  "fd.h2":"Étude de cas : VISION.",
-  "fd.1":"VISION est une convention de danse hip hop lancée en 2020 avec un petit budget et sans équipe. Comme dans la plupart des entreprises d’événements, les inscriptions arrivaient par vagues autour des dates limites, avec beaucoup de relances entre les deux.",
-  "fd.2":"Le suivi des inscriptions, c’était le travail que personne n’avait le temps de faire : les rappels, les formulaires manquants et les soldes impayés. Un suivi assisté par l’IA s’en est chargé, et les cas particuliers allaient à une personne.",
-  "fd.3":"Environ 500 personnes sont venues en 2025, et plus de 2 000 sont inscrites pour janvier 2027, avec presque pas d’équipe.",
-  "fd.sig":"Convention de danse hip hop, depuis 2020",
   "fit.h2":"Conçu pour les entreprises qui organisent plusieurs événements par année.",
   "fit.good":"C’est pour vous si",
   "fit.1":"Vous organisez plusieurs événements par année : une tournée, une série, des régionales ou un salon annuel.",
