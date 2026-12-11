@@ -16,10 +16,11 @@ nav .btn-sm,.btn-sm{min-height:40px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
 
 /* hero */
+@media(min-width:601px){.hero-mtn{top:300px}.hero::after{top:540px}html[lang=fr] .hero-mtn{top:370px}html[lang=fr] .hero::after{top:610px}}
 @media(max-width:600px){.hero-mtn{top:440px}.hero::after{top:660px}}
 .hero .sub{max-width:640px}
 .hero h1 .serif{white-space:nowrap}
-/* French headline is longer: keep it to 4 lines on phones */
+/* French headline is longer: keep it short on phones */
 @media(max-width:480px){html[lang=fr] .hero h1{font-size:37px}}
 .hero .fine{color:var(--mute);max-width:520px;margin:0 auto}
 .btn-lg{min-height:48px}
@@ -32,24 +33,29 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .cmp-2 .cmp-row{grid-template-columns:1fr 1fr}
 @media(max-width:760px){.cmp-2 .cmp-row{grid-template-columns:1fr}.cmp-2 .cmp-w{padding-top:2px}}
 
-/* what we build: 7 lifecycle cards, 4 across */
-.uses.seven{grid-template-columns:repeat(4,1fr)}
-@media(max-width:1000px){.uses.seven{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.uses.seven{grid-template-columns:1fr}}
+/* later add-ons: quieter than the main offer */
+.later-sub{color:var(--mute);font-size:17px;margin-top:12px;max-width:620px}
+.uses.later{margin-top:32px}
+.uses.later .use{background:transparent}
 
-/* lifecycle steps */
+/* how we work together: 4 steps */
+.steps.four{grid-template-columns:repeat(4,1fr)}
+.steps.four .pulse-line{left:12.5%;width:75%}
+@media(max-width:760px){.steps.four{grid-template-columns:1fr}}
+
+/* follow-up steps */
 .acc-h .num{color:var(--blue);font-weight:600;margin-right:2px}
 .acc-item.open .acc-b{max-width:520px}
 
 /* who it's for */
 .fitgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin-top:48px}
 .fitcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.fitcard h3{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:16px}
+.fitcard h3{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:16px}
 .fitcard .team li{font-size:16px;line-height:1.45}
-.notfit{text-align:center;color:var(--soft);font-size:15px;margin-top:28px}
+.notfit{text-align:center;color:var(--mute);font-size:15px;margin-top:28px}
 @media(max-width:760px){.fitgrid{grid-template-columns:1fr}.fitcard{padding:22px}}
 
-/* founder (reuses the homepage VISION card, no photo) */
+/* VISION case study (reuses the homepage VISION card) */
 .vcase-vis{min-height:360px}
 .fd-p{color:rgba(255,255,255,.8);font-size:15.5px;line-height:1.6}
 .fd-sig{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:21px;color:var(--ink);margin-top:4px}
