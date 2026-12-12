@@ -1,88 +1,256 @@
 <!doctype html>
-<html lang="en" data-title-fr="Organisation de tournois de sport jeunesse | Tempo Labs">
+<html lang="en" data-title-fr="Remplissez vos divisions. Attirez plus de commanditaires. | Tempo Labs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Youth sports tournament organizers | Tempo Labs</title>
+<title>Fill your brackets. Land more sponsors. | Tempo Labs</title>
 <meta name="description" content="We build a custom AI system you own that recruits teams by division and follows up with tournament sponsors. Fill open spots without chasing coaches or adding staff.">
+<meta name="theme-color" content="#0a0b0f">
 <link rel="canonical" href="https://tempolabs.ca/sports/">
+<meta property="og:title" content="Fill your brackets. Land more sponsors. | Tempo Labs">
+<meta property="og:description" content="We build a custom AI system you own that recruits teams by division and follows up with tournament sponsors. Fill open spots without chasing coaches or adding staff.">
+<meta property="og:url" content="https://tempolabs.ca/sports/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/home.css?v=2">
-<link rel="stylesheet" href="/events/events.css?v=4">
-<link rel="stylesheet" href="/organizers.css">
+<link rel="stylesheet" href="/home.css?v=3">
+<style>
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.hero h1,.sec-head h2,.book h2{text-wrap:balance;overflow-wrap:anywhere}
+.app-top{flex-wrap:wrap}.row .r{white-space:normal;text-align:right}.row>span,.panel,.dash-card,.book-card{min-width:0}
+.term{position:relative;inset:auto;margin:36px}.scene{height:auto}
+@media(max-width:860px){.term{margin:16px}}
+@media(max-width:540px){nav{gap:10px}.hero-text{padding-top:28px}.hero h1{font-size:clamp(34px,9vw,42px)}.app{padding:12px}.panel{padding:12px}.book{padding:26px 16px}.book-card{padding:24px 14px}.btn-lg{font-size:14px;padding:14px 16px}.wrap{overflow-wrap:anywhere}.vcase-metric{min-width:auto;max-width:calc(100% - 32px)}.vcase-vis{padding-bottom:130px}.vcase-metric b{font-size:40px}.vcase-body{padding:28px 20px}}
+@media(max-width:360px){nav .logo{font-size:16px}.nav-links{display:none}.row{flex-wrap:wrap}.app-top{font-size:13px}}
+@media print{section{padding:40px 0}.use,.book,.app,.vcase,.cmp-row,details,.flow,.dash-card{break-inside:avoid}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
 </head>
 <body>
-<header class="hero">
-  <svg class="hero-mtn" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true">
-    <defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d6679"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4756"/><stop offset="1" stop-color="#171a21"/></linearGradient></defs>
-    <path d="M0 330 C120 280 210 240 330 270 S540 190 660 230 S880 310 1010 240 S1260 180 1440 260 V640 H0Z" fill="url(#m1)" opacity=".75"/>
-    <path d="M0 420 C160 350 300 370 420 340 S650 420 800 370 S1050 300 1200 350 S1360 380 1440 360 V640 H0Z" fill="url(#m2)"/>
+<header class="hero" id="top"><svg class="hero-mtn" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d6679"></stop><stop offset="1" stop-color="#2a303c"></stop></linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4756"></stop><stop offset="1" stop-color="#171a21"></stop></linearGradient></defs>
+    <path d="M0 330 C120 280 210 240 330 270 S540 190 660 230 S880 310 1010 240 S1260 180 1440 260 V640 H0Z" fill="url(#m1)" opacity=".75"></path>
+    <path d="M0 420 C160 350 300 370 420 340 S650 420 800 370 S1050 300 1200 350 S1360 380 1440 360 V640 H0Z" fill="url(#m2)"></path>
   </svg>
-  <nav class="wrap">
-    <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
-    <div class="lang" role="group" aria-label="EN / FR"><button type="button" data-lang="en" class="on" lang="en">EN</button><i></i><button type="button" data-lang="fr" lang="fr">FR</button></div>
-  </nav>
-  <div class="wrap hero-text">
-    <span class="pill"><span data-i18n="audience">Youth sports tournament organizers</span></span>
-    <h1><span data-i18n="headline">Fill your brackets.</span> <span class="serif"><span data-i18n="result">Land more sponsors.</span></span></h1>
-    <p class="sub"><span data-i18n="intro">We build a custom AI system you own that recruits teams by division and follows up with tournament sponsors. Fill open spots without chasing coaches or adding staff.</span></p>
-    <a class="btn btn-lg" data-calendly href="https://cal.com/james-elalouf-jhoqaf/discovery"><span data-i18n="cta">Book a 30-minute Discovery Call</span></a>
-  </div>
-</header>
-<main>
-<section class="lane"><div class="wrap">
-<h2 data-i18n="section">Every division has its own deadline</h2>
-<div class="uses">
-<article class="use"><b>01</b><h3 data-i18n="step0">Invite the right teams</h3><p data-i18n="detail0">We match clubs to age groups, skill levels and travel distance. Coaches see the division, venue and registration link that apply to their team.</p></article>
-<article class="use"><b>02</b><h3 data-i18n="step1">Close gaps in the bracket</h3><p data-i18n="detail1">One division is full and another needs teams. Your system pauses invitations for the full group and follows up with coaches still missing a deposit in the other.</p></article>
-<article class="use"><b>03</b><h3 data-i18n="step2">Book tournament sponsors</h3><p data-i18n="detail2">We build outreach around available packages, from venue signage to division sponsorships. Your team takes over when a local business wants to talk.</p></article>
-</div></div></section>
-<aside class="record"><div class="wrap"><strong>VISION</strong><span lang="en">about 500 attendees in 2025, 2,000+ registered for January 2027, no team</span></div></aside>
-<section class="lane-end"><div class="wrap">
-<h2 data-i18n="question">Which division needs teams first?</h2>
-<p data-i18n="next">Bring your bracket targets and deposit dates. We’ll map the next follow-up for each open division.</p>
-<a class="btn btn-lg" data-calendly href="https://cal.com/james-elalouf-jhoqaf/discovery"><span data-i18n="cta">Book a 30-minute Discovery Call</span></a>
-<p data-i18n="strategy">If you’ve seen our custom video, bring your questions. On a second call, we’ll outline a strategy and the scope of your build.</p>
-</div></section>
-</main>
-<footer><div class="wrap">
-  <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
-  <a href="/events/"><span data-i18n="events">Tempo for Events</span></a>
-  <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>
-</div></footer>
+ <nav class="wrap"><a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"></rect><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"></rect><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"></path></svg>Tempo <span>Labs</span></a><div class="nav-links"><a href="#uses" data-i18n="t1">Use cases</a><a href="#flow" data-i18n="t2">How it works</a><a href="#vision" data-i18n="t3">Case study</a><a href="#faq">FAQ</a><a href="/events/" data-i18n="t4">EVENTS</a></div>
+ <div class="lang" role="group" aria-label="EN / FR"><button data-lang="en" type="button">EN</button><i></i><button data-lang="fr" type="button">FR</button></div><a href="#book" class="btn btn-sm" data-i18n="t5">Book a call</a></nav>
+ <div class="wrap hero-text"><a class="pill" href="#uses" data-i18n="t6">Youth sports tournament organizers</a><h1><span data-i18n="t7">Fill your brackets. </span><span class="serif" data-i18n="t8">Land more sponsors.</span></h1><p class="sub" data-i18n="t9">We build a custom AI system you own that recruits teams by division and follows up with tournament sponsors. Fill open spots without chasing coaches or adding staff.</p><a data-calendly class="btn btn-lg" target="_blank" rel="noopener" href="https://cal.com/james-elalouf-jhoqaf/discovery" data-i18n="t10">Book a 30-minute Discovery Call</a><p class="fine" data-i18n="t11">In English or French</p></div>
+ <div class="wrap"><div class="app"><div class="app-top"><span data-i18n="t12">Today · Your tournament</span><span class="tag" data-i18n="t13">● Example dashboard</span></div>
+ <div class="tabs"><span class="done">Clubs</span><span class="done" data-i18n="t14">Coaches</span><span class="on">Divisions</span><span class="" data-i18n="t15">Deposits</span><span class="" data-i18n="t16">Sponsors</span></div><div class="cols"><div class="panel"><div class="ph" data-i18n="t17">Coach inquiries</div><div class="row"><span class="ic ic-b">↗</span><span data-i18n="t18">U13 eligibility</span><span class="r ok" data-i18n="t19">Replied</span></div><div class="row"><span class="ic ic-o">@</span><span data-i18n="t20">U15 opening</span><span class="r ok" data-i18n="t21">Sent</span></div><div class="row"><span class="ic ic-g">✓</span><span data-i18n="t22">U17 waitlist</span><span class="r wait" data-i18n="t23">In review</span></div></div><div class="panel"><div class="ph" data-i18n="t24">Team entries</div><div class="row"><span data-i18n="t25">Roster</span><span class="r wait" data-i18n="t26">In progress</span></div><div class="row"><span data-i18n="t27">Deposit</span><span class="r wait" data-i18n="t28">Due</span></div><div class="row"><span data-i18n="t29">Team entry</span><span class="r ok" data-i18n="t30">Confirmed</span></div></div></div></div><div class="pillars"><div><h3 data-i18n="t31">More teams</h3><p data-i18n="t32">Reach the clubs that fit each bracket.</p></div><div><h3 data-i18n="t33">Less chasing</h3><p data-i18n="t34">Remind coaches when a deposit is missing.</p></div><div><h3 data-i18n="t35">More sponsors</h3><p data-i18n="t36">Offer local partners the placements still available.</p></div></div></div></header><main>
+<section id="flow"><div class="wrap"><div class="sec-head"><h2><span data-i18n="t37">From a cancellation</span><br><span data-i18n="t38">to a full division</span></h2><p data-i18n="t39">A team pulls out before the schedule is final. See how the next eligible club can take its spot.</p></div><div class="flow"><div class="scene"><svg viewBox="0 0 700 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C90 80 160 60 250 90 S420 40 520 80 S640 110 700 90 V260 H0Z" fill="#7f9ab3" opacity=".7"></path><path d="M0 170 C110 130 220 150 320 130 S520 180 700 150 V260 H0Z" fill="#5a7690"></path></svg><div class="term"><div class="term-h"><b>⟲ tempo</b><span data-i18n="t40">Your tournament</span><span class="live"></span></div>
+<div class="sc-step now" data-step="0"><i></i><span data-i18n="t41">U15 spot open</span></div>
+<div class="sc-step " data-step="1"><i></i><span data-i18n="t42">Waitlist checked</span></div>
+<div class="sc-step " data-step="2"><i></i><span data-i18n="t43">Offer sent to coach</span></div>
+<div class="sc-step " data-step="3"><i></i><span data-i18n="t44">Deposit received</span></div>
+<div class="sc-step " data-step="4"><i></i><span data-i18n="t45">Division closed</span></div><span class="sc-ex" data-i18n="t46">Example</span></div></div><div class="acc">
+<button class="acc-item open" data-step="0" aria-expanded="true"><span class="acc-h"><span data-i18n="t47">A place opens up</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t48">Your event lead confirms the cancellation. Only the affected division reopens.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="1" aria-expanded="false"><span class="acc-h"><span data-i18n="t49">Find an eligible club</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t50">Your eligibility rules narrow the waitlist by age and level. Your priority order decides who gets the first offer.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="2" aria-expanded="false"><span class="acc-h"><span data-i18n="t51">The coach gets a deadline</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t52">The invitation includes the venue, game window and how long you can hold the spot.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="3" aria-expanded="false"><span class="acc-h"><span data-i18n="t53">The club secures its entry</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t54">A payment confirms the spot. If the hold expires, the next club can be invited under your rules.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="4" aria-expanded="false"><span class="acc-h"><span data-i18n="t55">Invitations stop</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t56">The coach gets the roster deadline. Your scheduler sees a confirmed team in the bracket.</span><span class="acc-prog"><b></b></span></button></div></div></div></section>
+<section id="compare"><div class="wrap"><div class="sec-head"><h2 data-i18n="t57">Where brackets get stuck.</h2><span class="kicker" data-i18n="t58">Before and after</span></div><div class="cmp">
+<div class="cmp-row cmp-head"><div data-i18n="t59">The moment</div><div data-i18n="t60">Today</div><div data-i18n="t61">With Tempo</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t62">One division is short.</div><div class="cmp-t" data-i18n="t63">A general email reaches clubs that can’t play.</div><div class="cmp-w" data-i18n="t64">Only eligible clubs see the opening.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t65">A coach asks about level.</div><div class="cmp-t" data-i18n="t66">A volunteer forwards the email twice.</div><div class="cmp-w" data-i18n="t67">The division coordinator gets the question and club details.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t68">A deposit is late.</div><div class="cmp-t" data-i18n="t69">A tentative team stays in the bracket.</div><div class="cmp-w" data-i18n="t70">You see the hold deadline and the next eligible team.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t71">A sponsor wants signage.</div><div class="cmp-t" data-i18n="t72">Two people offer the same placement.</div><div class="cmp-w" data-i18n="t73">Your team checks reserved inventory before quoting.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t74">The schedule changes.</div><div class="cmp-t" data-i18n="t75">Every coach has to check for updates.</div><div class="cmp-w" data-i18n="t76">Affected coaches get the revised game details.</div></div></div></div></section>
+<section id="uses"><div class="wrap"><div class="sec-head"><div><span class="cap" data-i18n="t77">Use cases</span><h2><span data-i18n="t78">One tournament.</span><br><span data-i18n="t79">Every division covered.</span></h2></div><div class="sec-r"><p data-i18n="t80">Start with a division that’s hard to fill or a sponsor package that’s still open.</p><a href="#book" class="btn btn-sm" data-i18n="t81">Book a call</a></div></div><div class="uses">
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg><h3 data-i18n="t82">Club recruitment</h3><p data-i18n="t83">Invite clubs by level, region and travel distance.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg><h3 data-i18n="t84">Coach callbacks</h3><p data-i18n="t85">Collect the club and age group after a missed call.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 10h8M8 13h5"></path></svg><h3 data-i18n="t86">Eligibility questions</h3><p data-i18n="t87">Send exceptions to the division coordinator.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4M10 12h5M10 16h5"></path></svg><h3 data-i18n="t88">Team paperwork</h3><p data-i18n="t89">Flag missing rosters before check-in.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg><h3 data-i18n="t90">Waitlist offers</h3><p data-i18n="t91">Give each club a clear window to accept.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg><h3 data-i18n="t92">Local sponsorships</h3><p data-i18n="t93">Offer signage, awards or division partnerships.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 5V5L7 10z"></path><path d="M18 9a4 4 0 0 1 0 6"></path></svg><h3 data-i18n="t94">Returning teams</h3><p data-i18n="t95">Invite last year’s coaches to the right age group.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"></path></svg><h3 data-i18n="t96">Sponsor renewals</h3><p data-i18n="t97">Track the next decision date for each package.</p></div></div></div></section>
+<section id="dashboard"><div class="wrap"><div class="center-head"><span class="cap" data-i18n="t98">Custom build</span><h2 data-i18n="t99">Your entire tournament in one view.</h2><p data-i18n="t100">See where you need a team, who owes a deposit and which sponsor proposals need a call today.</p></div><div class="dash"><div class="dash-col"><h4 data-i18n="t101">Your tools</h4><div class="chips"><span data-i18n="t102">Club directory</span><span data-i18n="t103">Email</span><span data-i18n="t104">Payments</span><span data-i18n="t105">Registration</span><span data-i18n="t106">Brackets</span><span data-i18n="t107">Sponsor files</span></div></div><div class="dash-arrow">→</div><div class="dash-card"><h4 data-i18n="t108">Your dashboard</h4><div class="dash-row"><i></i><span data-i18n="t109">Open divisions</span></div><div class="dash-row"><i></i><span data-i18n="t110">Team holds</span></div><div class="dash-row"><i></i><span data-i18n="t111">Late deposits</span></div><div class="dash-row"><i></i><span data-i18n="t112">Waitlisted clubs</span></div><div class="dash-row"><i></i><span data-i18n="t113">Sponsor proposals</span></div></div><div class="dash-arrow">→</div><div class="dash-col"><h4 data-i18n="t114">Your team</h4><ul class="team"><li data-i18n="t115">Contact the next coach</li><li data-i18n="t116">Confirm the bracket</li><li data-i18n="t117">Follow up with partners</li></ul></div></div><div class="audit"><div><b data-i18n="t118">Keep</b><p data-i18n="t119">Keep the tools you use for registration and payments.</p></div><div><b data-i18n="t120">Connect</b><p data-i18n="t121">Bring open divisions and team holds into one view.</p></div><div><b data-i18n="t122">Own</b><p data-i18n="t123">You own the system and control the messages, timing and approvals.</p></div></div></div></section>
+<section id="vision"><div class="wrap"><div class="center-head"><span class="cap" data-i18n="t124">Case study</span></div>
+<article class="vcase"><div class="vcase-vis"><img class="vcase-wordmark" src="/assets/vision-logo.png" alt=""><div class="vcase-metric"><b>105%</b><span data-i18n="t125">Increase in event attendance</span></div></div><div class="vcase-body"><div class="vcase-logo"><img src="/assets/vision-logo.png" alt=""></div><h2 class="vcase-title">VISION Dance</h2><p class="vcase-quote" data-i18n="t126">Registration, follow-ups and studio outreach for a 3-day dance convention, automated end to end.</p><ul class="vcase-list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="t127">Saved them 30 hours a week</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="t128">Event attendance up 105%</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="t129">Registration and follow-ups automated</span></li></ul></div></article></div></section>
+<section id="faq"><div class="wrap faq-wrap"><div class="faq-head"><span class="cap">FAQ</span><h2 data-i18n="t130">Good questions.</h2></div><div class="faq">
+<details><summary><span data-i18n="t131">Can we recruit for just one division?</span></summary><p data-i18n="t132">Yes. We use your age groups, levels and geographic limits to target that opening. Other divisions stay closed.</p></details>
+<details><summary><span data-i18n="t133">Do you contact players?</span></summary><p data-i18n="t134">We design outreach around adult club contacts, coaches and managers. Recruiting a team doesn’t require a list of players.</p></details>
+<details><summary><span data-i18n="t135">Can we keep our tournament software?</span></summary><p data-i18n="t136">We check what it can share about entries and payments before deciding how to sync the bracket.</p></details>
+<details><summary><span data-i18n="t137">Who sets sponsorship prices?</span></summary><p data-i18n="t138">You do. We use your approved packages and send custom requests to your sponsorship lead.</p></details>
+<details><summary><span data-i18n="t139">Can we run it again next season?</span></summary><p data-i18n="t140">Yes. You own the system. Update the dates, divisions and entry requirements for the next tournament.</p></details></div></div></section>
+<section id="book"><div class="wrap"><div class="book"><div><span class="kicker" data-i18n="t141">Next step</span><h2 data-i18n="t142">Which division needs teams first?</h2><p class="sub" data-i18n="t143">Bring your bracket targets and deposit dates. We’ll map the next follow-up for each open division.</p></div><div class="book-card"><svg class="book-ic" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"></rect><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path><circle cx="12" cy="15.5" r="1.6" fill="currentColor"></circle></svg><h3 data-i18n="t144">30 minutes, phone or video</h3><a data-calendly class="btn btn-lg" target="_blank" rel="noopener" href="https://cal.com/james-elalouf-jhoqaf/discovery" data-i18n="t145">Book a 30-minute Discovery Call</a><p class="fine" data-i18n="t146">Opens our booking calendar in a new tab.</p></div></div></div></section></main>
+<footer><div class="wrap"><a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"></rect><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"></rect><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"></path></svg>Tempo <span>Labs</span></a><span data-i18n="t147">Youth sports tournament organizers</span><a href="/privacy/" data-i18n="privacy">Privacy policy</a>
+    <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a><span>© 2026 Tempo Labs</span></div></footer>
 <script>
 window.FR = {
-  "step0": "Inviter les bonnes équipes",
-  "detail0": "Nous ciblons les clubs selon l’âge, le calibre et la distance à parcourir. Les entraîneurs reçoivent la division, le lieu et le lien d’inscription de leur équipe.",
-  "step1": "Combler les places libres",
-  "detail1": "Une division affiche complet et une autre manque d’équipes. Votre système suspend les invitations pour la première et relance les équipes qui doivent encore verser leur dépôt dans la deuxième.",
-  "step2": "Décrocher des commandites",
-  "detail2": "Nous adaptons les invitations aux forfaits disponibles, de l’affichage sur place à la commandite d’une division. Votre équipe prend le relais dès qu’une entreprise locale veut en discuter.",
-  "audience": "Organisation de tournois de sport jeunesse",
-  "headline": "Remplissez vos divisions.",
-  "result": "Attirez plus de commanditaires.",
-  "intro": "Nous créons un système d’IA sur mesure qui vous appartient. Il recrute des équipes par division et relance les commanditaires du tournoi. Comblez les places libres sans multiplier les appels aux entraîneurs ni embaucher.",
-  "cta": "Réserver un appel découverte de 30 minutes",
-  "section": "Chaque division a sa date limite",
-  "question": "Quelle division a besoin d’équipes en premier?",
-  "next": "Apportez vos objectifs par division et vos dates de dépôt. Nous définirons la prochaine relance pour chaque division à compléter.",
-  "strategy": "Si vous avez vu notre vidéo personnalisée, apportez vos questions. Lors d’un deuxième appel, nous définirons la stratégie et la portée du projet.",
-  "events": "Tempo pour les événements"
+  "privacy":"Confidentialité",
+  "t1": "Cas d’usage",
+  "t2": "Fonctionnement",
+  "t3": "Étude de cas",
+  "t4": "ÉVÉNEMENTS",
+  "t5": "Réserver un appel",
+  "t6": "Organisation de tournois de sport jeunesse",
+  "t7": "Remplissez vos divisions. ",
+  "t8": "Attirez plus de commanditaires.",
+  "t9": "Nous créons un système d’IA sur mesure qui vous appartient. Il recrute des équipes par division et relance les commanditaires du tournoi. Comblez les places sans multiplier les appels ni embaucher.",
+  "t10": "Réserver un appel découverte de 30 minutes",
+  "t11": "En français ou en anglais",
+  "t12": "Aujourd’hui · Votre tournoi",
+  "t13": "● Exemple de tableau",
+  "t14": "Entraîneurs",
+  "t15": "Dépôts",
+  "t16": "Commanditaires",
+  "t17": "Demandes des équipes",
+  "t18": "Admissibilité U13",
+  "t19": "Réponse envoyée",
+  "t20": "Place U15",
+  "t21": "Envoyé",
+  "t22": "Attente U17",
+  "t23": "À vérifier",
+  "t24": "Inscriptions",
+  "t25": "Alignement",
+  "t26": "En cours",
+  "t27": "Dépôt",
+  "t28": "À payer",
+  "t29": "Équipe",
+  "t30": "Confirmé",
+  "t31": "Plus d’équipes",
+  "t32": "Ciblez les clubs qui correspondent à chaque division.",
+  "t33": "Moins de relances",
+  "t34": "Rappelez aux entraîneurs les dépôts manquants.",
+  "t35": "Plus de commandites",
+  "t36": "Proposez aux entreprises locales les espaces disponibles.",
+  "t37": "D’une annulation",
+  "t38": "à une division complète",
+  "t39": "Une équipe se désiste avant la publication de l’horaire. Voyez comment la prochaine équipe admissible peut prendre sa place.",
+  "t40": "Votre tournoi",
+  "t41": "Place libre en U15",
+  "t42": "Liste vérifiée",
+  "t43": "Invitation envoyée",
+  "t44": "Dépôt reçu",
+  "t45": "Division complète",
+  "t46": "Exemple",
+  "t47": "Une place se libère",
+  "t48": "Votre responsable confirme le désistement. Seule la division touchée rouvre.",
+  "t49": "Trouver un club admissible",
+  "t50": "L’âge et le calibre déterminent les équipes admissibles. Votre ordre de priorité détermine qui reçoit la première offre.",
+  "t51": "L’entraîneur reçoit une échéance",
+  "t52": "L’offre indique le lieu, la plage horaire des matchs et la durée de la réservation.",
+  "t53": "Le club confirme sa place",
+  "t54": "Le paiement confirme l’inscription. À l’expiration du délai, le club suivant peut être invité selon vos règles.",
+  "t55": "Les invitations cessent",
+  "t56": "L’entraîneur reçoit la date limite pour son alignement. Le responsable de l’horaire voit l’équipe confirmée.",
+  "t57": "Ce qui retarde vos inscriptions.",
+  "t58": "Avant et après",
+  "t59": "La situation",
+  "t60": "Aujourd’hui",
+  "t61": "Avec Tempo",
+  "t62": "Une division manque d’équipes.",
+  "t63": "Un envoi général atteint des clubs inadmissibles.",
+  "t64": "Seuls les clubs admissibles voient la place.",
+  "t65": "Un entraîneur demande le calibre.",
+  "t66": "Un bénévole transfère deux fois le courriel.",
+  "t67": "La coordination reçoit la question et le dossier du club.",
+  "t68": "Un dépôt tarde.",
+  "t69": "Une équipe reste inscrite sans confirmation.",
+  "t70": "Vous voyez l’échéance et la prochaine équipe admissible.",
+  "t71": "Un partenaire veut une affiche.",
+  "t72": "Deux personnes proposent le même espace.",
+  "t73": "Votre équipe vérifie les réservations avant de faire une offre.",
+  "t74": "L’horaire change.",
+  "t75": "Tous les entraîneurs vérifient les changements.",
+  "t76": "Les équipes touchées reçoivent les détails à jour.",
+  "t77": "Cas d’usage",
+  "t78": "Un tournoi.",
+  "t79": "Toutes les divisions.",
+  "t80": "Commencez par une division difficile à remplir ou un forfait de commandite encore disponible.",
+  "t81": "Réserver un appel",
+  "t82": "Recrutement",
+  "t83": "Invitez les clubs selon le calibre, la région et la distance.",
+  "t84": "Rappels",
+  "t85": "Récupérez le nom du club et la catégorie après un appel manqué.",
+  "t86": "Admissibilité",
+  "t87": "Transmettez les exceptions au responsable de la division.",
+  "t88": "Documents",
+  "t89": "Repérez les alignements manquants avant l’accueil.",
+  "t90": "Liste d’attente",
+  "t91": "Fixez un délai de réponse précis pour chaque club.",
+  "t92": "Commandites locales",
+  "t93": "Proposez de l’affichage, des prix ou une division à commanditer.",
+  "t94": "Équipes de retour",
+  "t95": "Réinvitez les entraîneurs dans la bonne catégorie.",
+  "t96": "Renouvellements",
+  "t97": "Suivez la prochaine date de décision pour chaque forfait.",
+  "t98": "Sur mesure",
+  "t99": "Tout votre tournoi au même endroit.",
+  "t100": "Repérez les places libres, les dépôts à recevoir et les offres de commandite à relancer aujourd’hui.",
+  "t101": "Vos outils",
+  "t102": "Clubs",
+  "t103": "Courriels",
+  "t104": "Paiements",
+  "t105": "Inscriptions",
+  "t106": "Tableaux",
+  "t107": "Commandites",
+  "t108": "Votre tableau de bord",
+  "t109": "Divisions ouvertes",
+  "t110": "Places réservées",
+  "t111": "Dépôts en retard",
+  "t112": "Clubs en attente",
+  "t113": "Offres de commandite",
+  "t114": "Votre équipe",
+  "t115": "Joindre le prochain club",
+  "t116": "Confirmer le tableau",
+  "t117": "Relancer les partenaires",
+  "t118": "Conserver",
+  "t119": "Gardez les outils que votre équipe utilise déjà.",
+  "t120": "Relier",
+  "t121": "Regroupez ces données au même endroit : divisions ouvertes et places réservées.",
+  "t122": "Gérer",
+  "t123": "Le système vous appartient. Vous contrôlez les messages, les délais et les approbations.",
+  "t124": "Étude de cas",
+  "t125": "Hausse de la fréquentation des événements",
+  "t126": "Inscriptions, relances et démarches auprès des studios pour une convention de danse de 3 jours, automatisées de bout en bout.",
+  "t127": "Leur a économisé 30 heures par semaine",
+  "t128": "Fréquentation des événements en hausse de 105 %",
+  "t129": "Inscriptions et relances automatisées",
+  "t130": "Bonnes questions.",
+  "t131": "Peut-on cibler une seule division?",
+  "t132": "Oui. Nous appliquons vos critères d’âge, de calibre et de région. Les autres divisions restent fermées.",
+  "t133": "Contactez-vous les joueurs?",
+  "t134": "Nous nous adressons aux adultes responsables des clubs et des équipes. Le recrutement ne nécessite pas la liste des joueurs.",
+  "t135": "Peut-on conserver notre logiciel?",
+  "t136": "Nous vérifions les données accessibles sur les inscriptions et les paiements avant de relier le tableau.",
+  "t137": "Qui fixe les tarifs de commandite?",
+  "t138": "Vous. Nous utilisons vos forfaits approuvés et transmettons les demandes spéciales à votre responsable.",
+  "t139": "Peut-on le réutiliser la saison prochaine?",
+  "t140": "Oui. Le système vous appartient. Modifiez les dates, les divisions et les critères du prochain tournoi.",
+  "t141": "Prochaine étape",
+  "t142": "Quelle division faut-il remplir en premier?",
+  "t143": "Apportez vos objectifs et vos dates de dépôt. Nous définirons la prochaine relance pour chaque division.",
+  "t144": "30 minutes, au téléphone ou en vidéo",
+  "t145": "Réserver un appel découverte de 30 minutes",
+  "t146": "Le calendrier s’ouvre dans un nouvel onglet.",
+  "t147": "Organisation de tournois de sport jeunesse"
 };
 </script>
 <script src="/site.js"></script>
 <script>
-// Keep the event funnel in English on first visit, then follow the site preference.
+const buttons = document.querySelectorAll('.lang button');
 Site.update = () => {
-  document.querySelectorAll('[data-lang]').forEach(button => {
-    button.setAttribute('aria-pressed', String(button.dataset.lang === Site.lang));
-  });
-  document.querySelector('meta[name="description"]').content = document.querySelector('[data-i18n="intro"]').textContent;
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === Site.lang)));
+  document.querySelector('meta[name="description"]').content = document.querySelector('.hero-text .sub').textContent;
 };
 let language = 'en';
 try { if (localStorage.getItem('tempo-lang') === 'fr') language = 'fr'; } catch {}
 document.querySelector('[data-lang="' + language + '"]').click();
+const items = document.querySelectorAll('.acc-item');
+const steps = document.querySelectorAll('.sc-step');
+items.forEach((item, index) => item.addEventListener('click', () => {
+  items.forEach((b, i) => {
+    b.classList.toggle('open', i === index);
+    b.setAttribute('aria-expanded', String(i === index));
+  });
+  steps.forEach((s, i) => {
+    s.classList.toggle('done', i < index);
+    s.classList.toggle('now', i === index);
+  });
+}));
 </script>
 </body>
 </html>

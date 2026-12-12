@@ -1,0 +1,19 @@
+/* Shared VISION card. Scoped for the home, organizer, trades and workshop themes. */
+section.tempo-case{background:#0a0b0f;color:#f4f5f7;padding:80px 0;font-family:Inter,-apple-system,"Segoe UI",sans-serif;text-align:left}
+.tempo-case .vc-inner{max-width:1240px;padding:0 24px;margin:auto}
+.tempo-case .vc-label{width:fit-content;margin:0 auto 28px;padding:4px 11px;border:1px solid #ffffff24;border-radius:999px;font-size:12px;color:#d6d9df;line-height:1.5}
+.tempo-case .vc-card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:28px;overflow:hidden;background:#14161c;border:1px solid #ffffff14}
+.tempo-case .vc-art{position:relative;min-height:420px;background:radial-gradient(120% 90% at 85% 10%,rgba(31,94,255,.55),transparent 60%),linear-gradient(160deg,#1d1d1f,#0b1640);display:grid;place-items:center;padding:48px}
+.tempo-case .vc-mark{width:82%;max-width:420px;height:auto;filter:brightness(0) invert(1);opacity:.95}
+.tempo-case .vc-number{position:absolute;left:24px;bottom:24px;max-width:calc(100% - 48px);background:#0a0a0c99;border:1px solid #ffffff24;backdrop-filter:blur(18px);border-radius:18px;padding:18px 20px 16px;font-size:13px;color:#d6d9df}
+.tempo-case .vc-number b{display:block;color:#fff;font-size:56px;font-weight:700;line-height:1;letter-spacing:-.04em;margin-bottom:8px}
+.tempo-case .vc-copy{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:48px 44px}
+.tempo-case .vc-logo{width:44px;height:44px;border-radius:10px;background:#0e0e10;border:1px solid #ffffff24;display:grid;place-items:center;padding:7px}
+.tempo-case .vc-logo img{width:100%;height:auto;filter:brightness(0) invert(1)}
+.tempo-case .vc-copy h2{margin:0;font-size:clamp(26px,3vw,34px);letter-spacing:-.025em;line-height:1.15;color:#f4f5f7;font-weight:600}
+.tempo-case .vc-copy p{margin:0;font:italic 21px/1.4 "Instrument Serif",Georgia,serif;color:#ffffffbf}
+.tempo-case .vc-copy ul{padding:0;list-style:none;display:grid;gap:11px;margin:4px 0 0}
+.tempo-case .vc-copy li{display:flex;align-items:flex-start;gap:10px;color:#ffffffe6;font-size:15.5px;line-height:1.45}
+.tempo-case .vc-copy svg{width:18px;height:18px;flex:none;margin-top:3px;fill:none;stroke:#3ecf8e;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+html:lang(fr) .tempo-case .vc-en,html:not(:lang(fr)) .tempo-case .vc-fr{display:none}
+@media(max-width:760px){section.tempo-case{padding:48px 0}.tempo-case .vc-inner{padding:0 16px}.tempo-case .vc-card{grid-template-columns:minmax(0,1fr);border-radius:22px}.tempo-case .vc-art{min-height:280px;padding:48px 28px 110px}.tempo-case .vc-number{left:16px;bottom:16px;padding:16px 18px 14px;max-width:calc(100% - 32px)}.tempo-case .vc-number b{font-size:44px}.tempo-case .vc-copy{padding:32px 24px}}
