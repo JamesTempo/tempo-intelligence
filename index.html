@@ -10,11 +10,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/home.css?v=2">
+<link rel="stylesheet" href="/home.css?v=3">
 <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/vision-case.css">
 </head>
 <body>
 
@@ -31,7 +30,7 @@
       <a data-i18n="nav.uses" href="#uses">Use cases</a>
       <a data-i18n="nav.case" href="#vision">Case study</a>
       <a href="#faq">FAQ</a>
-      <a data-i18n="nav.workshop" href="/workshop/">AI Workshop</a>
+      <a data-i18n="nav.events" href="/events/">EVENTS</a>
     </div>
     <div class="lang" role="group" aria-label="Language"><button data-lang="en" class="on">EN</button><i></i><button data-lang="fr">FR</button></div>
     <a class="btn btn-sm" data-i18n="nav.cta" href="#book">Book a free call</a>
@@ -122,27 +121,24 @@
   </div>
 </section>
 
-<section id="vision" class="tempo-case">
-  <div class="vc-inner">
-    <div class="vc-label"><span class="vc-en">Case study</span><span class="vc-fr">Étude de cas</span></div>
-    <article class="vc-card">
-      <div class="vc-art">
-        <img class="vc-mark" src="/assets/vision-logo.png" width="1104" height="196" alt="">
-        <div class="vc-number"><b>2,000+</b><span class="vc-en">Registered for January 2027</span><span class="vc-fr">Inscriptions pour janvier 2027</span></div>
+<section id="vision">
+  <div class="wrap">
+    <div class="center-head"><span class="cap" data-i18n="vs.eyebrow">Case study</span></div>
+    <article class="vcase reveal">
+      <div class="vcase-vis">
+        <img class="vcase-wordmark" src="/assets/vision-logo.png" alt="">
+        <div class="vcase-metric"><b>105%</b><span data-i18n="vs.ml">Increase in event attendance</span></div>
       </div>
-      <div class="vc-copy">
-        <div class="vc-logo"><img src="/assets/vision-logo.png" alt=""></div>
-        <h2>VISION Dance</h2>
-        <p lang="en">about 500 attendees in 2025, 2,000+ registered for January 2027, no team</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="vc-en">Studio outreach</span><span class="vc-fr">Prise de contact avec les studios</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="vc-en">Group registration</span><span class="vc-fr">Inscriptions de groupe</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="vc-en">Follow-up with directors</span><span class="vc-fr">Suivi auprès des directions de studios</span></li>
-        </ul>
+      <div class="vcase-body">
+        <div class="vcase-logo"><img src="/assets/vision-logo.png" alt="VISION logo"></div>
+        <h2 class="vcase-title">VISION Dance</h2>
+        <p class="vcase-quote" data-i18n="vs.quote">Registration, follow-ups and studio outreach for a 3-day dance convention, automated end to end.</p>
+        <ul class="vcase-list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="vs.b1">Saved them 30 hours a week</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="vs.b2">Event attendance up 105%</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="vs.b3">Registration and follow-ups automated</span></li></ul>
       </div>
     </article>
   </div>
 </section>
+
 
 <section id="faq">
   <div class="wrap faq-wrap">
@@ -169,6 +165,7 @@
   <div class="wrap">
     <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
     <span data-i18n="ft.1">AI automation for businesses</span>
+    <a href="/privacy/" data-i18n="privacy">Privacy policy</a>
     <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>
     <span>© <span class="yr"></span> Tempo Labs</span>
   </div>
@@ -176,6 +173,7 @@
 
 <script>
 window.FR = {
+  "privacy":"Confidentialité",
   "nav.uses":"Cas d’utilisation",
   "nav.cta":"Réserver un appel gratuit",
   "hero.eyebrow":"Automatisation IA pour les entreprises",
@@ -272,8 +270,14 @@ window.FR = {
   "db.k2":"Ceux qui ne se parlent pas sont connectés.",
   "db.k3h":"Couper",
   "db.k3":"Ceux que vous payez en double peuvent partir.",
+  "vs.eyebrow":"Étude de cas",
+  "vs.ml":"Hausse de la fréquentation des événements",
+  "vs.quote":"Inscriptions, relances et démarches auprès des studios pour une convention de danse de 3 jours, automatisées de bout en bout.",
+  "vs.b1":"Leur a économisé 30 heures par semaine",
+  "vs.b2":"Fréquentation des événements en hausse de 105 %",
+  "vs.b3":"Inscriptions et relances automatisées",
   "nav.case":"Étude de cas",
-  "nav.workshop":"Atelier IA",
+  "nav.events":"ÉVÉNEMENTS",
   "hero.pill":"Automatisation IA pour les entreprises",
   "app.title":"Aujourd’hui · votre entreprise d’un coup d’œil",
   "app.tag":"Tableau de bord exemple",

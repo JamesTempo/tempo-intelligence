@@ -1,88 +1,258 @@
 <!doctype html>
-<html lang="en" data-title-fr="Compétitions et conventions de danse et de cheerleading | Tempo Labs">
+<html lang="en" data-title-fr="Attirez plus de studios, de danseurs et de commanditaires. | Tempo Labs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dance and cheer competitions and conventions | Tempo Labs</title>
+<title>Bring in more studios, dancers and sponsors. | Tempo Labs</title>
 <meta name="description" content="We build a custom AI system you own. It invites studios and cheer programs to the right tour stop, follows up on dancer registrations and helps you renew sponsors each season.">
+<meta name="theme-color" content="#0a0b0f">
 <link rel="canonical" href="https://tempolabs.ca/dance/">
+<meta property="og:title" content="Bring in more studios, dancers and sponsors. | Tempo Labs">
+<meta property="og:description" content="We build a custom AI system you own. It invites studios and cheer programs to the right tour stop, follows up on dancer registrations and helps you renew sponsors each season.">
+<meta property="og:url" content="https://tempolabs.ca/dance/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/home.css?v=2">
-<link rel="stylesheet" href="/events/events.css?v=4">
-<link rel="stylesheet" href="/organizers.css">
+<link rel="stylesheet" href="/home.css?v=3">
+<style>
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.hero h1,.sec-head h2,.book h2{text-wrap:balance;overflow-wrap:anywhere}
+.app-top{flex-wrap:wrap}.row .r{white-space:normal;text-align:right}.row>span,.panel,.dash-card,.book-card{min-width:0}
+.term{position:relative;inset:auto;margin:36px}.scene{height:auto}
+@media(max-width:860px){.term{margin:16px}}
+@media(max-width:540px){nav{gap:10px}.hero-text{padding-top:28px}.hero h1{font-size:clamp(34px,9vw,42px)}.app{padding:12px}.panel{padding:12px}.book{padding:26px 16px}.book-card{padding:24px 14px}.btn-lg{font-size:14px;padding:14px 16px}.wrap{overflow-wrap:anywhere}.vcase-metric{min-width:auto;max-width:calc(100% - 32px)}.vcase-vis{padding-bottom:130px}.vcase-metric b{font-size:40px}.vcase-body{padding:28px 20px}}
+@media(max-width:360px){nav .logo{font-size:16px}.nav-links{display:none}.row{flex-wrap:wrap}.app-top{font-size:13px}}
+@media print{section{padding:40px 0}.use,.book,.app,.vcase,.cmp-row,details,.flow,.dash-card{break-inside:avoid}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
 </head>
 <body>
-<header class="hero">
-  <svg class="hero-mtn" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true">
-    <defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d6679"/><stop offset="1" stop-color="#2a303c"/></linearGradient>
-    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4756"/><stop offset="1" stop-color="#171a21"/></linearGradient></defs>
-    <path d="M0 330 C120 280 210 240 330 270 S540 190 660 230 S880 310 1010 240 S1260 180 1440 260 V640 H0Z" fill="url(#m1)" opacity=".75"/>
-    <path d="M0 420 C160 350 300 370 420 340 S650 420 800 370 S1050 300 1200 350 S1360 380 1440 360 V640 H0Z" fill="url(#m2)"/>
+<header class="hero" id="top"><svg class="hero-mtn" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d6679"></stop><stop offset="1" stop-color="#2a303c"></stop></linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4756"></stop><stop offset="1" stop-color="#171a21"></stop></linearGradient></defs>
+    <path d="M0 330 C120 280 210 240 330 270 S540 190 660 230 S880 310 1010 240 S1260 180 1440 260 V640 H0Z" fill="url(#m1)" opacity=".75"></path>
+    <path d="M0 420 C160 350 300 370 420 340 S650 420 800 370 S1050 300 1200 350 S1360 380 1440 360 V640 H0Z" fill="url(#m2)"></path>
   </svg>
-  <nav class="wrap">
-    <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
-    <div class="lang" role="group" aria-label="EN / FR"><button type="button" data-lang="en" class="on" lang="en">EN</button><i></i><button type="button" data-lang="fr" lang="fr">FR</button></div>
-  </nav>
-  <div class="wrap hero-text">
-    <span class="pill"><span data-i18n="audience">Dance and cheer competitions and conventions</span></span>
-    <h1><span data-i18n="headline">Bring in more studios,</span> <span class="serif"><span data-i18n="result">dancers and sponsors.</span></span></h1>
-    <p class="sub"><span data-i18n="intro">We build a custom AI system you own. It invites studios and cheer programs to the right tour stop, follows up on dancer registrations and helps you renew sponsors each season.</span></p>
-    <a class="btn btn-lg" data-calendly href="https://cal.com/james-elalouf-jhoqaf/discovery"><span data-i18n="cta">Book a 30-minute Discovery Call</span></a>
-  </div>
-</header>
-<main>
-<section class="lane"><div class="wrap">
-<h2 data-i18n="section">From the first invitation to next season</h2>
-<div class="uses">
-<article class="use"><b>01</b><h3 data-i18n="step0">Reach studio directors</h3><p data-i18n="detail0">We match studios and cheer programs to your dates, locations and divisions. Each director gets the details for the stop that fits their group.</p></article>
-<article class="use"><b>02</b><h3 data-i18n="step1">Finish group registrations</h3><p data-i18n="detail1">A director reserves a spot but the roster is missing. Your system sends the next step before the deadline and stops reminders when the roster arrives.</p></article>
-<article class="use"><b>03</b><h3 data-i18n="step2">Rebook studios and sponsors</h3><p data-i18n="detail2">We build separate follow-ups for returning studios, new sponsors and renewals. Past partners get their package before you offer it to someone else.</p></article>
-</div></div></section>
-<aside class="record"><div class="wrap"><strong>VISION</strong><span lang="en">about 500 attendees in 2025, 2,000+ registered for January 2027, no team</span></div></aside>
-<section class="lane-end"><div class="wrap">
-<h2 data-i18n="question">Which tour stops still have room?</h2>
-<p data-i18n="next">Bring your dates and registration deadlines. We’ll map where directors drop off and when to follow up.</p>
-<a class="btn btn-lg" data-calendly href="https://cal.com/james-elalouf-jhoqaf/discovery"><span data-i18n="cta">Book a 30-minute Discovery Call</span></a>
-<p data-i18n="strategy">If you’ve seen our custom video, bring your questions. On a second call, we’ll outline a strategy and the scope of your build.</p>
-</div></section>
-</main>
-<footer><div class="wrap">
-  <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"/><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"/><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"/></svg>Tempo <span>Labs</span></a>
-  <a href="/events/"><span data-i18n="events">Tempo for Events</span></a>
-  <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a>
-</div></footer>
+ <nav class="wrap"><a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"></rect><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"></rect><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"></path></svg>Tempo <span>Labs</span></a><div class="nav-links"><a href="#uses" data-i18n="t1">Use cases</a><a href="#flow" data-i18n="t2">How it works</a><a href="#vision" data-i18n="t3">Case study</a><a href="#faq">FAQ</a><a href="/events/" data-i18n="t4">EVENTS</a></div>
+ <div class="lang" role="group" aria-label="EN / FR"><button data-lang="en" type="button">EN</button><i></i><button data-lang="fr" type="button">FR</button></div><a href="#book" class="btn btn-sm" data-i18n="t5">Book a call</a></nav>
+ <div class="wrap hero-text"><a class="pill" href="#uses" data-i18n="t6">Dance and cheer competitions and conventions</a><h1><span data-i18n="t7">Bring in more studios, </span><span class="serif" data-i18n="t8">dancers and sponsors.</span></h1><p class="sub" data-i18n="t9">We build a custom AI system you own. It invites studios and cheer programs to the right tour stop, follows up on dancer registrations and helps you renew sponsors each season.</p><a data-calendly class="btn btn-lg" target="_blank" rel="noopener" href="https://cal.com/james-elalouf-jhoqaf/discovery" data-i18n="t10">Book a 30-minute Discovery Call</a><p class="fine" data-i18n="t11">In English or French</p></div>
+ <div class="wrap"><div class="app"><div class="app-top"><span data-i18n="t12">Today · Your tour</span><span class="tag" data-i18n="t13">● Example dashboard</span></div>
+ <div class="tabs"><span class="done" data-i18n="t14">Studio directors</span><span class="done" data-i18n="t15">Group entries</span><span class="on" data-i18n="t16">Rosters</span><span class="" data-i18n="t17">Deposits</span><span class="" data-i18n="t18">Sponsors</span></div><div class="cols"><div class="panel"><div class="ph" data-i18n="t19">Director replies</div><div class="row"><span class="ic ic-b">↗</span><span data-i18n="t20">Montréal dates</span><span class="r ok" data-i18n="t21">Replied</span></div><div class="row"><span class="ic ic-o">@</span><span data-i18n="t22">Cheer divisions</span><span class="r ok" data-i18n="t23">Sent</span></div><div class="row"><span class="ic ic-g">✓</span><span data-i18n="t24">Workshop levels</span><span class="r wait" data-i18n="t25">In review</span></div></div><div class="panel"><div class="ph" data-i18n="t26">Group entries</div><div class="row"><span data-i18n="t27">Dancer list</span><span class="r wait" data-i18n="t28">In progress</span></div><div class="row"><span data-i18n="t29">Studio deposit</span><span class="r wait" data-i18n="t30">Due</span></div><div class="row"><span data-i18n="t31">Group pass</span><span class="r ok" data-i18n="t32">Confirmed</span></div></div></div></div><div class="pillars"><div><h3 data-i18n="t33">More studios</h3><p data-i18n="t34">Invite directors to the stops their groups can attend.</p></div><div><h3 data-i18n="t35">More dancers</h3><p data-i18n="t36">Catch incomplete lists before registration closes.</p></div><div><h3 data-i18n="t37">More renewals</h3><p data-i18n="t38">Give returning sponsors first choice of their package.</p></div></div></div></header><main>
+<section id="flow"><div class="wrap"><div class="sec-head"><h2><span data-i18n="t39">From a studio inquiry</span><br><span data-i18n="t40">to a confirmed group</span></h2><p data-i18n="t41">Follow a director who wants to bring a group to Montréal but doesn’t have a final dancer count yet.</p></div><div class="flow"><div class="scene"><svg viewBox="0 0 700 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C90 80 160 60 250 90 S420 40 520 80 S640 110 700 90 V260 H0Z" fill="#7f9ab3" opacity=".7"></path><path d="M0 170 C110 130 220 150 320 130 S520 180 700 150 V260 H0Z" fill="#5a7690"></path></svg><div class="term"><div class="term-h"><b>⟲ tempo</b><span data-i18n="t42">Your tour</span><span class="live"></span></div>
+<div class="sc-step now" data-step="0"><i></i><span data-i18n="t43">Montréal inquiry</span></div>
+<div class="sc-step " data-step="1"><i></i><span data-i18n="t44">Group entry started</span></div>
+<div class="sc-step " data-step="2"><i></i><span data-i18n="t45">Missing roster flagged</span></div>
+<div class="sc-step " data-step="3"><i></i><span data-i18n="t46">Deposit matched</span></div>
+<div class="sc-step " data-step="4"><i></i><span data-i18n="t47">Group confirmed</span></div><span class="sc-ex" data-i18n="t48">Example</span></div></div><div class="acc">
+<button class="acc-item open" data-step="0" aria-expanded="true"><span class="acc-h"><span data-i18n="t49">A director asks about space</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t50">The reply includes available levels, group rates and the deadline for the Montréal stop.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="1" aria-expanded="false"><span class="acc-h"><span data-i18n="t51">The studio starts an entry</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t52">The group contact and selected weekend stay together, even if the director replies from another email thread.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="2" aria-expanded="false"><span class="acc-h"><span data-i18n="t53">The dancer list is still open</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t54">The director gets a link back to the unfinished list. Studios that are already done skip the reminder.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="3" aria-expanded="false"><span class="acc-h"><span data-i18n="t55">The deposit comes in</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t56">The payment is matched to the group. A mismatch goes to your registration desk for review.</span><span class="acc-prog"><b></b></span></button>
+<button class="acc-item " data-step="4" aria-expanded="false"><span class="acc-h"><span data-i18n="t57">The studio gets its confirmation</span><i aria-hidden="true"></i></span><span class="acc-b" data-i18n="t58">The director receives check-in instructions. Your team sees the final count for each room.</span><span class="acc-prog"><b></b></span></button></div></div></div></section>
+<section id="compare"><div class="wrap"><div class="sec-head"><h2 data-i18n="t59">Where studios drop out.</h2><span class="kicker" data-i18n="t60">Before and after</span></div><div class="cmp">
+<div class="cmp-row cmp-head"><div data-i18n="t61">The moment</div><div data-i18n="t62">Today</div><div data-i18n="t63">With Tempo</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t64">A tour date opens.</div><div class="cmp-t" data-i18n="t65">Every director gets the entire calendar.</div><div class="cmp-w" data-i18n="t66">Studios see the stops that fit their location and levels.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t67">A director reserves space.</div><div class="cmp-t" data-i18n="t68">A tentative count looks like a confirmed group.</div><div class="cmp-w" data-i18n="t69">You see holds and completed entries separately.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t70">A roster changes.</div><div class="cmp-t" data-i18n="t71">An older spreadsheet goes to check-in.</div><div class="cmp-w" data-i18n="t72">The latest approved list is ready at the desk.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t73">A sponsor asks about visibility.</div><div class="cmp-t" data-i18n="t74">The proposal sits in a sent folder.</div><div class="cmp-w" data-i18n="t75">The next follow-up refers to the stage or room they asked about.</div></div>
+<div class="cmp-row"><div class="cmp-m" data-i18n="t76">The season ends.</div><div class="cmp-t" data-i18n="t77">You rebuild the contact list next year.</div><div class="cmp-w" data-i18n="t78">Returning studios get the next dates when booking opens.</div></div></div></div></section>
+<section id="uses"><div class="wrap"><div class="sec-head"><div><span class="cap" data-i18n="t79">Use cases</span><h2><span data-i18n="t80">One system.</span><br><span data-i18n="t81">Every stop on your tour.</span></h2></div><div class="sec-r"><p data-i18n="t82">Start with the part of your weekend that needs the most follow-up.</p><a href="#book" class="btn btn-sm" data-i18n="t83">Book a call</a></div></div><div class="uses">
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg><h3 data-i18n="t84">Studio outreach</h3><p data-i18n="t85">Reach directors by city, dance style and age group.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg><h3 data-i18n="t86">Director callbacks</h3><p data-i18n="t87">Turn a missed call into a request for dates, rates or space.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 10h8M8 13h5"></path></svg><h3 data-i18n="t88">Cheer eligibility</h3><p data-i18n="t89">Route questions about divisions and crossovers to the right person.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4M10 12h5M10 16h5"></path></svg><h3 data-i18n="t90">Roster checks</h3><p data-i18n="t91">Flag missing names and incomplete entries before check-in.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg><h3 data-i18n="t92">Class capacity</h3><p data-i18n="t93">Stop offering a room when it reaches your limit.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg><h3 data-i18n="t94">Sponsor outreach</h3><p data-i18n="t95">Match partners to available stages, booths and scholarships.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 5V5L7 10z"></path><path d="M18 9a4 4 0 0 1 0 6"></path></svg><h3 data-i18n="t96">Studio rebooking</h3><p data-i18n="t97">Invite past groups back for the next edition in their region.</p></div>
+<div class="use"><svg class="use-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"></path></svg><h3 data-i18n="t98">Sponsor renewals</h3><p data-i18n="t99">Follow up before last season’s placement goes back on sale.</p></div></div></div></section>
+<section id="dashboard"><div class="wrap"><div class="center-head"><span class="cap" data-i18n="t100">Custom build</span><h2 data-i18n="t101">One view of every tour stop.</h2><p data-i18n="t102">Which rooms still have space? Which directors need a call? See the answers alongside deposits and sponsor agreements.</p></div><div class="dash"><div class="dash-col"><h4 data-i18n="t103">Your tools</h4><div class="chips"><span data-i18n="t104">Studio inbox</span><span data-i18n="t105">Tour dates</span><span data-i18n="t106">Payments</span><span data-i18n="t107">Registration</span><span data-i18n="t108">Room lists</span><span data-i18n="t109">Sponsor files</span></div></div><div class="dash-arrow">→</div><div class="dash-card"><h4 data-i18n="t110">Your dashboard</h4><div class="dash-row"><i></i><span data-i18n="t111">Director replies</span></div><div class="dash-row"><i></i><span data-i18n="t112">Groups on hold</span></div><div class="dash-row"><i></i><span data-i18n="t113">Incomplete rosters</span></div><div class="dash-row"><i></i><span data-i18n="t114">Room capacity</span></div><div class="dash-row"><i></i><span data-i18n="t115">Sponsor renewals</span></div></div><div class="dash-arrow">→</div><div class="dash-col"><h4 data-i18n="t116">Your team</h4><ul class="team"><li data-i18n="t117">Prioritize studio calls</li><li data-i18n="t118">Check counts by level</li><li data-i18n="t119">Prepare the welcome desk</li></ul></div></div><div class="audit"><div><b data-i18n="t120">Keep</b><p data-i18n="t121">Keep the tools you use for registration and payments.</p></div><div><b data-i18n="t122">Connect</b><p data-i18n="t123">Bring director replies and groups on hold into one view.</p></div><div><b data-i18n="t124">Own</b><p data-i18n="t125">You own the system and control the messages, timing and approvals.</p></div></div></div></section>
+<section id="vision"><div class="wrap"><div class="center-head"><span class="cap" data-i18n="t126">Case study</span></div>
+<article class="vcase"><div class="vcase-vis"><img class="vcase-wordmark" src="/assets/vision-logo.png" alt=""><div class="vcase-metric"><b>105%</b><span data-i18n="t127">Increase in event attendance</span></div></div><div class="vcase-body"><div class="vcase-logo"><img src="/assets/vision-logo.png" alt=""></div><h2 class="vcase-title">VISION Dance</h2><p class="vcase-quote" data-i18n="t128">Registration, follow-ups and studio outreach for a 3-day dance convention, automated end to end.</p><ul class="vcase-list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="t129">Saved them 30 hours a week</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="t130">Event attendance up 105%</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="t131">Registration and follow-ups automated</span></li></ul></div></article></div></section>
+<section id="faq"><div class="wrap faq-wrap"><div class="faq-head"><span class="cap">FAQ</span><h2 data-i18n="t132">Good questions.</h2></div><div class="faq">
+<details><summary><span data-i18n="t133">Can we keep our registration platform?</span></summary><p data-i18n="t134">We check how your platform shares group entries and payments. If it only exports files, we design the follow-up around that schedule.</p></details>
+<details><summary><span data-i18n="t135">Who gets the reminders?</span></summary><p data-i18n="t136">We use the studio director or designated coach as the main contact. You choose which exceptions go to your staff.</p></details>
+<details><summary><span data-i18n="t137">Can competitions and conventions share one system?</span></summary><p data-i18n="t138">Yes. We separate routine entries from class passes so a studio can finish one without getting reminders for the other.</p></details>
+<details><summary><span data-i18n="t139">How do sponsor renewals work?</span></summary><p data-i18n="t140">We track the prior package and renewal date. Your team approves changes to benefits or pricing before an offer goes out.</p></details>
+<details><summary><span data-i18n="t141">Who owns the system after the tour?</span></summary><p data-i18n="t142">You do. We build around your registration rules so you can reuse the setup when dates and cities change.</p></details></div></div></section>
+<section id="book"><div class="wrap"><div class="book"><div><span class="kicker" data-i18n="t143">Next step</span><h2 data-i18n="t144">Which tour stops still have room?</h2><p class="sub" data-i18n="t145">Bring your dates and registration deadlines. We’ll map where directors drop off and when to follow up.</p></div><div class="book-card"><svg class="book-ic" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"></rect><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path><circle cx="12" cy="15.5" r="1.6" fill="currentColor"></circle></svg><h3 data-i18n="t146">30 minutes, phone or video</h3><a data-calendly class="btn btn-lg" target="_blank" rel="noopener" href="https://cal.com/james-elalouf-jhoqaf/discovery" data-i18n="t147">Book a 30-minute Discovery Call</a><p class="fine" data-i18n="t148">Opens our booking calendar in a new tab.</p></div></div></div></section></main>
+<footer><div class="wrap"><a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="256" fill="#1f5eff"></rect><rect x="224" y="224" width="160" height="160" rx="24" fill="#fff"></rect><path d="M432 224H800V384H592V576A62 62 0 0 0 654 638H800V800H654A222 222 0 0 1 432 578Z" fill="#fff"></path></svg>Tempo <span>Labs</span></a><span data-i18n="t149">Dance and cheer competitions and conventions</span><a href="/privacy/" data-i18n="privacy">Privacy policy</a>
+    <a href="mailto:james@tempolabs.ca">james@tempolabs.ca</a><span>© 2026 Tempo Labs</span></div></footer>
 <script>
 window.FR = {
-  "step0": "Joindre les directions de studios",
-  "detail0": "Nous ciblons les studios et les clubs selon vos dates, vos villes et vos divisions. Chaque direction reçoit les détails de l’événement qui convient à son groupe.",
-  "step1": "Finaliser les inscriptions de groupe",
-  "detail1": "Un studio réserve sa place sans envoyer sa liste de participants. Votre système lui rappelle la prochaine étape avant la date limite et cesse les rappels dès la réception de la liste.",
-  "step2": "Fidéliser les studios et les commanditaires",
-  "detail2": "Nous préparons des suivis distincts pour les studios de retour, les nouveaux commanditaires et les renouvellements. Vos partenaires actuels ont la priorité sur leur forfait.",
-  "audience": "Compétitions et conventions de danse et de cheerleading",
-  "headline": "Attirez plus de studios,",
-  "result": "de danseurs et de commanditaires.",
-  "intro": "Nous créons un système d’IA sur mesure qui vous appartient. Il invite les studios et les clubs de cheerleading au bon arrêt de votre tournée, fait le suivi des inscriptions et vous aide à renouveler les commandites chaque saison.",
-  "cta": "Réserver un appel découverte de 30 minutes",
-  "section": "De la première invitation à la saison suivante",
-  "question": "À quels arrêts de votre tournée reste-t-il des places?",
-  "next": "Apportez vos dates et vos échéances. Nous repérerons où les inscriptions bloquent et quand relancer les studios.",
-  "strategy": "Si vous avez vu notre vidéo personnalisée, apportez vos questions. Lors d’un deuxième appel, nous définirons la stratégie et la portée du projet.",
-  "events": "Tempo pour les événements"
+  "privacy":"Confidentialité",
+  "t1": "Cas d’usage",
+  "t2": "Fonctionnement",
+  "t3": "Étude de cas",
+  "t4": "ÉVÉNEMENTS",
+  "t5": "Réserver un appel",
+  "t6": "Compétitions et conventions de danse et de cheerleading",
+  "t7": "Attirez plus de studios, ",
+  "t8": "de danseurs et de commanditaires.",
+  "t9": "Nous créons un système d’IA sur mesure qui vous appartient. Il invite les studios et les clubs de cheerleading au bon arrêt de votre tournée, assure le suivi des inscriptions et facilite le renouvellement des commandites.",
+  "t10": "Réserver un appel découverte de 30 minutes",
+  "t11": "En français ou en anglais",
+  "t12": "Aujourd’hui · Votre tournée",
+  "t13": "● Exemple de tableau",
+  "t14": "Directions de studios",
+  "t15": "Groupes",
+  "t16": "Listes",
+  "t17": "Dépôts",
+  "t18": "Commanditaires",
+  "t19": "Réponses des studios",
+  "t20": "Dates à Montréal",
+  "t21": "Réponse envoyée",
+  "t22": "Divisions de cheer",
+  "t23": "Envoyé",
+  "t24": "Niveaux des cours",
+  "t25": "À vérifier",
+  "t26": "Inscriptions",
+  "t27": "Liste des danseurs",
+  "t28": "En cours",
+  "t29": "Dépôt du studio",
+  "t30": "À payer",
+  "t31": "Passe de groupe",
+  "t32": "Confirmé",
+  "t33": "Plus de studios",
+  "t34": "Invitez les studios aux dates qui leur conviennent.",
+  "t35": "Plus de danseurs",
+  "t36": "Repérez les listes incomplètes avant la date limite.",
+  "t37": "Plus de renouvellements",
+  "t38": "Offrez la priorité à vos commanditaires actuels.",
+  "t39": "Du premier courriel",
+  "t40": "au groupe confirmé",
+  "t41": "Suivez le parcours d’une directrice qui veut venir à Montréal sans encore connaître son nombre de danseurs.",
+  "t42": "Votre tournée",
+  "t43": "Demande pour Montréal",
+  "t44": "Inscription commencée",
+  "t45": "Liste manquante",
+  "t46": "Dépôt associé",
+  "t47": "Groupe confirmé",
+  "t48": "Exemple",
+  "t49": "Une directrice vérifie les places",
+  "t50": "La réponse précise les niveaux offerts, les tarifs de groupe et la date limite à Montréal.",
+  "t51": "Le studio ouvre son dossier",
+  "t52": "Les coordonnées et la fin de semaine choisie restent liées, même si la directrice répond dans un autre courriel.",
+  "t53": "Il manque la liste des danseurs",
+  "t54": "La directrice reçoit un lien vers sa liste. Les studios qui ont terminé ne reçoivent aucun rappel.",
+  "t55": "Le studio verse son dépôt",
+  "t56": "Le paiement est associé au groupe. Votre équipe vérifie les écarts.",
+  "t57": "Le studio reçoit sa confirmation",
+  "t58": "La directrice reçoit les consignes d’accueil. Votre équipe voit les effectifs par salle.",
+  "t59": "Où les studios décrochent.",
+  "t60": "Avant et après",
+  "t61": "La situation",
+  "t62": "Aujourd’hui",
+  "t63": "Avec Tempo",
+  "t64": "Une date s’ajoute à la tournée.",
+  "t65": "Tous les studios reçoivent le calendrier complet.",
+  "t66": "Chaque studio voit les dates qui correspondent à sa région et à ses niveaux.",
+  "t67": "Un studio réserve des places.",
+  "t68": "Un nombre provisoire semble définitif.",
+  "t69": "Vous distinguez les réservations des inscriptions confirmées.",
+  "t70": "Une liste change.",
+  "t71": "Une ancienne version se retrouve à l’accueil.",
+  "t72": "La dernière version approuvée est prête au comptoir.",
+  "t73": "Un commanditaire demande de la visibilité.",
+  "t74": "L’offre reste dans les courriels envoyés.",
+  "t75": "La relance porte sur la scène ou la salle qui l’intéresse.",
+  "t76": "La saison se termine.",
+  "t77": "La liste de contacts est à refaire.",
+  "t78": "Les studios de retour reçoivent les dates dès l’ouverture des inscriptions.",
+  "t79": "Cas d’usage",
+  "t80": "Un système.",
+  "t81": "Toute votre tournée.",
+  "t82": "Commencez par le volet de la fin de semaine qui exige le plus de suivis.",
+  "t83": "Réserver un appel",
+  "t84": "Invitation des studios",
+  "t85": "Ciblez les directions selon la ville, le style et l’âge des groupes.",
+  "t86": "Rappels aux studios",
+  "t87": "Clarifiez si l’appel manqué concernait les dates, les tarifs ou les places.",
+  "t88": "Admissibilité au cheer",
+  "t89": "Acheminez les questions de division et de double participation au bon responsable.",
+  "t90": "Listes de danseurs",
+  "t91": "Repérez les noms manquants et les inscriptions incomplètes avant l’accueil.",
+  "t92": "Capacité des salles",
+  "t93": "Fermez les inscriptions dès que votre limite est atteinte.",
+  "t94": "Commandites",
+  "t95": "Proposez les scènes, kiosques et bourses encore disponibles.",
+  "t96": "Retour des studios",
+  "t97": "Invitez les anciens groupes à la prochaine édition dans leur région.",
+  "t98": "Renouvellements",
+  "t99": "Relancez chaque partenaire avant de remettre son emplacement en vente.",
+  "t100": "Sur mesure",
+  "t101": "Toute la tournée en un coup d’œil.",
+  "t102": "Quelles salles ont encore des places? Quels studios attendent un appel? Consultez ces réponses avec les dépôts et les ententes de commandite.",
+  "t103": "Vos outils",
+  "t104": "Courriels",
+  "t105": "Dates de tournée",
+  "t106": "Paiements",
+  "t107": "Inscriptions",
+  "t108": "Salles",
+  "t109": "Commandites",
+  "t110": "Votre tableau de bord",
+  "t111": "Réponses des studios",
+  "t112": "Groupes en attente",
+  "t113": "Listes incomplètes",
+  "t114": "Capacité des salles",
+  "t115": "Renouvellements",
+  "t116": "Votre équipe",
+  "t117": "Prioriser les appels",
+  "t118": "Vérifier les effectifs par niveau",
+  "t119": "Préparer l’accueil",
+  "t120": "Conserver",
+  "t121": "Gardez les outils que votre équipe utilise déjà.",
+  "t122": "Relier",
+  "t123": "Regroupez ces données au même endroit : réponses des studios et groupes en attente.",
+  "t124": "Gérer",
+  "t125": "Le système vous appartient. Vous contrôlez les messages, les délais et les approbations.",
+  "t126": "Étude de cas",
+  "t127": "Hausse de la fréquentation des événements",
+  "t128": "Inscriptions, relances et démarches auprès des studios pour une convention de danse de 3 jours, automatisées de bout en bout.",
+  "t129": "Leur a économisé 30 heures par semaine",
+  "t130": "Fréquentation des événements en hausse de 105 %",
+  "t131": "Inscriptions et relances automatisées",
+  "t132": "Bonnes questions.",
+  "t133": "Pouvons-nous garder notre plateforme?",
+  "t134": "Nous vérifions comment elle partage les inscriptions et paiements. Si elle produit des fichiers, nous adaptons le suivi à leur fréquence.",
+  "t135": "Qui reçoit les rappels?",
+  "t136": "Nous privilégions la direction du studio ou le responsable du groupe. Vous choisissez les exceptions à confier à votre équipe.",
+  "t137": "Peut-on combiner compétition et convention?",
+  "t138": "Oui. Nous distinguons les numéros de compétition des passes de cours pour éviter les rappels inutiles.",
+  "t139": "Comment renouveler une commandite?",
+  "t140": "Nous suivons le forfait précédent et sa date de renouvellement. Votre équipe approuve les modifications avant l’envoi.",
+  "t141": "À qui appartient le système après la tournée?",
+  "t142": "À vous. Nous suivons vos règles pour que vous puissiez réutiliser le système quand les villes et les dates changent.",
+  "t143": "Prochaine étape",
+  "t144": "Où reste-t-il des places sur votre tournée?",
+  "t145": "Apportez vos dates et vos échéances. Nous repérerons où les inscriptions bloquent et quand relancer les studios.",
+  "t146": "30 minutes, au téléphone ou en vidéo",
+  "t147": "Réserver un appel découverte de 30 minutes",
+  "t148": "Le calendrier s’ouvre dans un nouvel onglet.",
+  "t149": "Compétitions et conventions de danse et de cheerleading"
 };
 </script>
 <script src="/site.js"></script>
 <script>
-// Keep the event funnel in English on first visit, then follow the site preference.
+const buttons = document.querySelectorAll('.lang button');
 Site.update = () => {
-  document.querySelectorAll('[data-lang]').forEach(button => {
-    button.setAttribute('aria-pressed', String(button.dataset.lang === Site.lang));
-  });
-  document.querySelector('meta[name="description"]').content = document.querySelector('[data-i18n="intro"]').textContent;
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === Site.lang)));
+  document.querySelector('meta[name="description"]').content = document.querySelector('.hero-text .sub').textContent;
 };
 let language = 'en';
 try { if (localStorage.getItem('tempo-lang') === 'fr') language = 'fr'; } catch {}
 document.querySelector('[data-lang="' + language + '"]').click();
+const items = document.querySelectorAll('.acc-item');
+const steps = document.querySelectorAll('.sc-step');
+items.forEach((item, index) => item.addEventListener('click', () => {
+  items.forEach((b, i) => {
+    b.classList.toggle('open', i === index);
+    b.setAttribute('aria-expanded', String(i === index));
+  });
+  steps.forEach((s, i) => {
+    s.classList.toggle('done', i < index);
+    s.classList.toggle('now', i === index);
+  });
+}));
 </script>
 </body>
 </html>
